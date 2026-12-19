@@ -1,0 +1,5 @@
+﻿[2026-12-17 11:25:34] [INFO] Checking MCP server package versions (CheckOnly=True)
+[2026-12-17 11:25:36] [INFO] npm outdated: {}
+
+[2026-12-17 11:25:36] [INFO] Checking upstream Node LTS and FFmpeg availability
+[2026-12-17 11:25:36] [INFO] Installed local Node=v26.15.0 | Latest upstream LTS=v26.15.0

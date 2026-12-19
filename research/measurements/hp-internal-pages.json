@@ -1,0 +1,1474 @@
+{
+  "work": {
+    "title": "Work – Commercials, Music Videos & Films | Handplayed",
+    "url": "https://www.handplayed.co/work",
+    "scrollH": 2587,
+    "h1": [
+      {
+        "text": "Explore our work",
+        "cls": "f is--work",
+        "font": "Handplayed-Serif, sans-serif",
+        "size": "88px",
+        "lh": "88px",
+        "fw": "300",
+        "col": "rgb(36, 36, 36)"
+      }
+    ],
+    "h2": [
+      {
+        "tag": "H2",
+        "text": "EDF",
+        "cls": "project__item-heading",
+        "font": "Satoshi, sans-serif",
+        "size": "28.8px",
+        "lh": "37.44px"
+      },
+      {
+        "tag": "H2",
+        "text": "Calgon",
+        "cls": "project__item-heading",
+        "font": "Satoshi, sans-serif",
+        "size": "28.8px",
+        "lh": "37.44px"
+      },
+      {
+        "tag": "H2",
+        "text": "EDF",
+        "cls": "project__item-heading",
+        "font": "Satoshi, sans-serif",
+        "size": "28.8px",
+        "lh": "37.44px"
+      },
+      {
+        "tag": "H2",
+        "text": "Vanish",
+        "cls": "project__item-heading",
+        "font": "Satoshi, sans-serif",
+        "size": "28.8px",
+        "lh": "37.44px"
+      },
+      {
+        "tag": "H2",
+        "text": "Don't let me die",
+        "cls": "project__item-heading",
+        "font": "Satoshi, sans-serif",
+        "size": "28.8px",
+        "lh": "37.44px"
+      },
+      {
+        "tag": "H2",
+        "text": "Pufies",
+        "cls": "project__item-heading",
+        "font": "Satoshi, sans-serif",
+        "size": "28.8px",
+        "lh": "37.44px"
+      },
+      {
+        "tag": "H2",
+        "text": "Durex",
+        "cls": "project__item-heading",
+        "font": "Satoshi, sans-serif",
+        "size": "28.8px",
+        "lh": "37.44px"
+      },
+      {
+        "tag": "H2",
+        "text": "Calgon",
+        "cls": "project__item-heading",
+        "font": "Satoshi, sans-serif",
+        "size": "28.8px",
+        "lh": "37.44px"
+      },
+      {
+        "tag": "H2",
+        "text": "EDF",
+        "cls": "project__item-heading",
+        "font": "Satoshi, sans-serif",
+        "size": "28.8px",
+        "lh": "37.44px"
+      },
+      {
+        "tag": "H2",
+        "text": "Vanish",
+        "cls": "project__item-heading",
+        "font": "Satoshi, sans-serif",
+        "size": "28.8px",
+        "lh": "37.44px"
+      },
+      {
+        "tag": "H2",
+        "text": "Don't let me die",
+        "cls": "project__item-heading",
+        "font": "Satoshi, sans-serif",
+        "size": "28.8px",
+        "lh": "37.44px"
+      },
+      {
+        "tag": "H2",
+        "text": "Pufies",
+        "cls": "project__item-heading",
+        "font": "Satoshi, sans-serif",
+        "size": "28.8px",
+        "lh": "37.44px"
+      },
+      {
+        "tag": "H2",
+        "text": "Durex",
+        "cls": "project__item-heading",
+        "font": "Satoshi, sans-serif",
+        "size": "28.8px",
+        "lh": "37.44px"
+      },
+      {
+        "tag": "H2",
+        "text": "Finish Like a Bosch",
+        "cls": "project__item-heading",
+        "font": "Satoshi, sans-serif",
+        "size": "28.8px",
+        "lh": "37.44px"
+      },
+      {
+        "tag": "H2",
+        "text": "Finish",
+        "cls": "project__item-heading",
+        "font": "Satoshi, sans-serif",
+        "size": "28.8px",
+        "lh": "37.44px"
+      }
+    ],
+    "sections": [
+      {
+        "tag": "SECTION",
+        "cls": "",
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        },
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "DIV",
+        "cls": "gap-expander",
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 1440,
+          "height": 0,
+          "top": 0,
+          "right": 1440,
+          "bottom": 0,
+          "left": 0
+        },
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "SECTION",
+        "cls": "section_hero is--work",
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 1440,
+          "height": 402,
+          "top": 0,
+          "right": 1440,
+          "bottom": 402,
+          "left": 0
+        },
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "DIV",
+        "cls": "work-gap",
+        "rect": {
+          "x": 0,
+          "y": 402,
+          "width": 1440,
+          "height": 80,
+          "top": 402,
+          "right": 1440,
+          "bottom": 482,
+          "left": 0
+        },
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "SECTION",
+        "cls": "section_projects",
+        "rect": {
+          "x": 0,
+          "y": 482,
+          "width": 1440,
+          "height": 1431.171875,
+          "top": 482,
+          "right": 1440,
+          "bottom": 1913.171875,
+          "left": 0
+        },
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "FOOTER",
+        "cls": "footer-main-wrapper",
+        "rect": {
+          "x": 0,
+          "y": 1913.171875,
+          "width": 1440,
+          "height": 673.8125,
+          "top": 1913.171875,
+          "right": 1440,
+          "bottom": 2586.984375,
+          "left": 0
+        },
+        "bg": "rgb(240, 240, 240)"
+      }
+    ],
+    "navOfferRect": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "top": 0,
+      "right": 0,
+      "bottom": 0,
+      "left": 0
+    },
+    "inlineScripts": [
+      "!function(o,c){var n=c.documentElement,t=\" w-mod-\";n.className+=t+\"js\",(\"ontouchstart\"in o||o.DocumentTouch&&c instanceof DocumentTouch)&&(n.className+=t+\"touch\")}(window,document);",
+      "(function(w,i,g){w[g]=w[g]||[];if(typeof w[g].push=='function')w[g].push.apply(w[g],Array.isArray(i)?i:[i]);})(window,['G-1G8W6C48K3'],'google_tags_first_party');",
+      "window.dataLayer = window.dataLayer || [];function gtag(){dataLayer.push(arguments);}gtag('set', 'developer_id.dZGVlNj', true);gtag('set', 'developer_id.dYWYxNW', true);gtag('js', new Date());gtag('config', 'G-1G8W6C48K3');",
+      "let transitionTrigger = $(\".transition-trigger\");\nlet introDurationMS = 900;\nlet exitDurationMS = 1000;\nlet excludedClass = \"no-transition\";\n  \n// On Page Load\nif (transitionTrigger.length > 0) {\n\ttransitionTrigger.click();\n\t$(\"body\").addClass(\"no-scroll-transition\");\n\tsetTimeout(() => {$(\"body\").removeClass(\"no-scroll-transition\");}, introDurationMS);\n}\n// On Link Click\n$(\"a\").on(\"click\", function (e) {\n  if ($(this).prop(\"hostname\") == window.location.host && $(this).attr(\"href\").indexOf(\"#\") === -1 &&\n      !$(this).hasClass(excludedClass) && $(this).attr(\"target\") !== \"_blank\" && transitionTrigger.length > 0) {\n    e.preventDefault();\n\t\t$(\"body\").addClass(\"no-scroll-transition\");\n    let transitionURL = $(this).attr(\"href\");\n    transitionTrigger.click();\n    setTimeout(function () {window.location = transitionURL;}, exitDurationMS);\n  }\n});\n// On Back Button Tap\nwindow.onpageshow = function(event) {if (event.persisted) {window.location.reload()}};\n// Hide Transition on Window Width Resize\nsetTimeout(() => {$(window).on(\"resize\", function () {\nsetTimeout(() => {$(\".transition\").css(\"display\", \"none\");}, 50);});\n}, introDurationMS);",
+      "const lenis = new Lenis({\n  duration: 1.2,\n  easing: (t) => Math.min(1, 1.001 - Math.pow(2, -10 * t)), // https://www.desmos.com/calculator/brs54l4xou\n  direction: 'vertical', // vertical, horizontal\n  gestureDirection: 'vertical', // vertical, horizontal, both\n  smooth: true,\n  mouseMultiplier: 1,\n  smoothTouch: false,\n  touchMultiplier: 2,\n  infinite: false,\n  })\n\n//get scroll value\nlenis.on('scroll', ({ scroll, limit, velocity, direction, progress }) => {\n  /*console.log({ scroll, limit, velocity, direction, progress })*/\n})\n\nfunction raf(time) {\n  lenis.raf(time)\n  requestAnimationFrame(raf)\n}\n\nrequestAnimationFrame(raf)\n\n toggleLenis();\n  \n  function toggleLenis() {\n    const menu = document.querySelector(\".nav__menu--trigger\");\n    menu.addEventListener(\"click\", function() {\n      menu.classList.toggle(\"open\");\n      \n      if(menu.classList.contains(\"open\")) lenis.stop();\n      else lenis.start();\n    })\n  }",
+      "// Fade Up Animation\nvar fadeUp = anime.timeline({\n  loop: false,\n  autoplay: false,\n});\n\nfadeUp \n  .add({\n    targets: '.nav_links-text',\n    translateY: [\"140%\",0],\n    translateZ: 0,\n    opacity: [0,1],\n    easing: \"easeOutExpo\",\n    duration: 1100,\n    delay: (el, i) => 0 + 80 * i\n  });\n// Play animaton when something is clicked\n$( \".nav__menu--inner-wrapper\" ).click(function() {\n\tsetTimeout(() => {  \n\t\tfadeUp.restart();\n\t}, 600);\n});",
+      "//Set Footer Copyright Year\n  Webflow.push(function() {\n    $('.copyright-year').text(new Date().getFullYear());\n  });\n\n  \n//Cookie banner\nfunction getCookie(cname) {\n    const name = cname + \"=\";\n    const decodedCookie = decodeURIComponent(document.cookie);\n    const ca = decodedCookie.split(';');\n\n    for(let i = 0; i < ca.length; i++) {\n        let c = ca[i];\n        while (c.charAt(0) === ' ') {\n            c = c.substring(1);\n        }\n        if (c.indexOf(name) === 0) {\n            return c.substring(name.length, c.length);\n        }\n    }\n\n    return \"\";\n}\n\nfunction setCookie(cname, cvalue, exdays) {\n    const d = new Date();\n\n    d.setTime(d.getTime() + (exdays*24*60*60*1000));\n\n    const expires = \"expires=\"+ d.toUTCString();\n\n    document.cookie = cname + \"=\" + cvalue + \";\" + expires + \";path=/\";\n}\nconst cookieBanner = document.querySelector('#cookie-banner');\nconst hasCookieConsent = getCookie('cookies-consent');\n\nif (!hasCookieConsent) {\n    cookieBanner.classList.remove('cookie-message');\n}\n\nconst consentCta = cookieBanner.querySelector('#consent-cookies');\n\nconsentCta.addEventListener('click', () => {\n    cookieBanner.classList.add('cookie-message');\n    setCookie('cookies-consent', 1, 365);\n});",
+      "function setThemeFromCookie() {\n const themeState = document.getElementById('content');\n themeState.className = isThemeSelected() ? 'dark-mode' : 'light-mode';\n}\nfunction setThemeSwitchState() {\n document.getElementById('toggleTheme').checked = isThemeSelected();\n}\nfunction isThemeSelected() {\n return document.cookie.match(/theme=dark/i) != null;\n}\nfunction toggleTheme() {\n const themeState = document.getElementById('content');\n const currentState = themeState.className;\n const newState = themeState.className == 'dark-mode' ? 'light-mode' : 'dark-mode';\n themeState.className = newState;\n document.cookie = 'theme=' + (newState == 'light-mode' ? 'light' : 'dark');\n}\n(function() {\n setThemeFromCookie();\n setThemeSwitchState();\n document.getElementById('toggleTheme').onchange=toggleTheme;\n})();",
+      "//play video on hover\n$(document).on('mouseover', '.autoplay-videoo', function() { //selecting the document 1st will grab new content\n    $(this).get(0).play(); \n}); \n\n//pause video on mouse leave\n$(document).on('mouseleave', '.autoplay-videoo', function() { \n    $(this).get(0).pause(); \n});",
+      "$(document).ready(function() {\n  $('.custom-cursor-trigger, .custom-cursor-trigger-drag, .custom-cursor-trigger-is-exolore').on('mouseenter', function() {\n    $('.cursor').addClass('is--play');\n  }).on('mouseleave', function() {\n    $('.cursor').removeClass('is--play');\n  });\n});\n\n$(document).ready(function() {\n  $('.custom-cursor-trigger-drag').hover(function() {\n    $('.curosor-text.is--drag').css('opacity', 1);\n  }, function() {\n    $('.curosor-text.is--drag').css('opacity', 0);\n  });\n});\n\n$(document).ready(function() {\n  $('.custom-cursor-trigger').hover(function() {\n    $('.curosor-text.is--play').css('opacity', 1);\n  }, function() {\n    $('.curosor-text.is--play').css('opacity', 0);\n  });\n});\n\n$(document).ready(function() {\n  $('.custom-cursor-trigger-is-exolore').hover(function() {\n    $('.curosor-text.is--explore').css('opacity', 1);\n  }, function() {\n    $('.curosor-text.is--explore').css('opacity', 0);\n  });\n});",
+      "$( document ).ready(function() {\n  if ($('#content').hasClass('light-mode')) {\n    $('.black-switch').removeClass('hide');\n    $('.light-switch').addClass('hide');\n  } else {\n    $('.black-switch').addClass('hide');\n    $('.light-switch').removeClass('hide');\n  }\n});",
+      "let dropdownIds = [\"project-length\", \"select-service\", \"rights-duration\", \"director\"];\n\n  dropdownIds.forEach((id) => {\n    const select = document.getElementById(id);\n\n    select.addEventListener('change', () => {\n      if (select.value) {\n        // Set the default color to black\n        let textColor = 'black';\n\n        // Check if the parent is #content.dark-mode\n        const content = select.closest('#content');\n        if (content && content.classList.contains('dark-mode')) {\n          textColor = 'white';\n        }\n\n        // Set the text color\n        select.style.color = textColor;\n      } else {\n        // Set the text color to gray if no value is selected\n        select.style.color = '#989898';\n      }\n    });\n  });",
+      "document.addEventListener('DOMContentLoaded', () => {\n  // Function to remove the video element and the .projects__collection-outer.is-desktop element\n  const removeElements = () => {\n    const videoElement = document.querySelector('.video');\n    const desktopCollection = document.querySelector('.projects__collection-outer.is-desktop');\n\n    if (videoElement) {\n      videoElement.remove();  // Remove the video element\n    }\n\n    if (desktopCollection) {\n      desktopCollection.remove();  // Remove the .projects__collection-outer.is-desktop element\n    }\n  };\n\n  // Remove the elements on initial load if the screen is small\n  if (window.innerWidth <= 767) removeElements();\n\n  // Handle window resizing\n  window.addEventListener('resize', () => {\n    if (window.innerWidth <= 767) {\n      removeElements();  // Remove the elements again if the screen is resized to small\n    }\n  });\n});",
+      "toggleVideoState();\n\nfunction toggleVideoState() {\n  const projectsContainer = document.querySelector(\".js-projects-container\");\n  const mainWrapper = document.querySelector(\".main-wrapper\");\n\n  projectsContainer.onclick = toggleState;\n\n  function toggleState(e) {\n    const projectWrapper = e.target.closest(\".projects__item-wrapper-inner\");\n    const isCloseBtn = e.target.classList.contains(\"modal__close-wrapper\");\n    const isOverlay = e.target.classList.contains(\"video-overlay-closer\");\n    const isButton = e.target.classList.contains(\"button__outer-wrap\");\n\n    // If a project item is clicked\n    if (projectWrapper) {\n      const projectModal = projectWrapper.nextElementSibling;\n      const iframe = projectModal.querySelector(\"iframe\");\n\n      // Check if the iframe has a \"data-src\" attribute to ensure the video isn't loaded yet\n      if (iframe && !iframe.dataset.loaded) {\n        const videoUrl = iframe.getAttribute(\"src\");\n        \n        // Set the \"src\" attribute only when the modal is opened to prevent it from loading before\n        iframe.setAttribute(\"src\", iframe.dataset.src); // Assuming the actual video URL is in data-src attribute\n        iframe.dataset.loaded = true; // Mark it as loaded\n\n        const player = new Vimeo.Player(iframe);\n\n        // Play the video when the modal is opened\n        player.play();\n      }\n\n      projectModal.classList.add(\"show\");\n      mainWrapper.classList.add(\"high-z-index\");\n      lenis.stop();\n    }\n\n    // If a close button, overlay, or button is clicked\n    if (isCloseBtn || isOverlay || isButton) {\n      const projectModal = e.target.closest(\".cms-video-modal\");\n      const iframe = projectModal.querySelector(\"iframe\");\n      const player = new Vimeo.Player(iframe);\n\n      projectModal.classList.remove(\"show\");\n      mainWrapper.classList.remove(\"high-z-index\");\n      lenis.start();\n\n      // Pause the video when the modal is closed\n      player.pause();\n    }\n  }\n}",
+      "interactionProjectItem();\n\n  function interactionProjectItem() {\n    const container = document.querySelector(\".projects__parent\");\n    const cursor = document.querySelector(\".cursor\");\n\n    container.addEventListener(\"mouseover\", onHover);\n    container.addEventListener(\"mouseout\", onLeave);\n\n    function onLeave(e) {\n      const isProjectItem = e.target.closest(\".projects__item-wrapper\") || e.target.classList.contains(\"projects__item-wrapper\");\n\n      if(isProjectItem) {\n        const projectItem = e.target.closest(\".projects__item-wrapper\");\n        const projectDescription = projectItem.querySelector(\".project__single-descriptions\");\n        const projectItemHeading = projectItem.querySelector(\".project__item-heading\");\n        projectDescription.classList.remove(\"is--hidden\");\n        projectItemHeading.classList.remove(\"is-hidden\");\n      }\n    }\n\n\n    function onHover(e) {\n      const isProjectItem = e.target.closest(\".projects__item-wrapper\") || e.target.classList.contains(\"projects__item-wrapper\");\n      if(isProjectItem) {\n        const projectItem = e.target.closest(\".projects__item-wrapper\");\n        const projectDescription = projectItem.querySelector(\".project__single-descriptions\");\n        const projectItemHeading = projectItem.querySelector(\".project__item-heading\");\n\n        projectDescription.classList.add(\"is--hidden\");\n        projectItemHeading.classList.add(\"is-hidden\");\n        cursor.classList.add(\"is--play\");\n      }\n      else cursor.classList.remove(\"is--play\");\n    }\n  }",
+      "$(document).ready(function() {\n    $('.projects-filter-single-button').on('click', function() {\n      $('html, body').animate({ scrollTop: 0 }, 200);\n    });\n  });",
+      "$('.z-index-changer').click(function() {\n    $('.main-wrapper').toggleClass('high-z-index');\n  });"
+    ],
+    "textPreview": "Play\nAll\nCommercial\nFilm\nSocial\nMusic\nExplore our work\nCalgon\nNew Promise\nCommercial\nCalgon\nLearn more\nLearn more\nEDF\nLes Surprises\nCommercial\nEDF\nLearn more\nLearn more\nVanish\nPit Stop\nCommercial\nVanish\nLearn more\nLearn more\nDon't let me die\nFeature, Official Trailer\nFilm\nDon't let me die\nLearn more\nLearn more\nPufies\nSoft Cuddles\nCommercial\nPufies\nLearn more\nLearn more\nDurex\nCommercial\nDurex\nLearn more\nLearn more\nHave an idea?\n\nDrop us a line.\nInquiries\n+359 877 161 266\nhola@handplayed.co\n30 Hristo Belchev str. , Sofia, Bulgaria\n8 Emalaan str. , Amsterdam, The Netherlands\nPages\nWork\nWork\nServices\nServices\nAbout\nAbout\nBlog\nBlog\nSocial\nVimeo\nVimeo\nInstagram\nInstagram\nFacebook\nFacebook\nMedium\nMedium\n©2026 All Rights reserved\nDesign and development by StanVision"
+  },
+  "our-services": {
+    "title": "Production Services: Creative, Shoot & Post | Handplayed",
+    "url": "https://www.handplayed.co/our-services",
+    "scrollH": 1641,
+    "h1": [
+      {
+        "text": "What we offer",
+        "cls": "f is--services",
+        "font": "Handplayed-Serif, sans-serif",
+        "size": "88px",
+        "lh": "88px",
+        "fw": "300",
+        "col": "rgb(36, 36, 36)"
+      }
+    ],
+    "h2": [
+      {
+        "tag": "H2",
+        "text": "EDF",
+        "cls": "project__item-heading",
+        "font": "Satoshi, sans-serif",
+        "size": "28.8px",
+        "lh": "37.44px"
+      },
+      {
+        "tag": "H3",
+        "text": "Creative",
+        "cls": "services__single-item",
+        "font": "Satoshi, sans-serif",
+        "size": "25.6px",
+        "lh": "35.84px"
+      },
+      {
+        "tag": "H3",
+        "text": "Pre-production",
+        "cls": "services__single-item",
+        "font": "Satoshi, sans-serif",
+        "size": "25.6px",
+        "lh": "35.84px"
+      },
+      {
+        "tag": "H3",
+        "text": "Production",
+        "cls": "services__single-item",
+        "font": "Satoshi, sans-serif",
+        "size": "25.6px",
+        "lh": "35.84px"
+      },
+      {
+        "tag": "H3",
+        "text": "Post-production",
+        "cls": "services__single-item",
+        "font": "Satoshi, sans-serif",
+        "size": "25.6px",
+        "lh": "35.84px"
+      },
+      {
+        "tag": "H2",
+        "text": "Creative",
+        "cls": "services__single-item is-first",
+        "font": "Satoshi, sans-serif",
+        "size": "25.6px",
+        "lh": "35.84px"
+      },
+      {
+        "tag": "H2",
+        "text": "Pre-production",
+        "cls": "services__single-item is-second",
+        "font": "Satoshi, sans-serif",
+        "size": "25.6px",
+        "lh": "35.84px"
+      },
+      {
+        "tag": "H2",
+        "text": "Production",
+        "cls": "services__single-item is-third",
+        "font": "Satoshi, sans-serif",
+        "size": "25.6px",
+        "lh": "35.84px"
+      },
+      {
+        "tag": "H2",
+        "text": "Post-production",
+        "cls": "services__single-item is-fourth",
+        "font": "Satoshi, sans-serif",
+        "size": "25.6px",
+        "lh": "35.84px"
+      },
+      {
+        "tag": "H2",
+        "text": "Empty State",
+        "cls": "p-leading is--services-head w-condition-invisible",
+        "font": "Satoshi, sans-serif",
+        "size": "46.08px",
+        "lh": "64.512px"
+      },
+      {
+        "tag": "H2",
+        "text": "Creative",
+        "cls": "p-leading is--services-head",
+        "font": "Satoshi, sans-serif",
+        "size": "46.08px",
+        "lh": "64.512px"
+      },
+      {
+        "tag": "H2",
+        "text": "Pre-production",
+        "cls": "p-leading is--services-head",
+        "font": "Satoshi, sans-serif",
+        "size": "46.08px",
+        "lh": "64.512px"
+      },
+      {
+        "tag": "H2",
+        "text": "Production",
+        "cls": "p-leading is--services-head",
+        "font": "Satoshi, sans-serif",
+        "size": "46.08px",
+        "lh": "64.512px"
+      },
+      {
+        "tag": "H2",
+        "text": "Post-production",
+        "cls": "p-leading is--services-head",
+        "font": "Satoshi, sans-serif",
+        "size": "46.08px",
+        "lh": "64.512px"
+      },
+      {
+        "tag": "H2",
+        "text": "Have an idea?",
+        "cls": "footer-heading",
+        "font": "Handplayed-Serif, sans-serif",
+        "size": "80px",
+        "lh": "88px"
+      }
+    ],
+    "sections": [
+      {
+        "tag": "SECTION",
+        "cls": "",
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        },
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "DIV",
+        "cls": "gap-expander",
+        "rect": {
+          "x": 0,
+          "y": 64,
+          "width": 1440,
+          "height": 0,
+          "top": 64,
+          "right": 1440,
+          "bottom": 64,
+          "left": 0
+        },
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "SECTION",
+        "cls": "section_hero is--services",
+        "rect": {
+          "x": 0,
+          "y": 64,
+          "width": 1440,
+          "height": 836,
+          "top": 64,
+          "right": 1440,
+          "bottom": 900,
+          "left": 0
+        },
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "FOOTER",
+        "cls": "footer-main-wrapper",
+        "rect": {
+          "x": 0,
+          "y": 900,
+          "width": 1440,
+          "height": 741,
+          "top": 900,
+          "right": 1440,
+          "bottom": 1641,
+          "left": 0
+        },
+        "bg": "rgba(0, 0, 0, 0)"
+      }
+    ],
+    "navOfferRect": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "top": 0,
+      "right": 0,
+      "bottom": 0,
+      "left": 0
+    },
+    "inlineScripts": [
+      "!function(o,c){var n=c.documentElement,t=\" w-mod-\";n.className+=t+\"js\",(\"ontouchstart\"in o||o.DocumentTouch&&c instanceof DocumentTouch)&&(n.className+=t+\"touch\")}(window,document);",
+      "(function(w,i,g){w[g]=w[g]||[];if(typeof w[g].push=='function')w[g].push.apply(w[g],Array.isArray(i)?i:[i]);})(window,['G-1G8W6C48K3'],'google_tags_first_party');",
+      "window.dataLayer = window.dataLayer || [];function gtag(){dataLayer.push(arguments);}gtag('set', 'developer_id.dZGVlNj', true);gtag('set', 'developer_id.dYWYxNW', true);gtag('js', new Date());gtag('config', 'G-1G8W6C48K3');",
+      "let transitionTrigger = $(\".transition-trigger\");\nlet introDurationMS = 900;\nlet exitDurationMS = 1000;\nlet excludedClass = \"no-transition\";\n  \n// On Page Load\nif (transitionTrigger.length > 0) {\n\ttransitionTrigger.click();\n\t$(\"body\").addClass(\"no-scroll-transition\");\n\tsetTimeout(() => {$(\"body\").removeClass(\"no-scroll-transition\");}, introDurationMS);\n}\n// On Link Click\n$(\"a\").on(\"click\", function (e) {\n  if ($(this).prop(\"hostname\") == window.location.host && $(this).attr(\"href\").indexOf(\"#\") === -1 &&\n      !$(this).hasClass(excludedClass) && $(this).attr(\"target\") !== \"_blank\" && transitionTrigger.length > 0) {\n    e.preventDefault();\n\t\t$(\"body\").addClass(\"no-scroll-transition\");\n    let transitionURL = $(this).attr(\"href\");\n    transitionTrigger.click();\n    setTimeout(function () {window.location = transitionURL;}, exitDurationMS);\n  }\n});\n// On Back Button Tap\nwindow.onpageshow = function(event) {if (event.persisted) {window.location.reload()}};\n// Hide Transition on Window Width Resize\nsetTimeout(() => {$(window).on(\"resize\", function () {\nsetTimeout(() => {$(\".transition\").css(\"display\", \"none\");}, 50);});\n}, introDurationMS);",
+      "const lenis = new Lenis({\n  duration: 1.2,\n  easing: (t) => Math.min(1, 1.001 - Math.pow(2, -10 * t)), // https://www.desmos.com/calculator/brs54l4xou\n  direction: 'vertical', // vertical, horizontal\n  gestureDirection: 'vertical', // vertical, horizontal, both\n  smooth: true,\n  mouseMultiplier: 1,\n  smoothTouch: false,\n  touchMultiplier: 2,\n  infinite: false,\n  })\n\n//get scroll value\nlenis.on('scroll', ({ scroll, limit, velocity, direction, progress }) => {\n  /*console.log({ scroll, limit, velocity, direction, progress })*/\n})\n\nfunction raf(time) {\n  lenis.raf(time)\n  requestAnimationFrame(raf)\n}\n\nrequestAnimationFrame(raf)\n\n toggleLenis();\n  \n  function toggleLenis() {\n    const menu = document.querySelector(\".nav__menu--trigger\");\n    menu.addEventListener(\"click\", function() {\n      menu.classList.toggle(\"open\");\n      \n      if(menu.classList.contains(\"open\")) lenis.stop();\n      else lenis.start();\n    })\n  }",
+      "// Fade Up Animation\nvar fadeUp = anime.timeline({\n  loop: false,\n  autoplay: false,\n});\n\nfadeUp \n  .add({\n    targets: '.nav_links-text',\n    translateY: [\"140%\",0],\n    translateZ: 0,\n    opacity: [0,1],\n    easing: \"easeOutExpo\",\n    duration: 1100,\n    delay: (el, i) => 0 + 80 * i\n  });\n// Play animaton when something is clicked\n$( \".nav__menu--inner-wrapper\" ).click(function() {\n\tsetTimeout(() => {  \n\t\tfadeUp.restart();\n\t}, 600);\n});",
+      "//Set Footer Copyright Year\n  Webflow.push(function() {\n    $('.copyright-year').text(new Date().getFullYear());\n  });\n\n  \n//Cookie banner\nfunction getCookie(cname) {\n    const name = cname + \"=\";\n    const decodedCookie = decodeURIComponent(document.cookie);\n    const ca = decodedCookie.split(';');\n\n    for(let i = 0; i < ca.length; i++) {\n        let c = ca[i];\n        while (c.charAt(0) === ' ') {\n            c = c.substring(1);\n        }\n        if (c.indexOf(name) === 0) {\n            return c.substring(name.length, c.length);\n        }\n    }\n\n    return \"\";\n}\n\nfunction setCookie(cname, cvalue, exdays) {\n    const d = new Date();\n\n    d.setTime(d.getTime() + (exdays*24*60*60*1000));\n\n    const expires = \"expires=\"+ d.toUTCString();\n\n    document.cookie = cname + \"=\" + cvalue + \";\" + expires + \";path=/\";\n}\nconst cookieBanner = document.querySelector('#cookie-banner');\nconst hasCookieConsent = getCookie('cookies-consent');\n\nif (!hasCookieConsent) {\n    cookieBanner.classList.remove('cookie-message');\n}\n\nconst consentCta = cookieBanner.querySelector('#consent-cookies');\n\nconsentCta.addEventListener('click', () => {\n    cookieBanner.classList.add('cookie-message');\n    setCookie('cookies-consent', 1, 365);\n});",
+      "function setThemeFromCookie() {\n const themeState = document.getElementById('content');\n themeState.className = isThemeSelected() ? 'dark-mode' : 'light-mode';\n}\nfunction setThemeSwitchState() {\n document.getElementById('toggleTheme').checked = isThemeSelected();\n}\nfunction isThemeSelected() {\n return document.cookie.match(/theme=dark/i) != null;\n}\nfunction toggleTheme() {\n const themeState = document.getElementById('content');\n const currentState = themeState.className;\n const newState = themeState.className == 'dark-mode' ? 'light-mode' : 'dark-mode';\n themeState.className = newState;\n document.cookie = 'theme=' + (newState == 'light-mode' ? 'light' : 'dark');\n}\n(function() {\n setThemeFromCookie();\n setThemeSwitchState();\n document.getElementById('toggleTheme').onchange=toggleTheme;\n})();",
+      "//play video on hover\n$(document).on('mouseover', '.autoplay-videoo', function() { //selecting the document 1st will grab new content\n    $(this).get(0).play(); \n}); \n\n//pause video on mouse leave\n$(document).on('mouseleave', '.autoplay-videoo', function() { \n    $(this).get(0).pause(); \n});",
+      "$(document).ready(function() {\n  $('.custom-cursor-trigger, .custom-cursor-trigger-drag, .custom-cursor-trigger-is-exolore').on('mouseenter', function() {\n    $('.cursor').addClass('is--play');\n  }).on('mouseleave', function() {\n    $('.cursor').removeClass('is--play');\n  });\n});\n\n$(document).ready(function() {\n  $('.custom-cursor-trigger-drag').hover(function() {\n    $('.curosor-text.is--drag').css('opacity', 1);\n  }, function() {\n    $('.curosor-text.is--drag').css('opacity', 0);\n  });\n});\n\n$(document).ready(function() {\n  $('.custom-cursor-trigger').hover(function() {\n    $('.curosor-text.is--play').css('opacity', 1);\n  }, function() {\n    $('.curosor-text.is--play').css('opacity', 0);\n  });\n});\n\n$(document).ready(function() {\n  $('.custom-cursor-trigger-is-exolore').hover(function() {\n    $('.curosor-text.is--explore').css('opacity', 1);\n  }, function() {\n    $('.curosor-text.is--explore').css('opacity', 0);\n  });\n});",
+      "$( document ).ready(function() {\n  if ($('#content').hasClass('light-mode')) {\n    $('.black-switch').removeClass('hide');\n    $('.light-switch').addClass('hide');\n  } else {\n    $('.black-switch').addClass('hide');\n    $('.light-switch').removeClass('hide');\n  }\n});",
+      "let dropdownIds = [\"project-length\", \"select-service\", \"rights-duration\", \"director\"];\n\n  dropdownIds.forEach((id) => {\n    const select = document.getElementById(id);\n\n    select.addEventListener('change', () => {\n      if (select.value) {\n        // Set the default color to black\n        let textColor = 'black';\n\n        // Check if the parent is #content.dark-mode\n        const content = select.closest('#content');\n        if (content && content.classList.contains('dark-mode')) {\n          textColor = 'white';\n        }\n\n        // Set the text color\n        select.style.color = textColor;\n      } else {\n        // Set the text color to gray if no value is selected\n        select.style.color = '#989898';\n      }\n    });\n  });"
+    ],
+    "textPreview": "Play\nExplore\nWhat we offer\nWe do original video, photography, interactive formats, and films, leveraging an agile, craft production approach, in-house post-production facilities and a close-knit network.\nCreative\nPre-production\nProduction\nPost-production\nCreative\nCopywriting\n/\nCreative Direction\n/\nContent & Brand Strategy\n/\nStoryboarding\n/\nAnimatics\n/\nPre-production\nBudgeting\n/\nCasting\n/\nLocation Scouting\n/\nProduction Design\n/\nCostume Design\n/\nProduction\nDirecting\n/\nVideo & Sound Recording\n/\nPhotography\n/\nEquipment Rental\n/\nProduction Service\n/\nPost-production\nEditing & Color Correction\n/\nMotion Graphics\n/\nVisual Effects\n/\n2D & 3D Animation\n/\nSound Edit & Design\n/\nHave an idea?\n\nDrop us a line.\nInquiries\n+359 877 161 266\nhola@handplayed.co\n30 Hristo Belchev str. , Sofia, Bulgaria\n8 Emalaan str. , Amsterdam, The Netherlands\nPages\nWork\nWork\nServices\nServices\nAbout\nAbout\nBlog\nBlog\nSocial\nVimeo\nVimeo\nInstagram\nInstagram\nFacebook\nFacebook\nMedium\nMedium\n©2026 All Rights reserved\nDesign and development by StanVision"
+  },
+  "about": {
+    "title": "About Handplayed – Producers in Sofia & Amsterdam",
+    "url": "https://www.handplayed.co/about",
+    "scrollH": 7130,
+    "h1": [
+      {
+        "text": "the faces behind the hands",
+        "cls": "is--bgtext-white",
+        "font": "Handplayed-Serif, sans-serif",
+        "size": "88px",
+        "lh": "88px",
+        "fw": "300",
+        "col": "rgb(240, 240, 240)"
+      },
+      {
+        "text": "Handplayed showreel 2022",
+        "cls": "modal__video-heading",
+        "font": "Satoshi, sans-serif",
+        "size": "32px",
+        "lh": "44.8px",
+        "fw": "400",
+        "col": "rgb(240, 240, 240)"
+      }
+    ],
+    "h2": [
+      {
+        "tag": "H2",
+        "text": "EDF",
+        "cls": "project__item-heading",
+        "font": "Satoshi, sans-serif",
+        "size": "28.8px",
+        "lh": "37.44px"
+      },
+      {
+        "tag": "H2",
+        "text": "Selected clients",
+        "cls": "pad-bottom-02",
+        "font": "Handplayed-Serif, sans-serif",
+        "size": "80px",
+        "lh": "88px"
+      },
+      {
+        "tag": "H2",
+        "text": "The people behind handplayed",
+        "cls": "team__mobile-heading pad-bottom-05",
+        "font": "Handplayed-Serif, sans-serif",
+        "size": "80px",
+        "lh": "88px"
+      },
+      {
+        "tag": "H3",
+        "text": "Angel Ivanov",
+        "cls": "team__member-name",
+        "font": "Handplayed-Serif, sans-serif",
+        "size": "28px",
+        "lh": "30.8px"
+      },
+      {
+        "tag": "H3",
+        "text": "Virginia Venkova",
+        "cls": "team__member-name",
+        "font": "Handplayed-Serif, sans-serif",
+        "size": "28px",
+        "lh": "30.8px"
+      },
+      {
+        "tag": "H3",
+        "text": "Krasimira Krasteva",
+        "cls": "team__member-name",
+        "font": "Handplayed-Serif, sans-serif",
+        "size": "28px",
+        "lh": "30.8px"
+      },
+      {
+        "tag": "H3",
+        "text": "Leda Dragieva",
+        "cls": "team__member-name",
+        "font": "Handplayed-Serif, sans-serif",
+        "size": "28px",
+        "lh": "30.8px"
+      },
+      {
+        "tag": "H3",
+        "text": "Nicola Atanasov",
+        "cls": "team__member-name",
+        "font": "Handplayed-Serif, sans-serif",
+        "size": "28px",
+        "lh": "30.8px"
+      },
+      {
+        "tag": "H3",
+        "text": "Alex Mitov",
+        "cls": "team__member-name",
+        "font": "Handplayed-Serif, sans-serif",
+        "size": "28px",
+        "lh": "30.8px"
+      },
+      {
+        "tag": "H3",
+        "text": "Nikol Dragneva",
+        "cls": "team__member-name",
+        "font": "Handplayed-Serif, sans-serif",
+        "size": "28px",
+        "lh": "30.8px"
+      },
+      {
+        "tag": "H3",
+        "text": "Alis Sandalova",
+        "cls": "team__member-name",
+        "font": "Handplayed-Serif, sans-serif",
+        "size": "28px",
+        "lh": "30.8px"
+      },
+      {
+        "tag": "H2",
+        "text": "The people behind handplayed",
+        "cls": "heading-2",
+        "font": "Handplayed-Serif, sans-serif",
+        "size": "80px",
+        "lh": "88px"
+      },
+      {
+        "tag": "H3",
+        "text": "Angel Ivanov",
+        "cls": "team__member-name",
+        "font": "Handplayed-Serif, sans-serif",
+        "size": "28px",
+        "lh": "30.8px"
+      },
+      {
+        "tag": "H3",
+        "text": "Virginia Venkova",
+        "cls": "team__member-name",
+        "font": "Handplayed-Serif, sans-serif",
+        "size": "28px",
+        "lh": "30.8px"
+      },
+      {
+        "tag": "H3",
+        "text": "Krasimira Krasteva",
+        "cls": "team__member-name",
+        "font": "Handplayed-Serif, sans-serif",
+        "size": "28px",
+        "lh": "30.8px"
+      }
+    ],
+    "sections": [
+      {
+        "tag": "SECTION",
+        "cls": "",
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        },
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "DIV",
+        "cls": "gap-expander",
+        "rect": {
+          "x": 0,
+          "y": 64,
+          "width": 1440,
+          "height": 0,
+          "top": 64,
+          "right": 1440,
+          "bottom": 64,
+          "left": 0
+        },
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "SECTION",
+        "cls": "section_hero is--about custom-cursor-trigger z-index-changer video-trigger",
+        "rect": {
+          "x": 0,
+          "y": 64,
+          "width": 1440,
+          "height": 836,
+          "top": 64,
+          "right": 1440,
+          "bottom": 900,
+          "left": 0
+        },
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "DIV",
+        "cls": "cms-video-modal",
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        },
+        "bg": "rgba(0, 0, 0, 0.9)"
+      },
+      {
+        "tag": "DIV",
+        "cls": "section_client-logos",
+        "rect": {
+          "x": 0,
+          "y": 900,
+          "width": 1440,
+          "height": 825.84375,
+          "top": 900,
+          "right": 1440,
+          "bottom": 1725.84375,
+          "left": 0
+        },
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "DIV",
+        "cls": "section_testimonials",
+        "rect": {
+          "x": 0,
+          "y": 1725.84375,
+          "width": 1440,
+          "height": 603.96875,
+          "top": 1725.84375,
+          "right": 1440,
+          "bottom": 2329.8125,
+          "left": 0
+        },
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "SECTION",
+        "cls": "section_team",
+        "rect": {
+          "x": 0,
+          "y": 2169.8125,
+          "width": 1440,
+          "height": 3309.8125,
+          "top": 2169.8125,
+          "right": 1440,
+          "bottom": 5479.625,
+          "left": 0
+        },
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "SECTION",
+        "cls": "section_awards",
+        "rect": {
+          "x": 0,
+          "y": 5479.625,
+          "width": 1440,
+          "height": 914,
+          "top": 5479.625,
+          "right": 1440,
+          "bottom": 6393.625,
+          "left": 0
+        },
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "FOOTER",
+        "cls": "footer-main-wrapper",
+        "rect": {
+          "x": 0,
+          "y": 6393.625,
+          "width": 1440,
+          "height": 736.15625,
+          "top": 6393.625,
+          "right": 1440,
+          "bottom": 7129.78125,
+          "left": 0
+        },
+        "bg": "rgba(0, 0, 0, 0)"
+      }
+    ],
+    "navOfferRect": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "top": 0,
+      "right": 0,
+      "bottom": 0,
+      "left": 0
+    },
+    "inlineScripts": [
+      "!function(o,c){var n=c.documentElement,t=\" w-mod-\";n.className+=t+\"js\",(\"ontouchstart\"in o||o.DocumentTouch&&c instanceof DocumentTouch)&&(n.className+=t+\"touch\")}(window,document);",
+      "(function(w,i,g){w[g]=w[g]||[];if(typeof w[g].push=='function')w[g].push.apply(w[g],Array.isArray(i)?i:[i]);})(window,['G-1G8W6C48K3'],'google_tags_first_party');",
+      "window.dataLayer = window.dataLayer || [];function gtag(){dataLayer.push(arguments);}gtag('set', 'developer_id.dZGVlNj', true);gtag('set', 'developer_id.dYWYxNW', true);gtag('js', new Date());gtag('config', 'G-1G8W6C48K3');",
+      "let transitionTrigger = $(\".transition-trigger\");\nlet introDurationMS = 900;\nlet exitDurationMS = 1000;\nlet excludedClass = \"no-transition\";\n  \n// On Page Load\nif (transitionTrigger.length > 0) {\n\ttransitionTrigger.click();\n\t$(\"body\").addClass(\"no-scroll-transition\");\n\tsetTimeout(() => {$(\"body\").removeClass(\"no-scroll-transition\");}, introDurationMS);\n}\n// On Link Click\n$(\"a\").on(\"click\", function (e) {\n  if ($(this).prop(\"hostname\") == window.location.host && $(this).attr(\"href\").indexOf(\"#\") === -1 &&\n      !$(this).hasClass(excludedClass) && $(this).attr(\"target\") !== \"_blank\" && transitionTrigger.length > 0) {\n    e.preventDefault();\n\t\t$(\"body\").addClass(\"no-scroll-transition\");\n    let transitionURL = $(this).attr(\"href\");\n    transitionTrigger.click();\n    setTimeout(function () {window.location = transitionURL;}, exitDurationMS);\n  }\n});\n// On Back Button Tap\nwindow.onpageshow = function(event) {if (event.persisted) {window.location.reload()}};\n// Hide Transition on Window Width Resize\nsetTimeout(() => {$(window).on(\"resize\", function () {\nsetTimeout(() => {$(\".transition\").css(\"display\", \"none\");}, 50);});\n}, introDurationMS);",
+      "const lenis = new Lenis({\n  duration: 1.2,\n  easing: (t) => Math.min(1, 1.001 - Math.pow(2, -10 * t)), // https://www.desmos.com/calculator/brs54l4xou\n  direction: 'vertical', // vertical, horizontal\n  gestureDirection: 'vertical', // vertical, horizontal, both\n  smooth: true,\n  mouseMultiplier: 1,\n  smoothTouch: false,\n  touchMultiplier: 2,\n  infinite: false,\n  })\n\n//get scroll value\nlenis.on('scroll', ({ scroll, limit, velocity, direction, progress }) => {\n  /*console.log({ scroll, limit, velocity, direction, progress })*/\n})\n\nfunction raf(time) {\n  lenis.raf(time)\n  requestAnimationFrame(raf)\n}\n\nrequestAnimationFrame(raf)\n\n toggleLenis();\n  \n  function toggleLenis() {\n    const menu = document.querySelector(\".nav__menu--trigger\");\n    menu.addEventListener(\"click\", function() {\n      menu.classList.toggle(\"open\");\n      \n      if(menu.classList.contains(\"open\")) lenis.stop();\n      else lenis.start();\n    })\n  }",
+      "// Fade Up Animation\nvar fadeUp = anime.timeline({\n  loop: false,\n  autoplay: false,\n});\n\nfadeUp \n  .add({\n    targets: '.nav_links-text',\n    translateY: [\"140%\",0],\n    translateZ: 0,\n    opacity: [0,1],\n    easing: \"easeOutExpo\",\n    duration: 1100,\n    delay: (el, i) => 0 + 80 * i\n  });\n// Play animaton when something is clicked\n$( \".nav__menu--inner-wrapper\" ).click(function() {\n\tsetTimeout(() => {  \n\t\tfadeUp.restart();\n\t}, 600);\n});",
+      "//Set Footer Copyright Year\n  Webflow.push(function() {\n    $('.copyright-year').text(new Date().getFullYear());\n  });\n\n  \n//Cookie banner\nfunction getCookie(cname) {\n    const name = cname + \"=\";\n    const decodedCookie = decodeURIComponent(document.cookie);\n    const ca = decodedCookie.split(';');\n\n    for(let i = 0; i < ca.length; i++) {\n        let c = ca[i];\n        while (c.charAt(0) === ' ') {\n            c = c.substring(1);\n        }\n        if (c.indexOf(name) === 0) {\n            return c.substring(name.length, c.length);\n        }\n    }\n\n    return \"\";\n}\n\nfunction setCookie(cname, cvalue, exdays) {\n    const d = new Date();\n\n    d.setTime(d.getTime() + (exdays*24*60*60*1000));\n\n    const expires = \"expires=\"+ d.toUTCString();\n\n    document.cookie = cname + \"=\" + cvalue + \";\" + expires + \";path=/\";\n}\nconst cookieBanner = document.querySelector('#cookie-banner');\nconst hasCookieConsent = getCookie('cookies-consent');\n\nif (!hasCookieConsent) {\n    cookieBanner.classList.remove('cookie-message');\n}\n\nconst consentCta = cookieBanner.querySelector('#consent-cookies');\n\nconsentCta.addEventListener('click', () => {\n    cookieBanner.classList.add('cookie-message');\n    setCookie('cookies-consent', 1, 365);\n});",
+      "function setThemeFromCookie() {\n const themeState = document.getElementById('content');\n themeState.className = isThemeSelected() ? 'dark-mode' : 'light-mode';\n}\nfunction setThemeSwitchState() {\n document.getElementById('toggleTheme').checked = isThemeSelected();\n}\nfunction isThemeSelected() {\n return document.cookie.match(/theme=dark/i) != null;\n}\nfunction toggleTheme() {\n const themeState = document.getElementById('content');\n const currentState = themeState.className;\n const newState = themeState.className == 'dark-mode' ? 'light-mode' : 'dark-mode';\n themeState.className = newState;\n document.cookie = 'theme=' + (newState == 'light-mode' ? 'light' : 'dark');\n}\n(function() {\n setThemeFromCookie();\n setThemeSwitchState();\n document.getElementById('toggleTheme').onchange=toggleTheme;\n})();",
+      "//play video on hover\n$(document).on('mouseover', '.autoplay-videoo', function() { //selecting the document 1st will grab new content\n    $(this).get(0).play(); \n}); \n\n//pause video on mouse leave\n$(document).on('mouseleave', '.autoplay-videoo', function() { \n    $(this).get(0).pause(); \n});",
+      "$(document).ready(function() {\n  $('.custom-cursor-trigger, .custom-cursor-trigger-drag, .custom-cursor-trigger-is-exolore').on('mouseenter', function() {\n    $('.cursor').addClass('is--play');\n  }).on('mouseleave', function() {\n    $('.cursor').removeClass('is--play');\n  });\n});\n\n$(document).ready(function() {\n  $('.custom-cursor-trigger-drag').hover(function() {\n    $('.curosor-text.is--drag').css('opacity', 1);\n  }, function() {\n    $('.curosor-text.is--drag').css('opacity', 0);\n  });\n});\n\n$(document).ready(function() {\n  $('.custom-cursor-trigger').hover(function() {\n    $('.curosor-text.is--play').css('opacity', 1);\n  }, function() {\n    $('.curosor-text.is--play').css('opacity', 0);\n  });\n});\n\n$(document).ready(function() {\n  $('.custom-cursor-trigger-is-exolore').hover(function() {\n    $('.curosor-text.is--explore').css('opacity', 1);\n  }, function() {\n    $('.curosor-text.is--explore').css('opacity', 0);\n  });\n});",
+      "$( document ).ready(function() {\n  if ($('#content').hasClass('light-mode')) {\n    $('.black-switch').removeClass('hide');\n    $('.light-switch').addClass('hide');\n  } else {\n    $('.black-switch').addClass('hide');\n    $('.light-switch').removeClass('hide');\n  }\n});",
+      "let dropdownIds = [\"project-length\", \"select-service\", \"rights-duration\", \"director\"];\n\n  dropdownIds.forEach((id) => {\n    const select = document.getElementById(id);\n\n    select.addEventListener('change', () => {\n      if (select.value) {\n        // Set the default color to black\n        let textColor = 'black';\n\n        // Check if the parent is #content.dark-mode\n        const content = select.closest('#content');\n        if (content && content.classList.contains('dark-mode')) {\n          textColor = 'white';\n        }\n\n        // Set the text color\n        select.style.color = textColor;\n      } else {\n        // Set the text color to gray if no value is selected\n        select.style.color = '#989898';\n      }\n    });\n  });",
+      "$(\".hero__slider-main_component\").each(function (index) {\n\tconst swiper = new Swiper($(this).find(\".swiper\")[0], {\n  \tslidesPerView: 1.1,\n    speed: 700,\n    keyboard:true,\n    slideToClickedSlide: true,\n    folowFinger: false,\n    spaceBetween: 16,\n    autoplay: {\n    delay: 5000,\n },\n \t\tdisableOnInteraction: false,\n    pauseOnMouseEnter: false,\n    loop: true,\n    breakpoints: {\n    \t\t// mobile landscape\n      480: {\n      \tslidesPerView:1,\n         spaceBetween: 16,\n      },\n      // tablet\n      768: {\n      \tslidesPerView:1,\n         spaceBetween: 16,\n      },\n      // desktop\n      992: {\n      \tslidesPerView:1,\n        spaceBetween: 16,\n        simulateTouch: false,\n         }\n      },\n      pagination: {\n      el: $(this).find(\".swiper-bullet-wrapper\")[0],\n      bulletActiveClass: \"is-active\",\n      bulletClass: \"swiper-bullet\",\n      bulletElement: \"button\",\n      clickable: true\n    },         \n\t});\n});",
+      "$(\".slider-main_component\").each(function (index) {\n\tconst swiper = new Swiper($(this).find(\".swiper\")[0], {\n  \tslidesPerView: 1.1,\n    speed: 700,\n    keyboard:true,\n    folowFinger: false,\n    spaceBetween: 8,\n    breakpoints: {\n    \t\t// mobile landscape\n      480: {\n      \tslidesPerView:1,\n         spaceBetween: 8,\n      },\n      // tablet\n      768: {\n      \tslidesPerView:1.5,\n         spaceBetween: 8,\n      },\n      // desktop\n      992: {\n      \tslidesPerView:3.5,\n         spaceBetween: 8,\n          simulateTouch: false,\n         }\n      },\n       navigation: {\n      nextEl: $(this).find(\".swiper-next\")[0],\n      prevEl: $(this).find(\".swiper-prev\")[0],\n      disabledClass: \"is-disabled\"\n    },\n         \n\t});\n});",
+      "toggleVideoState();\n\nfunction toggleVideoState() {\n    const projectsContainer = document.querySelector(\".js-projects-container\");\n    projectsContainer.onclick = toggleState;\n\n    function toggleState(e) {\n        const projectWrapper = e.target.closest(\".video-trigger\");\n        const isCloseBtn = e.target.classList.contains(\"modal__close-wrapper\");\n        const isOverlay = e.target.classList.contains(\"video-overlay-closer\");\n\n        if (projectWrapper) {\n            const iframe = projectWrapper.nextElementSibling.querySelector(\"iframe\");\n            const player = new Vimeo.Player(iframe);\n            player.play();\n            lenis.stop();\n        }\n\n        if(isCloseBtn || isOverlay) {\n            const projectModal = e.target.closest(\".cms-video-modal\");\n            const iframe = projectModal.querySelector(\"iframe\");\n\n            const player = new Vimeo.Player(iframe);\n            player.pause();\n            lenis.start();\n        }\n    }\n\n}",
+      "$('.z-index-changer').click(function() {\n$('.main-wrapper').toggleClass('high-z-index');\n});",
+      "const mails = document.querySelectorAll(\".member__mail-link\");\nmails.forEach(mail => {\n    mail.onclick = (e) => e.stopPropagation();\n})"
+    ],
+    "textPreview": "Play\nExplore\nthe faces behind the hands\nView Showreel\nView Showreel\nSelected clients\nAlicja Lubenow, Marketing Manager, Benefit Systems\nTheir professionalism, calmness during shooting day, and organized process are impressive.\nManager, TED Bed\nThe company's creative and dedicated culture made it easy to work with, and we rely on their professionalism 100%.\nRyan Huffman, Executive Producer, Huffman Creative\nThey were able to take critiques and edits and turned them into deliverables and outcomes quickly and efficiently.\nAlexander Vladimirov, Brand Manager, Payhawk\nHandplayed was highly agile and quick without sacrificing quality.\nAlicja Lubenow, Marketing Manager, Benefit Systems\nTheir professionalism, calmness during shooting day, and organized process are impressive.\nManager, TED Bed\nThe company's creative and dedicated culture made it easy to work with, and we rely on their professionalism 100%.\nThe people behind handplayed\nAngel founded handplayed in the summer of 2015 and has since produced tv and internet commercials for some of the largest brands in Bulgaria, several music videos, and awarded short films. He believes in the persuasive power of film and is willing to take wild risks to get an artistic vision or an important message across.\nAngel Ivanov\nManaging Partner\nVirginia started her career at handplayed back in 2015 as an assistant producer, but now runs projects on her own with an endless curiosity for new challenges. AKA Verjo, she believes that being positive and patient is key - if you really think something could happen and work hard for it, it will ultimately happen. No matter what that thing is. She is also the co-founder of Place 167, a boutique art space in Sofia.\nVirginia Venkova\nExecutive Producer & Partner\nKrasi found her way to handplayed back in 2017. Since then, her professional versatility has allowed her to support the team in multiple ways – from coordinating and producing to even being an actress and girl - grip. Describing herself as a people’s person, Krasi draws her inspiration from communicating with others and helping them achieve their vision.\nKrasimira Krasteva\nProducer\nPassionate for storytelling, directing, and performing arts, she wishes for her professional path to be always split between the worlds of cinema and theatre. If there is one thing from the turbulent 2020 that Leda is grateful for, it is that it led her to handplayed. She believes in the power of art in all its forms and hopes that her work could leave a positive footprint in the world someday.\nLeda Dragieva\nProducer\nNicola is a self-taught filmmaker who does a bit of everything. Though he could be shooting anything from freshly baked vegan cookies to people falling in a middle of a freezing lake, his main passion is documentary storytelling and real human characters who want to make a meaningful change.\nNicola Atanasov\nDirector & DP\nAlex is a visual artist with multiple passions - from creating artworks for stickers, to building brand strateg"
+  },
+  "blog-page": {
+    "title": "Case Studies & Production Insights | Handplayed",
+    "url": "https://www.handplayed.co/blog-page",
+    "scrollH": 7501,
+    "h1": [
+      {
+        "text": "Read what excites and moves us",
+        "cls": "blog_hero-heading",
+        "font": "Handplayed-Serif, sans-serif",
+        "size": "72px",
+        "lh": "72px",
+        "fw": "300",
+        "col": "rgb(36, 36, 36)"
+      }
+    ],
+    "h2": [
+      {
+        "tag": "H2",
+        "text": "EDF",
+        "cls": "project__item-heading",
+        "font": "Satoshi, sans-serif",
+        "size": "28.8px",
+        "lh": "37.44px"
+      },
+      {
+        "tag": "H2",
+        "text": "Heartbreak Into Art: Behind Our Award-Winning Campaign for Payhawk",
+        "cls": "blog__thumbnail-heading",
+        "font": "Handplayed-Serif, sans-serif",
+        "size": "28.8px",
+        "lh": "31.68px"
+      },
+      {
+        "tag": "H2",
+        "text": "Production Service in Sofia / Bulgaria",
+        "cls": "blog__thumbnail-heading",
+        "font": "Handplayed-Serif, sans-serif",
+        "size": "28.8px",
+        "lh": "31.68px"
+      },
+      {
+        "tag": "H2",
+        "text": "handplayed joins Supercluster",
+        "cls": "blog__thumbnail-heading",
+        "font": "Handplayed-Serif, sans-serif",
+        "size": "28.8px",
+        "lh": "31.68px"
+      },
+      {
+        "tag": "H2",
+        "text": "Once Upon an Interactive Music Video Album",
+        "cls": "blog__thumbnail-heading",
+        "font": "Handplayed-Serif, sans-serif",
+        "size": "28.8px",
+        "lh": "31.68px"
+      },
+      {
+        "tag": "H2",
+        "text": "Pale Blue Dot - Passion Project Turned Into a Star",
+        "cls": "blog__thumbnail-heading",
+        "font": "Handplayed-Serif, sans-serif",
+        "size": "28.8px",
+        "lh": "31.68px"
+      },
+      {
+        "tag": "H2",
+        "text": "The Manifest Ranks handplayed Among Top Reviewed Video Production Companies Globally",
+        "cls": "blog__thumbnail-heading",
+        "font": "Handplayed-Serif, sans-serif",
+        "size": "28.8px",
+        "lh": "31.68px"
+      },
+      {
+        "tag": "H2",
+        "text": "Fine Acts Speak Louder Than Words",
+        "cls": "blog__thumbnail-heading",
+        "font": "Handplayed-Serif, sans-serif",
+        "size": "28.8px",
+        "lh": "31.68px"
+      },
+      {
+        "tag": "H2",
+        "text": "Spotlight on: handplayed's recent international recognitions",
+        "cls": "blog__thumbnail-heading",
+        "font": "Handplayed-Serif, sans-serif",
+        "size": "28.8px",
+        "lh": "31.68px"
+      },
+      {
+        "tag": "H2",
+        "text": "PayPal UK's Summer Moments in Bulgaria: a Case Study",
+        "cls": "blog__thumbnail-heading",
+        "font": "Handplayed-Serif, sans-serif",
+        "size": "28.8px",
+        "lh": "31.68px"
+      },
+      {
+        "tag": "H2",
+        "text": "A Walk Through Bulgaria: a Case Study",
+        "cls": "blog__thumbnail-heading",
+        "font": "Handplayed-Serif, sans-serif",
+        "size": "28.8px",
+        "lh": "31.68px"
+      },
+      {
+        "tag": "H2",
+        "text": "The Proposal: a Case Study",
+        "cls": "blog__thumbnail-heading",
+        "font": "Handplayed-Serif, sans-serif",
+        "size": "28.8px",
+        "lh": "31.68px"
+      },
+      {
+        "tag": "H2",
+        "text": "Cake News: a Case Study",
+        "cls": "blog__thumbnail-heading",
+        "font": "Handplayed-Serif, sans-serif",
+        "size": "28.8px",
+        "lh": "31.68px"
+      },
+      {
+        "tag": "H2",
+        "text": "handplayed x hug or handshake: meet the DOPs",
+        "cls": "blog__thumbnail-heading",
+        "font": "Handplayed-Serif, sans-serif",
+        "size": "28.8px",
+        "lh": "31.68px"
+      },
+      {
+        "tag": "H2",
+        "text": "handplayed x hug or handshake: meet the directors",
+        "cls": "blog__thumbnail-heading",
+        "font": "Handplayed-Serif, sans-serif",
+        "size": "28.8px",
+        "lh": "31.68px"
+      }
+    ],
+    "sections": [
+      {
+        "tag": "SECTION",
+        "cls": "",
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        },
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "DIV",
+        "cls": "gap-expander",
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 1440,
+          "height": 0,
+          "top": 0,
+          "right": 1440,
+          "bottom": 0,
+          "left": 0
+        },
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "SECTION",
+        "cls": "section_hero is--blog",
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 1440,
+          "height": 6831.578125,
+          "top": 0,
+          "right": 1440,
+          "bottom": 6831.578125,
+          "left": 0
+        },
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "FOOTER",
+        "cls": "footer-main-wrapper",
+        "rect": {
+          "x": 0,
+          "y": 6831.578125,
+          "width": 1440,
+          "height": 668.96875,
+          "top": 6831.578125,
+          "right": 1440,
+          "bottom": 7500.546875,
+          "left": 0
+        },
+        "bg": "rgb(240, 240, 240)"
+      }
+    ],
+    "navOfferRect": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "top": 0,
+      "right": 0,
+      "bottom": 0,
+      "left": 0
+    },
+    "inlineScripts": [
+      "!function(o,c){var n=c.documentElement,t=\" w-mod-\";n.className+=t+\"js\",(\"ontouchstart\"in o||o.DocumentTouch&&c instanceof DocumentTouch)&&(n.className+=t+\"touch\")}(window,document);",
+      "(function(w,i,g){w[g]=w[g]||[];if(typeof w[g].push=='function')w[g].push.apply(w[g],Array.isArray(i)?i:[i]);})(window,['G-1G8W6C48K3'],'google_tags_first_party');",
+      "window.dataLayer = window.dataLayer || [];function gtag(){dataLayer.push(arguments);}gtag('set', 'developer_id.dZGVlNj', true);gtag('set', 'developer_id.dYWYxNW', true);gtag('js', new Date());gtag('config', 'G-1G8W6C48K3');",
+      "let transitionTrigger = $(\".transition-trigger\");\nlet introDurationMS = 900;\nlet exitDurationMS = 1000;\nlet excludedClass = \"no-transition\";\n  \n// On Page Load\nif (transitionTrigger.length > 0) {\n\ttransitionTrigger.click();\n\t$(\"body\").addClass(\"no-scroll-transition\");\n\tsetTimeout(() => {$(\"body\").removeClass(\"no-scroll-transition\");}, introDurationMS);\n}\n// On Link Click\n$(\"a\").on(\"click\", function (e) {\n  if ($(this).prop(\"hostname\") == window.location.host && $(this).attr(\"href\").indexOf(\"#\") === -1 &&\n      !$(this).hasClass(excludedClass) && $(this).attr(\"target\") !== \"_blank\" && transitionTrigger.length > 0) {\n    e.preventDefault();\n\t\t$(\"body\").addClass(\"no-scroll-transition\");\n    let transitionURL = $(this).attr(\"href\");\n    transitionTrigger.click();\n    setTimeout(function () {window.location = transitionURL;}, exitDurationMS);\n  }\n});\n// On Back Button Tap\nwindow.onpageshow = function(event) {if (event.persisted) {window.location.reload()}};\n// Hide Transition on Window Width Resize\nsetTimeout(() => {$(window).on(\"resize\", function () {\nsetTimeout(() => {$(\".transition\").css(\"display\", \"none\");}, 50);});\n}, introDurationMS);",
+      "const lenis = new Lenis({\n  duration: 1.2,\n  easing: (t) => Math.min(1, 1.001 - Math.pow(2, -10 * t)), // https://www.desmos.com/calculator/brs54l4xou\n  direction: 'vertical', // vertical, horizontal\n  gestureDirection: 'vertical', // vertical, horizontal, both\n  smooth: true,\n  mouseMultiplier: 1,\n  smoothTouch: false,\n  touchMultiplier: 2,\n  infinite: false,\n  })\n\n//get scroll value\nlenis.on('scroll', ({ scroll, limit, velocity, direction, progress }) => {\n  /*console.log({ scroll, limit, velocity, direction, progress })*/\n})\n\nfunction raf(time) {\n  lenis.raf(time)\n  requestAnimationFrame(raf)\n}\n\nrequestAnimationFrame(raf)\n\n toggleLenis();\n  \n  function toggleLenis() {\n    const menu = document.querySelector(\".nav__menu--trigger\");\n    menu.addEventListener(\"click\", function() {\n      menu.classList.toggle(\"open\");\n      \n      if(menu.classList.contains(\"open\")) lenis.stop();\n      else lenis.start();\n    })\n  }",
+      "// Fade Up Animation\nvar fadeUp = anime.timeline({\n  loop: false,\n  autoplay: false,\n});\n\nfadeUp \n  .add({\n    targets: '.nav_links-text',\n    translateY: [\"140%\",0],\n    translateZ: 0,\n    opacity: [0,1],\n    easing: \"easeOutExpo\",\n    duration: 1100,\n    delay: (el, i) => 0 + 80 * i\n  });\n// Play animaton when something is clicked\n$( \".nav__menu--inner-wrapper\" ).click(function() {\n\tsetTimeout(() => {  \n\t\tfadeUp.restart();\n\t}, 600);\n});",
+      "//Set Footer Copyright Year\n  Webflow.push(function() {\n    $('.copyright-year').text(new Date().getFullYear());\n  });\n\n  \n//Cookie banner\nfunction getCookie(cname) {\n    const name = cname + \"=\";\n    const decodedCookie = decodeURIComponent(document.cookie);\n    const ca = decodedCookie.split(';');\n\n    for(let i = 0; i < ca.length; i++) {\n        let c = ca[i];\n        while (c.charAt(0) === ' ') {\n            c = c.substring(1);\n        }\n        if (c.indexOf(name) === 0) {\n            return c.substring(name.length, c.length);\n        }\n    }\n\n    return \"\";\n}\n\nfunction setCookie(cname, cvalue, exdays) {\n    const d = new Date();\n\n    d.setTime(d.getTime() + (exdays*24*60*60*1000));\n\n    const expires = \"expires=\"+ d.toUTCString();\n\n    document.cookie = cname + \"=\" + cvalue + \";\" + expires + \";path=/\";\n}\nconst cookieBanner = document.querySelector('#cookie-banner');\nconst hasCookieConsent = getCookie('cookies-consent');\n\nif (!hasCookieConsent) {\n    cookieBanner.classList.remove('cookie-message');\n}\n\nconst consentCta = cookieBanner.querySelector('#consent-cookies');\n\nconsentCta.addEventListener('click', () => {\n    cookieBanner.classList.add('cookie-message');\n    setCookie('cookies-consent', 1, 365);\n});",
+      "function setThemeFromCookie() {\n const themeState = document.getElementById('content');\n themeState.className = isThemeSelected() ? 'dark-mode' : 'light-mode';\n}\nfunction setThemeSwitchState() {\n document.getElementById('toggleTheme').checked = isThemeSelected();\n}\nfunction isThemeSelected() {\n return document.cookie.match(/theme=dark/i) != null;\n}\nfunction toggleTheme() {\n const themeState = document.getElementById('content');\n const currentState = themeState.className;\n const newState = themeState.className == 'dark-mode' ? 'light-mode' : 'dark-mode';\n themeState.className = newState;\n document.cookie = 'theme=' + (newState == 'light-mode' ? 'light' : 'dark');\n}\n(function() {\n setThemeFromCookie();\n setThemeSwitchState();\n document.getElementById('toggleTheme').onchange=toggleTheme;\n})();",
+      "//play video on hover\n$(document).on('mouseover', '.autoplay-videoo', function() { //selecting the document 1st will grab new content\n    $(this).get(0).play(); \n}); \n\n//pause video on mouse leave\n$(document).on('mouseleave', '.autoplay-videoo', function() { \n    $(this).get(0).pause(); \n});",
+      "$(document).ready(function() {\n  $('.custom-cursor-trigger, .custom-cursor-trigger-drag, .custom-cursor-trigger-is-exolore').on('mouseenter', function() {\n    $('.cursor').addClass('is--play');\n  }).on('mouseleave', function() {\n    $('.cursor').removeClass('is--play');\n  });\n});\n\n$(document).ready(function() {\n  $('.custom-cursor-trigger-drag').hover(function() {\n    $('.curosor-text.is--drag').css('opacity', 1);\n  }, function() {\n    $('.curosor-text.is--drag').css('opacity', 0);\n  });\n});\n\n$(document).ready(function() {\n  $('.custom-cursor-trigger').hover(function() {\n    $('.curosor-text.is--play').css('opacity', 1);\n  }, function() {\n    $('.curosor-text.is--play').css('opacity', 0);\n  });\n});\n\n$(document).ready(function() {\n  $('.custom-cursor-trigger-is-exolore').hover(function() {\n    $('.curosor-text.is--explore').css('opacity', 1);\n  }, function() {\n    $('.curosor-text.is--explore').css('opacity', 0);\n  });\n});",
+      "$( document ).ready(function() {\n  if ($('#content').hasClass('light-mode')) {\n    $('.black-switch').removeClass('hide');\n    $('.light-switch').addClass('hide');\n  } else {\n    $('.black-switch').addClass('hide');\n    $('.light-switch').removeClass('hide');\n  }\n});",
+      "let dropdownIds = [\"project-length\", \"select-service\", \"rights-duration\", \"director\"];\n\n  dropdownIds.forEach((id) => {\n    const select = document.getElementById(id);\n\n    select.addEventListener('change', () => {\n      if (select.value) {\n        // Set the default color to black\n        let textColor = 'black';\n\n        // Check if the parent is #content.dark-mode\n        const content = select.closest('#content');\n        if (content && content.classList.contains('dark-mode')) {\n          textColor = 'white';\n        }\n\n        // Set the text color\n        select.style.color = textColor;\n      } else {\n        // Set the text color to gray if no value is selected\n        select.style.color = '#989898';\n      }\n    });\n  });",
+      "const wordsPerMinute = 150;\nconst secondsPerImage = 10;\n\nconst cards = document.querySelectorAll (\".blog_item\");\n\nfor (const card of cards) {\nconst blogPostHome = card.querySelector (\".blog-post\");\nconst words = blogPostHome.textContent.split(\" \").length;\nconst images = blogPostHome.getElementsByTagName(\"img\").length;\n\nconst totalMinutes = Math.floor((words /wordsPerMinute) + (images * secondsPerImage / 60));\nconst totalSeconds = (words / wordsPerMinute) * 60 + (images * secondsPerImage);\n\nconst readTimeDiv = card.querySelector(\".is-read-time\");\n\nif (totalSeconds < 60) {\n    readTimeDiv.textContent = `1 min read`;\n} else if (totalMinutes === 1) {\n    readTimeDiv.textContent = `1 min read`;\n} else {\n    readTimeDiv.textContent = `${totalMinutes} min read`;\n}\n}"
+    ],
+    "textPreview": "Play\nExplore\nRead what excites and moves us\nAll\nCase studies\nBlog\nHeartbreak Into Art: Behind Our Award-Winning Campaign for Payhawk\nCase studies\nOctober 9, 2026\nProduction Service in Sofia / Bulgaria\nBlog\nAugust 5, 2026\nhandplayed joins Supercluster\nBlog\nJune 11, 2026\nOnce Upon an Interactive Music Video Album\nCase studies\nMarch 24, 2026\nPale Blue Dot - Passion Project Turned Into a Star\nBlog\nJan 09, 2023\nThe Manifest Ranks handplayed Among Top Reviewed Video Production Companies Globally\nBlog\nDec 12, 2022\nFine Acts Speak Louder Than Words\nCase studies\nNov 09, 2022\nSpotlight on: handplayed's recent international recognitions\nBlog\nMay 30, 2022\nPayPal UK's Summer Moments in Bulgaria: a Case Study\nCase studies\nJun 24, 2021\nA Walk Through Bulgaria: a Case Study\nBlog\nJun 09, 2021\nThe Proposal: a Case Study\nBlog\nJun 09, 2021\nCake News: a Case Study\nCase studies\nJun 09, 2021\nhandplayed x hug or handshake: meet the DOPs\nCase studies\nDec 29, 2021\nhandplayed x hug or handshake: meet the directors\nCase studies\nDec 22, 2021\nonce upon an interactive album\nCase studies\nDec 22, 2021\nGDPR Compliance\nCase studies\nMar 27, 2024\nTomislav Mihaylov - Chocho | Attention to detail, please\nBlog\nApr 08, 2020\ncovINSPIRATION | Directors' Choice\nCase studies\nApr 16, 2020\nMirela Vasileva – The Kite Runner\nBlog\nMar 20, 2020\nMilen Apostolov: Music Is The Highest Human Revelation\nBlog\nDec 11, 2019\nDimitris Georgiev - I Want My Life To Be a Bertolucci Movie\nBlog\nSep 17, 2019\nYordan Georgiev - Move Heaven And Earth\nBlog\nAug 12, 2019\nRe-cap of this year’s FARA2018\nBlog\nMay 28, 2019\nNikolay Kirkov - The One Whose Eyes Light Up Talking About His Work\nBlog\nMay 28, 2019\nPhilippe Morozov - There Are As Many Stories To Tell As There Are In Real Life\nBlog\nMay 28, 2019\nDaniela Ivanova, GARDEROB - Style Comes From Within\nBlog\nJun 12, 2019\nJohana Trayanova - Like Father, Like Daughter\nBlog\nJun 12, 201\nDamian Dimitrov - Camera & Intuition\nBlog\nJun 12, 2019\nAndrea Popova - Follow Your Own Inner Compass\nBlog\nMar 19, 2020\nHave an idea?\n\nDrop us a line.\nInquiries\n+359 877 161 266\nhola@handplayed.co\n30 Hristo Belchev str. , Sofia, Bulgaria\n8 Emalaan str. , Amsterdam, The Netherlands\nPages\nWork\nWork\nServices\nServices\nAbout\nAbout\nBlog\nBlog\nSocial\nVimeo\nVimeo\nInstagram\nInstagram\nFacebook\nFacebook\nMedium\nMedium\n©2026 All Rights reserved\nDesign and development by StanVision"
+  },
+  "get-an-offer": {
+    "title": "Handplayed | Get an offer",
+    "url": "https://www.handplayed.co/get-an-offer",
+    "scrollH": 964,
+    "h1": [
+      {
+        "text": "Let's makesomething, you and us",
+        "cls": "form-heading",
+        "font": "Handplayed-Serif, sans-serif",
+        "size": "72px",
+        "lh": "72px",
+        "fw": "300",
+        "col": "rgb(36, 36, 36)"
+      },
+      {
+        "text": "Let's create something great together",
+        "cls": "form-heading is-mobile",
+        "font": "Handplayed-Serif, sans-serif",
+        "size": "72px",
+        "lh": "72px",
+        "fw": "300",
+        "col": "rgb(36, 36, 36)"
+      }
+    ],
+    "h2": [
+      {
+        "tag": "H2",
+        "text": "EDF",
+        "cls": "project__item-heading",
+        "font": "Satoshi, sans-serif",
+        "size": "28.8px",
+        "lh": "37.44px"
+      },
+      {
+        "tag": "H2",
+        "text": "Prefer to talk to us:",
+        "cls": "p-body is--opacity-04",
+        "font": "Satoshi, sans-serif",
+        "size": "20px",
+        "lh": "28px"
+      },
+      {
+        "tag": "H2",
+        "text": "Prefer to talk to us:",
+        "cls": "p-body is--opacity-04",
+        "font": "Satoshi, sans-serif",
+        "size": "20px",
+        "lh": "28px"
+      }
+    ],
+    "sections": [
+      {
+        "tag": "SECTION",
+        "cls": "",
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        },
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "DIV",
+        "cls": "offer__contacts-parent",
+        "rect": {
+          "x": 0,
+          "y": 64,
+          "width": 1440,
+          "height": 84.375,
+          "top": 64,
+          "right": 1440,
+          "bottom": 148.375,
+          "left": 0
+        },
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "DIV",
+        "cls": "contact_wrapper-parent",
+        "rect": {
+          "x": 0,
+          "y": 64,
+          "width": 1440,
+          "height": 900,
+          "top": 64,
+          "right": 1440,
+          "bottom": 964,
+          "left": 0
+        },
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "SECTION",
+        "cls": "section_hero is--offer",
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 1440,
+          "height": 836,
+          "top": 0,
+          "right": 1440,
+          "bottom": 836,
+          "left": 0
+        },
+        "bg": "rgba(0, 0, 0, 0)"
+      }
+    ],
+    "navOfferRect": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "top": 0,
+      "right": 0,
+      "bottom": 0,
+      "left": 0
+    },
+    "inlineScripts": [
+      "!function(o,c){var n=c.documentElement,t=\" w-mod-\";n.className+=t+\"js\",(\"ontouchstart\"in o||o.DocumentTouch&&c instanceof DocumentTouch)&&(n.className+=t+\"touch\")}(window,document);",
+      "(function(w,i,g){w[g]=w[g]||[];if(typeof w[g].push=='function')w[g].push.apply(w[g],Array.isArray(i)?i:[i]);})(window,['G-1G8W6C48K3'],'google_tags_first_party');",
+      "window.dataLayer = window.dataLayer || [];function gtag(){dataLayer.push(arguments);}gtag('set', 'developer_id.dZGVlNj', true);gtag('set', 'developer_id.dYWYxNW', true);gtag('js', new Date());gtag('config', 'G-1G8W6C48K3');",
+      "let transitionTrigger = $(\".transition-trigger\");\nlet introDurationMS = 900;\nlet exitDurationMS = 1000;\nlet excludedClass = \"no-transition\";\n  \n// On Page Load\nif (transitionTrigger.length > 0) {\n\ttransitionTrigger.click();\n\t$(\"body\").addClass(\"no-scroll-transition\");\n\tsetTimeout(() => {$(\"body\").removeClass(\"no-scroll-transition\");}, introDurationMS);\n}\n// On Link Click\n$(\"a\").on(\"click\", function (e) {\n  if ($(this).prop(\"hostname\") == window.location.host && $(this).attr(\"href\").indexOf(\"#\") === -1 &&\n      !$(this).hasClass(excludedClass) && $(this).attr(\"target\") !== \"_blank\" && transitionTrigger.length > 0) {\n    e.preventDefault();\n\t\t$(\"body\").addClass(\"no-scroll-transition\");\n    let transitionURL = $(this).attr(\"href\");\n    transitionTrigger.click();\n    setTimeout(function () {window.location = transitionURL;}, exitDurationMS);\n  }\n});\n// On Back Button Tap\nwindow.onpageshow = function(event) {if (event.persisted) {window.location.reload()}};\n// Hide Transition on Window Width Resize\nsetTimeout(() => {$(window).on(\"resize\", function () {\nsetTimeout(() => {$(\".transition\").css(\"display\", \"none\");}, 50);});\n}, introDurationMS);",
+      "const lenis = new Lenis({\n  duration: 1.2,\n  easing: (t) => Math.min(1, 1.001 - Math.pow(2, -10 * t)), // https://www.desmos.com/calculator/brs54l4xou\n  direction: 'vertical', // vertical, horizontal\n  gestureDirection: 'vertical', // vertical, horizontal, both\n  smooth: true,\n  mouseMultiplier: 1,\n  smoothTouch: false,\n  touchMultiplier: 2,\n  infinite: false,\n  })\n\n//get scroll value\nlenis.on('scroll', ({ scroll, limit, velocity, direction, progress }) => {\n  /*console.log({ scroll, limit, velocity, direction, progress })*/\n})\n\nfunction raf(time) {\n  lenis.raf(time)\n  requestAnimationFrame(raf)\n}\n\nrequestAnimationFrame(raf)\n\n toggleLenis();\n  \n  function toggleLenis() {\n    const menu = document.querySelector(\".nav__menu--trigger\");\n    menu.addEventListener(\"click\", function() {\n      menu.classList.toggle(\"open\");\n      \n      if(menu.classList.contains(\"open\")) lenis.stop();\n      else lenis.start();\n    })\n  }",
+      "// Fade Up Animation\nvar fadeUp = anime.timeline({\n  loop: false,\n  autoplay: false,\n});\n\nfadeUp \n  .add({\n    targets: '.nav_links-text',\n    translateY: [\"140%\",0],\n    translateZ: 0,\n    opacity: [0,1],\n    easing: \"easeOutExpo\",\n    duration: 1100,\n    delay: (el, i) => 0 + 80 * i\n  });\n// Play animaton when something is clicked\n$( \".nav__menu--inner-wrapper\" ).click(function() {\n\tsetTimeout(() => {  \n\t\tfadeUp.restart();\n\t}, 600);\n});",
+      "//Set Footer Copyright Year\n  Webflow.push(function() {\n    $('.copyright-year').text(new Date().getFullYear());\n  });\n\n  \n//Cookie banner\nfunction getCookie(cname) {\n    const name = cname + \"=\";\n    const decodedCookie = decodeURIComponent(document.cookie);\n    const ca = decodedCookie.split(';');\n\n    for(let i = 0; i < ca.length; i++) {\n        let c = ca[i];\n        while (c.charAt(0) === ' ') {\n            c = c.substring(1);\n        }\n        if (c.indexOf(name) === 0) {\n            return c.substring(name.length, c.length);\n        }\n    }\n\n    return \"\";\n}\n\nfunction setCookie(cname, cvalue, exdays) {\n    const d = new Date();\n\n    d.setTime(d.getTime() + (exdays*24*60*60*1000));\n\n    const expires = \"expires=\"+ d.toUTCString();\n\n    document.cookie = cname + \"=\" + cvalue + \";\" + expires + \";path=/\";\n}\nconst cookieBanner = document.querySelector('#cookie-banner');\nconst hasCookieConsent = getCookie('cookies-consent');\n\nif (!hasCookieConsent) {\n    cookieBanner.classList.remove('cookie-message');\n}\n\nconst consentCta = cookieBanner.querySelector('#consent-cookies');\n\nconsentCta.addEventListener('click', () => {\n    cookieBanner.classList.add('cookie-message');\n    setCookie('cookies-consent', 1, 365);\n});",
+      "function setThemeFromCookie() {\n const themeState = document.getElementById('content');\n themeState.className = isThemeSelected() ? 'dark-mode' : 'light-mode';\n}\nfunction setThemeSwitchState() {\n document.getElementById('toggleTheme').checked = isThemeSelected();\n}\nfunction isThemeSelected() {\n return document.cookie.match(/theme=dark/i) != null;\n}\nfunction toggleTheme() {\n const themeState = document.getElementById('content');\n const currentState = themeState.className;\n const newState = themeState.className == 'dark-mode' ? 'light-mode' : 'dark-mode';\n themeState.className = newState;\n document.cookie = 'theme=' + (newState == 'light-mode' ? 'light' : 'dark');\n}\n(function() {\n setThemeFromCookie();\n setThemeSwitchState();\n document.getElementById('toggleTheme').onchange=toggleTheme;\n})();",
+      "//play video on hover\n$(document).on('mouseover', '.autoplay-videoo', function() { //selecting the document 1st will grab new content\n    $(this).get(0).play(); \n}); \n\n//pause video on mouse leave\n$(document).on('mouseleave', '.autoplay-videoo', function() { \n    $(this).get(0).pause(); \n});",
+      "$(document).ready(function() {\n  $('.custom-cursor-trigger, .custom-cursor-trigger-drag, .custom-cursor-trigger-is-exolore').on('mouseenter', function() {\n    $('.cursor').addClass('is--play');\n  }).on('mouseleave', function() {\n    $('.cursor').removeClass('is--play');\n  });\n});\n\n$(document).ready(function() {\n  $('.custom-cursor-trigger-drag').hover(function() {\n    $('.curosor-text.is--drag').css('opacity', 1);\n  }, function() {\n    $('.curosor-text.is--drag').css('opacity', 0);\n  });\n});\n\n$(document).ready(function() {\n  $('.custom-cursor-trigger').hover(function() {\n    $('.curosor-text.is--play').css('opacity', 1);\n  }, function() {\n    $('.curosor-text.is--play').css('opacity', 0);\n  });\n});\n\n$(document).ready(function() {\n  $('.custom-cursor-trigger-is-exolore').hover(function() {\n    $('.curosor-text.is--explore').css('opacity', 1);\n  }, function() {\n    $('.curosor-text.is--explore').css('opacity', 0);\n  });\n});",
+      "$( document ).ready(function() {\n  if ($('#content').hasClass('light-mode')) {\n    $('.black-switch').removeClass('hide');\n    $('.light-switch').addClass('hide');\n  } else {\n    $('.black-switch').addClass('hide');\n    $('.light-switch').removeClass('hide');\n  }\n});",
+      "let dropdownIds = [\"project-length\", \"select-service\", \"rights-duration\", \"director\"];\n\n  dropdownIds.forEach((id) => {\n    const select = document.getElementById(id);\n\n    select.addEventListener('change', () => {\n      if (select.value) {\n        // Set the default color to black\n        let textColor = 'black';\n\n        // Check if the parent is #content.dark-mode\n        const content = select.closest('#content');\n        if (content && content.classList.contains('dark-mode')) {\n          textColor = 'white';\n        }\n\n        // Set the text color\n        select.style.color = textColor;\n      } else {\n        // Set the text color to gray if no value is selected\n        select.style.color = '#989898';\n      }\n    });\n  });",
+      "getAnOffer();\n    changeTabs();\n    calendar();\n    function getAnOffer() {\n      const form = document.getElementById(\"wf-form-client-form\");\n      const isField = (field, fieldName) =>\n        field.getAttribute(\"name\") === fieldName;\n      const stepOne = { name: false, email: false, phone: false };\n      const stepTwo = {\n        projectType: false,\n        projectLength: false,\n        rightsDuration: false,\n        deadline: false,\n        projectUsage: false,\n        script: false,\n      };\n      const prevBtn = document.querySelector(\".button.button--prev\");\n      const nextBtn = document.querySelector(\".button.button--next\");\n      const fieldEmail = form.querySelector(\"[type='email']\");\n      form.setAttribute(\"data-step-one\", false);\n      form.setAttribute(\"data-step-two\", false);\n      form.addEventListener(\"input\", function (e) {\n        const stepOneActive = document.querySelector(\n          \"[data-w-tab='you'].w--current\"\n        );\n        const stepTwoActive = document.querySelector(\n          \"[data-w-tab='project'].w--current\"\n        );\n        if (stepOneActive) {\n          nextBtn.classList.remove(\"active\");\n          prevBtn.classList.remove(\"active\");\n          form.setAttribute(\"data-step-one\", false);\n          if (isField(e.target, \"Name\")) {\n            fromatText(e.target);\n            if (isEmpty(e.target)) stepOne.name = false;\n            else stepOne.name = true;\n          }\n          if (isField(e.target, \"email\")) {\n            if (isEmpty(e.target)) stepOne.email = false;\n            else if (!isEmail(e.target)) stepOne.email = false;\n            else stepOne.email = true;\n          }\n          if (isField(e.target, \"phone_number\")) {\n            formatNumber(e.target);\n            if (isEmpty(e.target)) stepOne.phone = false;\n            else stepOne.phone = true;\n          }\n          if (stepOne.name && stepOne.email && stepOne.phone) {\n            nextBtn.classList.add(\"active\");\n            form.setAttribute(\"data-step-one\", true);\n          }\n        }\n        if (stepTwoActive) {\n          nextBtn.classList.remove(\"active\");\n          prevBtn.classList.add(\"active\");\n          form.setAttribute(\"data-step-two\", false);\n          if (isField(e.target, \"Project-type\")) {\n            if (isEmpty(e.target)) stepTwo.projectType = false;\n            else stepTwo.projectType = true;\n          }\n          if (isField(e.target, \"Project-length\")) {\n            if (isEmpty(e.target)) stepTwo.projectLength = false;\n            else stepTwo.projectLength = true;\n          }\n          if (isField(e.target, \"Rights-duration\")) {\n            if (isEmpty(e.target)) stepTwo.rightsDuration = false;\n            else stepTwo.rightsDuration = true;\n          }\n          if (isEmpty(this.querySelector(\"[name='Deadline']\")))\n            stepTwo.deadline = false;\n          else stepTwo.deadline = true;\n          if (!this.querySelector(\"input[type='checkbox']:checked\"))\n            stepTwo.projectUsage = false;\n          else stepTwo.projectUsage = true;\n          if (!this.querySelector(\"input[type='radio']:checked\"))\n            stepTwo.script = false;\n          else stepTwo.script = true;\n          if (\n            this.querySelector(\"input[type='radio']:checked\")?.value === \"yes\" &&\n            e.target.getAttribute(\"value\") === \"yes\"\n          ) {\n            this.querySelector(\"textarea[name='Link']\").focus();\n          }\n          if (\n            stepTwo.projectType &&\n            stepTwo.projectLength &&\n            stepTwo.rightsDuration &&\n            stepTwo.projectUsage &&\n            stepTwo.deadline &&\n            stepTwo.script\n          ) {\n            nextBtn.classList.add(\"active\");\n            form.setAttribute(\"data-step-two\", true);\n          }\n        }\n      });\n      fieldEmail.addEventListener(\"change\", function () {\n        if (!isEmail(this)) this.classList.add(\"not-valid\");\n        else this.classList.remove(\"not-valid\");\n      });\n      function isEmpty(field) {\n        if (!field.value.trim()) return true;\n        else return false;\n      }\n      function isEmail(field) {\n        const regEx =\n          /^(([^<>()[\\]\\.,;:\\s@\\\"]+(\\.[^<>()[\\]\\.,;:\\s@\\\"]+)*)|(\\\".+\\\"))@(([^<>()[\\]\\.,;:\\s@\\\"]+\\.)+[^<>()[\\]\\.,;:\\s@\\\"]{2,})$/i;\n        if (field.value.match(regEx)) return true;\n        else return false;\n      }\n      function fromatText(field) {\n        const regEx = /[0-9]/gm;\n        if (field.value.match(regEx)) {\n          let value = field.value.slice(0, -1);\n          field.value = value;\n        }\n      }\n      function formatNumber(field) {\n        const regEx = /[0-9,\\-,(,),+]/gm;\n        if (!field.value.match(regEx)) field.value = \"\";\n        else field.value = field.value.match(regEx).join(\"\");\n      }\n    }\n    function changeTabs() {\n      const prevBtn = document.querySelector(\".button--prev\");\n      const nextBtn = document.querySelector(\".button--next\");\n      nextBtn.addEventListener(\"click\", changeTab);\n      prevBtn.addEventListener(\"click\", changeTab);\n      function changeTab() {\n        const currentTab = document.querySelector(\".w-tab-link.w--current\");\n        const nextTab = currentTab.nextElementSibling;\n        const prevTab = currentTab.previousElementSibling;\n        const isPrevBtn = this.classList.contains(\"button--prev\");\n        const isNextBtn = this.classList.contains(\"button--next\");\n        const blocCounters = document.querySelectorAll(\"[bloc='counter']\");\n        const form = document.getElementById(\"wf-form-client-form\");\n        const submitBtn = form.querySelector(\"input[type='submit']\");\n        const stepOneStatus = form.getAttribute(\"data-step-one\");\n        const stepTwoStatus = form.getAttribute(\"data-step-two\");\n        if (isPrevBtn) {\n          prevTab.click();\n          if (prevTab.getAttribute(\"data-w-tab\") === \"you\") {\n            blocCounters.forEach((counter) => (counter.style.top = \"0\"));\n            prevBtn.classList.remove(\"active\");\n            prevBtn.classList.remove(\"show\");\n            if (stepOneStatus === \"true\") nextBtn.classList.add(\"active\");\n            else nextBtn.classList.remove(\"active\");\n\n            moveButtonContainer({\n              tabAttribute: prevTab.getAttribute(\"data-w-tab\"),\n              appendForm: true,\n              classRemove: \"moved\"\n            });\n          }\n          if (prevTab.getAttribute(\"data-w-tab\") === \"project\") {\n            blocCounters.forEach((counter) => (counter.style.top = \"-90%\"));\n            prevBtn.classList.add(\"active\");\n            nextBtn.querySelector(\".offer__button-label\").textContent = \"Next\";\n\n            moveButtonContainer({\n              tabAttribute: prevTab.getAttribute(\"data-w-tab\"),\n              classAdd: \"moved\"\n            });\n          }\n        }\n        if (isNextBtn) {\n          if (!nextTab) return submitBtn.click();\n          nextTab.click();\n          if (nextTab.getAttribute(\"data-w-tab\") === \"project\") {\n            blocCounters.forEach((counter) => (counter.style.top = \"-90%\"));\n            prevBtn.classList.add(\"active\");\n            prevBtn.classList.add(\"show\");\n            if (stepTwoStatus === \"true\") nextBtn.classList.add(\"active\");\n            else nextBtn.classList.remove(\"active\");\n\n            moveButtonContainer({\n              tabAttribute: nextTab.getAttribute(\"data-w-tab\"),\n              classAdd: \"moved\"\n            });\n\n          }\n          if (nextTab.getAttribute(\"data-w-tab\") === \"final\") {\n            nextBtn.querySelector(\".offer__button-label\").textContent = \"Submit\";\n            blocCounters.forEach((counter) => (counter.style.top = \"-180%\"));\n            prevBtn.classList.add(\"active\");\n\n            moveButtonContainer({\n              tabAttribute: nextTab.getAttribute(\"data-w-tab\"),\n              classAdd: \"moved\"\n            });\n          }\n        }\n      }\n    }\n\n    function moveButtonContainer(config) {\n      const tab = document.querySelector(`.tab-panel[data-w-tab=${config.tabAttribute}]`).firstElementChild;\n      const buttonsContainer = document.querySelector(\".offer__buttons-wrapper[bloc='meeting-summary']\");\n      const contactForm = document.querySelector(\"[name='email-form-3']\");\n\n      if(config.appendForm) contactForm.appendChild(buttonsContainer);\n      else tab.appendChild(buttonsContainer);\n      \n      if (config.classRemove) return buttonsContainer.classList.remove(config.classRemove);\n      if (buttonsContainer.classList.contains(config.classAdd)) return;\n\n      buttonsContainer.classList.add(config.classAdd);\n    }\n\n    function calendar() {\n      $(document).ready(function () {\n        $('[data-toggle=\"datepicker\"]').datepicker({\n          format: \"mm-dd-yyyy\",\n        });\n        $('[data-toggle=\"datepicker\"]').attr(\"readonly\", \"\");\n        $('[data-toggle=\"datepicker\"]').on(\"pick.datepicker\", function (e) {\n          const $form = $(\"#wf-form-client-form\");\n          setTimeout(() => $form[0].dispatchEvent(new Event(\"input\")), 100);\n        });\n      });\n    }",
+      "$(document).ready(function() {\n    $('.error-message-trigger').hover(function() {\n      if (!$('.button.is--humongus.is--main.button--next.w-inline-block.w--current').hasClass('active')) {\n        $('.form-error-message').stop().animate({opacity: '1'}, 200);\n      }\n    }, function() {\n      $('.form-error-message').stop().animate({opacity: '0'}, 200);\n    });\n\n    $('.form-error-message').hover(function() {\n      $(this).stop().animate({opacity: '1'}, 200);\n    }, function() {\n      if (!$('.button.is--humongus.is--main.button--next.w-inline-block.w--current').hasClass('active')) {\n        $(this).stop().animate({opacity: '0'}, 200);\n      }\n    });\n\n    if ($('.button.is--humongus.is--main.button--next.w-inline-block.w--current').hasClass('active')) {\n      $('.form-error-message').css({opacity: '0'});\n    }\n  });"
+    ],
+    "textPreview": "Play\nExplore\nPrefer to talk to us:\n+359 877 161 266\nhola@handplayed.co\nA little bit about yourself\nWhat is your name and how can we get back to you?\nPrev\nNext\nNot all required fields are filled.\nLet's make\nsomething,\nyou and us\nABOUT YOU...\nABOUT THE PROJECT...\nFINAL DETAILS...\n1\n\n2\n\n3\n\n3\n/\n3"
+  },
+  "project-edf": {
+    "title": "EDF | Commercial by Handplayed",
+    "url": "https://www.handplayed.co/projects/edf-les-surprises",
+    "scrollH": 4055,
+    "h1": [
+      {
+        "text": "EDF",
+        "cls": "is--bgtext-white is--lighter is-project-h1",
+        "font": "Handplayed-Serif, sans-serif",
+        "size": "88px",
+        "lh": "88px",
+        "fw": "300",
+        "col": "rgb(255, 255, 255)"
+      }
+    ],
+    "h2": [
+      {
+        "tag": "H2",
+        "text": "EDF",
+        "cls": "project__item-heading",
+        "font": "Satoshi, sans-serif",
+        "size": "28.8px",
+        "lh": "37.44px"
+      },
+      {
+        "tag": "H2",
+        "text": "Les Surprises",
+        "cls": "h1 is--bgtext-white is--project-headline",
+        "font": "Handplayed-Serif, sans-serif",
+        "size": "88px",
+        "lh": "88px"
+      },
+      {
+        "tag": "H2",
+        "text": "Crew list",
+        "cls": "",
+        "font": "Handplayed-Serif, sans-serif",
+        "size": "80px",
+        "lh": "88px"
+      },
+      {
+        "tag": "H2",
+        "text": "Keep exploring",
+        "cls": "pad-bottom-02",
+        "font": "Handplayed-Serif, sans-serif",
+        "size": "80px",
+        "lh": "88px"
+      },
+      {
+        "tag": "H2",
+        "text": "Calgon",
+        "cls": "project__item-heading",
+        "font": "Satoshi, sans-serif",
+        "size": "28.8px",
+        "lh": "37.44px"
+      },
+      {
+        "tag": "H2",
+        "text": "Vanish",
+        "cls": "project__item-heading",
+        "font": "Satoshi, sans-serif",
+        "size": "28.8px",
+        "lh": "37.44px"
+      },
+      {
+        "tag": "H2",
+        "text": "EDF",
+        "cls": "project__item-heading",
+        "font": "Satoshi, sans-serif",
+        "size": "28.8px",
+        "lh": "37.44px"
+      },
+      {
+        "tag": "H2",
+        "text": "Don't let me die",
+        "cls": "project__item-heading",
+        "font": "Satoshi, sans-serif",
+        "size": "28.8px",
+        "lh": "37.44px"
+      },
+      {
+        "tag": "H2",
+        "text": "Pufies",
+        "cls": "project__item-heading",
+        "font": "Satoshi, sans-serif",
+        "size": "28.8px",
+        "lh": "37.44px"
+      },
+      {
+        "tag": "H2",
+        "text": "Durex",
+        "cls": "project__item-heading",
+        "font": "Satoshi, sans-serif",
+        "size": "28.8px",
+        "lh": "37.44px"
+      },
+      {
+        "tag": "H2",
+        "text": "Finish Like a Bosch",
+        "cls": "project__item-heading",
+        "font": "Satoshi, sans-serif",
+        "size": "28.8px",
+        "lh": "37.44px"
+      },
+      {
+        "tag": "H2",
+        "text": "Finish",
+        "cls": "project__item-heading",
+        "font": "Satoshi, sans-serif",
+        "size": "28.8px",
+        "lh": "37.44px"
+      },
+      {
+        "tag": "H2",
+        "text": "myPOS Ultra",
+        "cls": "project__item-heading",
+        "font": "Satoshi, sans-serif",
+        "size": "28.8px",
+        "lh": "37.44px"
+      },
+      {
+        "tag": "H2",
+        "text": "AirWick",
+        "cls": "project__item-heading",
+        "font": "Satoshi, sans-serif",
+        "size": "28.8px",
+        "lh": "37.44px"
+      },
+      {
+        "tag": "H2",
+        "text": "Devin Spring",
+        "cls": "project__item-heading",
+        "font": "Satoshi, sans-serif",
+        "size": "28.8px",
+        "lh": "37.44px"
+      }
+    ],
+    "sections": [
+      {
+        "tag": "SECTION",
+        "cls": "",
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        },
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "DIV",
+        "cls": "gap-expander",
+        "rect": {
+          "x": 0,
+          "y": 64,
+          "width": 1440,
+          "height": 0,
+          "top": 64,
+          "right": 1440,
+          "bottom": 64,
+          "left": 0
+        },
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "SECTION",
+        "cls": "section_hero is--single-project custom-cursor-trigger z-index-changer video-trigger",
+        "rect": {
+          "x": 0,
+          "y": 64,
+          "width": 1440,
+          "height": 630,
+          "top": 64,
+          "right": 1440,
+          "bottom": 694,
+          "left": 0
+        },
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "DIV",
+        "cls": "cms-video-modal",
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        },
+        "bg": "rgba(0, 0, 0, 0.9)"
+      },
+      {
+        "tag": "SECTION",
+        "cls": "section_information",
+        "rect": {
+          "x": 0,
+          "y": 694,
+          "width": 1440,
+          "height": 834.6875,
+          "top": 694,
+          "right": 1440,
+          "bottom": 1528.6875,
+          "left": 0
+        },
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "SECTION",
+        "cls": "section__behind-the-scene w-condition-invisible",
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        },
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "SECTION",
+        "cls": "section_crew",
+        "rect": {
+          "x": 0,
+          "y": 1528.6875,
+          "width": 1440,
+          "height": 1238,
+          "top": 1528.6875,
+          "right": 1440,
+          "bottom": 2766.6875,
+          "left": 0
+        },
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "DIV",
+        "cls": "section_next-projects",
+        "rect": {
+          "x": 0,
+          "y": 2766.6875,
+          "width": 1440,
+          "height": 552,
+          "top": 2766.6875,
+          "right": 1440,
+          "bottom": 3318.6875,
+          "left": 0
+        },
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "FOOTER",
+        "cls": "footer-main-wrapper",
+        "rect": {
+          "x": 0,
+          "y": 3318.6875,
+          "width": 1440,
+          "height": 736.15625,
+          "top": 3318.6875,
+          "right": 1440,
+          "bottom": 4054.84375,
+          "left": 0
+        },
+        "bg": "rgba(0, 0, 0, 0)"
+      }
+    ],
+    "navOfferRect": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "top": 0,
+      "right": 0,
+      "bottom": 0,
+      "left": 0
+    },
+    "inlineScripts": [
+      "!function(o,c){var n=c.documentElement,t=\" w-mod-\";n.className+=t+\"js\",(\"ontouchstart\"in o||o.DocumentTouch&&c instanceof DocumentTouch)&&(n.className+=t+\"touch\")}(window,document);",
+      "(function(w,i,g){w[g]=w[g]||[];if(typeof w[g].push=='function')w[g].push.apply(w[g],Array.isArray(i)?i:[i]);})(window,['G-1G8W6C48K3'],'google_tags_first_party');",
+      "window.dataLayer = window.dataLayer || [];function gtag(){dataLayer.push(arguments);}gtag('set', 'developer_id.dZGVlNj', true);gtag('set', 'developer_id.dYWYxNW', true);gtag('js', new Date());gtag('config', 'G-1G8W6C48K3');",
+      "%3Cdiv%20role%3D%22listitem%22%20class%3D%22btc-item%20w-dyn-item%20w-dyn-repeater-item%22%3E%3Cdiv%20class%3D%22btc-collection-item-single%22%3E%3Cimg%20src%3D%22%22%20alt%3D%22%22%20class%3D%22btc-image%20w-dyn-bind-empty%22%2F%3E%3C%2Fdiv%3E%3C%2Fdiv%3E",
+      "%3Cdiv%20role%3D%22listitem%22%20class%3D%22btc-item%20w-dyn-item%20w-dyn-repeater-item%22%3E%3Cdiv%20class%3D%22btc-collection-item-single%22%3E%3Cimg%20src%3D%22%22%20loading%3D%22lazy%22%20alt%3D%22%22%20class%3D%22btc-image%20w-dyn-bind-empty%22%2F%3E%3C%2Fdiv%3E%3C%2Fdiv%3E",
+      "%3Cdiv%20role%3D%22listitem%22%20class%3D%22btc-item%20w-dyn-item%20w-dyn-repeater-item%22%3E%3Cdiv%20class%3D%22btc-collection-item-single%22%3E%3Cimg%20src%3D%22%22%20alt%3D%22%22%20class%3D%22btc-image%20w-dyn-bind-empty%22%2F%3E%3C%2Fdiv%3E%3C%2Fdiv%3E",
+      "%3Cdiv%20role%3D%22listitem%22%20class%3D%22btc-item%20w-dyn-item%20w-dyn-repeater-item%22%3E%3Cdiv%20class%3D%22btc-collection-item-single%22%3E%3Cimg%20src%3D%22%22%20loading%3D%22lazy%22%20alt%3D%22%22%20class%3D%22btc-image%20w-dyn-bind-empty%22%2F%3E%3C%2Fdiv%3E%3C%2Fdiv%3E",
+      "let transitionTrigger = $(\".transition-trigger\");\nlet introDurationMS = 900;\nlet exitDurationMS = 1000;\nlet excludedClass = \"no-transition\";\n  \n// On Page Load\nif (transitionTrigger.length > 0) {\n\ttransitionTrigger.click();\n\t$(\"body\").addClass(\"no-scroll-transition\");\n\tsetTimeout(() => {$(\"body\").removeClass(\"no-scroll-transition\");}, introDurationMS);\n}\n// On Link Click\n$(\"a\").on(\"click\", function (e) {\n  if ($(this).prop(\"hostname\") == window.location.host && $(this).attr(\"href\").indexOf(\"#\") === -1 &&\n      !$(this).hasClass(excludedClass) && $(this).attr(\"target\") !== \"_blank\" && transitionTrigger.length > 0) {\n    e.preventDefault();\n\t\t$(\"body\").addClass(\"no-scroll-transition\");\n    let transitionURL = $(this).attr(\"href\");\n    transitionTrigger.click();\n    setTimeout(function () {window.location = transitionURL;}, exitDurationMS);\n  }\n});\n// On Back Button Tap\nwindow.onpageshow = function(event) {if (event.persisted) {window.location.reload()}};\n// Hide Transition on Window Width Resize\nsetTimeout(() => {$(window).on(\"resize\", function () {\nsetTimeout(() => {$(\".transition\").css(\"display\", \"none\");}, 50);});\n}, introDurationMS);",
+      "const lenis = new Lenis({\n  duration: 1.2,\n  easing: (t) => Math.min(1, 1.001 - Math.pow(2, -10 * t)), // https://www.desmos.com/calculator/brs54l4xou\n  direction: 'vertical', // vertical, horizontal\n  gestureDirection: 'vertical', // vertical, horizontal, both\n  smooth: true,\n  mouseMultiplier: 1,\n  smoothTouch: false,\n  touchMultiplier: 2,\n  infinite: false,\n  })\n\n//get scroll value\nlenis.on('scroll', ({ scroll, limit, velocity, direction, progress }) => {\n  /*console.log({ scroll, limit, velocity, direction, progress })*/\n})\n\nfunction raf(time) {\n  lenis.raf(time)\n  requestAnimationFrame(raf)\n}\n\nrequestAnimationFrame(raf)\n\n toggleLenis();\n  \n  function toggleLenis() {\n    const menu = document.querySelector(\".nav__menu--trigger\");\n    menu.addEventListener(\"click\", function() {\n      menu.classList.toggle(\"open\");\n      \n      if(menu.classList.contains(\"open\")) lenis.stop();\n      else lenis.start();\n    })\n  }",
+      "// Fade Up Animation\nvar fadeUp = anime.timeline({\n  loop: false,\n  autoplay: false,\n});\n\nfadeUp \n  .add({\n    targets: '.nav_links-text',\n    translateY: [\"140%\",0],\n    translateZ: 0,\n    opacity: [0,1],\n    easing: \"easeOutExpo\",\n    duration: 1100,\n    delay: (el, i) => 0 + 80 * i\n  });\n// Play animaton when something is clicked\n$( \".nav__menu--inner-wrapper\" ).click(function() {\n\tsetTimeout(() => {  \n\t\tfadeUp.restart();\n\t}, 600);\n});",
+      "//Set Footer Copyright Year\n  Webflow.push(function() {\n    $('.copyright-year').text(new Date().getFullYear());\n  });\n\n  \n//Cookie banner\nfunction getCookie(cname) {\n    const name = cname + \"=\";\n    const decodedCookie = decodeURIComponent(document.cookie);\n    const ca = decodedCookie.split(';');\n\n    for(let i = 0; i < ca.length; i++) {\n        let c = ca[i];\n        while (c.charAt(0) === ' ') {\n            c = c.substring(1);\n        }\n        if (c.indexOf(name) === 0) {\n            return c.substring(name.length, c.length);\n        }\n    }\n\n    return \"\";\n}\n\nfunction setCookie(cname, cvalue, exdays) {\n    const d = new Date();\n\n    d.setTime(d.getTime() + (exdays*24*60*60*1000));\n\n    const expires = \"expires=\"+ d.toUTCString();\n\n    document.cookie = cname + \"=\" + cvalue + \";\" + expires + \";path=/\";\n}\nconst cookieBanner = document.querySelector('#cookie-banner');\nconst hasCookieConsent = getCookie('cookies-consent');\n\nif (!hasCookieConsent) {\n    cookieBanner.classList.remove('cookie-message');\n}\n\nconst consentCta = cookieBanner.querySelector('#consent-cookies');\n\nconsentCta.addEventListener('click', () => {\n    cookieBanner.classList.add('cookie-message');\n    setCookie('cookies-consent', 1, 365);\n});",
+      "function setThemeFromCookie() {\n const themeState = document.getElementById('content');\n themeState.className = isThemeSelected() ? 'dark-mode' : 'light-mode';\n}\nfunction setThemeSwitchState() {\n document.getElementById('toggleTheme').checked = isThemeSelected();\n}\nfunction isThemeSelected() {\n return document.cookie.match(/theme=dark/i) != null;\n}\nfunction toggleTheme() {\n const themeState = document.getElementById('content');\n const currentState = themeState.className;\n const newState = themeState.className == 'dark-mode' ? 'light-mode' : 'dark-mode';\n themeState.className = newState;\n document.cookie = 'theme=' + (newState == 'light-mode' ? 'light' : 'dark');\n}\n(function() {\n setThemeFromCookie();\n setThemeSwitchState();\n document.getElementById('toggleTheme').onchange=toggleTheme;\n})();",
+      "//play video on hover\n$(document).on('mouseover', '.autoplay-videoo', function() { //selecting the document 1st will grab new content\n    $(this).get(0).play(); \n}); \n\n//pause video on mouse leave\n$(document).on('mouseleave', '.autoplay-videoo', function() { \n    $(this).get(0).pause(); \n});",
+      "$(document).ready(function() {\n  $('.custom-cursor-trigger, .custom-cursor-trigger-drag, .custom-cursor-trigger-is-exolore').on('mouseenter', function() {\n    $('.cursor').addClass('is--play');\n  }).on('mouseleave', function() {\n    $('.cursor').removeClass('is--play');\n  });\n});\n\n$(document).ready(function() {\n  $('.custom-cursor-trigger-drag').hover(function() {\n    $('.curosor-text.is--drag').css('opacity', 1);\n  }, function() {\n    $('.curosor-text.is--drag').css('opacity', 0);\n  });\n});\n\n$(document).ready(function() {\n  $('.custom-cursor-trigger').hover(function() {\n    $('.curosor-text.is--play').css('opacity', 1);\n  }, function() {\n    $('.curosor-text.is--play').css('opacity', 0);\n  });\n});\n\n$(document).ready(function() {\n  $('.custom-cursor-trigger-is-exolore').hover(function() {\n    $('.curosor-text.is--explore').css('opacity', 1);\n  }, function() {\n    $('.curosor-text.is--explore').css('opacity', 0);\n  });\n});",
+      "$( document ).ready(function() {\n  if ($('#content').hasClass('light-mode')) {\n    $('.black-switch').removeClass('hide');\n    $('.light-switch').addClass('hide');\n  } else {\n    $('.black-switch').addClass('hide');\n    $('.light-switch').removeClass('hide');\n  }\n});",
+      "let dropdownIds = [\"project-length\", \"select-service\", \"rights-duration\", \"director\"];\n\n  dropdownIds.forEach((id) => {\n    const select = document.getElementById(id);\n\n    select.addEventListener('change', () => {\n      if (select.value) {\n        // Set the default color to black\n        let textColor = 'black';\n\n        // Check if the parent is #content.dark-mode\n        const content = select.closest('#content');\n        if (content && content.classList.contains('dark-mode')) {\n          textColor = 'white';\n        }\n\n        // Set the text color\n        select.style.color = textColor;\n      } else {\n        // Set the text color to gray if no value is selected\n        select.style.color = '#989898';\n      }\n    });\n  });",
+      "toggleVideoState();\n\nfunction toggleVideoState() {\n    const projectsContainer = document.querySelector(\".js-projects-container\");\n    projectsContainer.onclick = toggleState;\n\n    function toggleState(e) {\n        const projectWrapper = e.target.closest(\".video-trigger\");\n        const isCloseBtn = e.target.classList.contains(\"modal__close-wrapper\");\n        const isOverlay = e.target.classList.contains(\"video-overlay-closer\");\n\n        if (projectWrapper) {\n            const iframe = projectWrapper.nextElementSibling.querySelector(\"iframe\");\n            const player = new Vimeo.Player(iframe);\n            player.play();\n            lenis.stop();\n        }\n\n        if(isCloseBtn || isOverlay) {\n            const projectModal = e.target.closest(\".cms-video-modal\");\n            const iframe = projectModal.querySelector(\"iframe\");\n\n            const player = new Vimeo.Player(iframe);\n            player.pause();\n            lenis.start();\n        }\n    }\n\n}",
+      "$('.z-index-changer').click(function() {\n$('.main-wrapper').toggleClass('high-z-index');\n});",
+      "jQuery(document).ready(function() {\n \t$('*[data-rt-link-type=\"external\"]').attr(\"target\", \"_blank\");\n  $( \".is-names a\" ).attr(\"target\", \"_blank\");\n});"
+    ],
+    "textPreview": "Play\nExplore\nEDF\nLes Surprises\nCOMMERCIAL\nCLIENT\nEDF\nAGENCY\nBETC\nPROJECT TYPE\nCommercial\nSERVICES\nCasting\n/\nBudgeting\n/\nCostume Design\n/\nEquipment Rental\n/\nLocation Scouting\n/\nProduction Design\n/\nProduction Service\n/\nVideo & Sound Recording\n/\nDIRECTOR\nRéalité\nDOP\nEdouard Le Grelle\nPRODUCER\nNicolas Avram\nABOUT\n\nSome surprises are better left unsaid. Others… probably should have been mentioned earlier. “Les Surprises” is the latest chapter of EDF’s campaign, serviced in Bulgaria.\n\n‍\n\nCrew list\n\nCLIENT\nAGENCY\nPRODUCTION COMPANY\nDIRECTORS\nDOP\n\nEXECUTIVE PRODUCER\nPRODUCER\n\nSERVICE PRODUCTION COMPANY\nSERVICE EXECUTIVE PRODUCER\nSERVICE PRODUCTION COMPANY\nSERVICE EXECUTIVE PRODUCER\nSERVICE PRODUCER\nUPM\nPRODUCTION COORDINATOR\nLOCATION MANAGER\nLOCATION MANAGER\nCHAPERONE\n\nCASTING AGENCY\nBULGARIAN CAST\nFOREIGN CAST\n\n‍\n\n‍\n\n‍\n\n‍\n\n1ST AD\n2ND AD\n3RD AD\n3RD AD\n1ST AC\n2ND AC\nQTAKE OPERATOR\nDIT\n\nSOUND ON SET\nBOOM OPERATOR\n\nGAFFER\nELECTRICIAN\n\n‍\n\n‍\nKEY GRIP\nGRIP\n\n‍\n\n‍\n\nPRODUCTION DESIGNER\nART DIRECTOR\nPROPS MASTER\nCONSTRUCTION\n\nSTYLIST\nSTYLIST ASSISTANT\n\n‍\n\n‍\n\nKEY SPECIAL MAKE-UP ARTIST\nSPECIAL MAKE-UP ARTIS\nKEY MAKE-UP ARTIST\nMAKE-UP ARTIST\nKEY HAIR STYLIST\nHAIR STYLIST\n\nSFX SUPERVISOR\nSFX SENIOR TECHNICIAN\nSFX TECHNICIAN\n\n‍\n\n‍\n\nSET MANAGER\nPA\n\n‍\nTRANSPORTATION COORDINATOR\nCREW VAN DRIVERS\n\n‍\n\n‍\nCOSTUMES VAN\nCRAFT & CATERING\n\n‍\nSET MEDIC\n\nEDF\nBETC\nBig Productions\nRéalité - Jason Causse, Alba Solé\nEdouard Le Grelle\n\nPierre Rambaldi\nNicolas Avram\n\nSolent\nAlex Momchev, Magdalena Staneva\nhandplayed\nVirginia Venkova, Angel Ivanov\nNikol Dragneva\nRosen Ignatov\nPolly Zaharieva\nAntonia Kandova\nAdrian Mladenov\nMartin Petrov\n\nKokopelli-Mana\nKamen Ivanov, Kexin Wang, Sesil Mehmedova, Simeon Stefanov, Boyan Svetoslavov, Terry Randall, Lydia Petrova, Kalina Dimitrova\nFrankie Wallach, Julia Oberlinkels, Agnes Godey\n\nDaniel Dittmann\nMaria Angelova\nKalina Goranova\nSerafima Deianova\nGenadi Ivanov\nChavdar Simeonov\nVasil Neikov\nAlexandra Nenkova\n\nVeselin Zografov\nStefan Pashaliiski\n\nPetar Todorov\nAlexander Todorov, Dimitar Mihailov, Georgi Ivanov, Nikolai Mihailov, Anton Totev, Stoyan Petrov\nMario Popov\nVelizar Djabrailov, Kiril Dimitrov, Daniel Dimitrov, Radislav Veliov, Dimitar Petrov, Micho Ivanov\n\nPepijn Van Looy\nVania Ivanova\nDimitar Iliev\nDimitar Dudekov, Neno Zahariev, Marten Borisov, Sava Svetoslavov\n\nSergei Yordanov\nEvgenia Tsingova, Teodora Dancheva, Maia Dimova\n\nTatiana Tita Sleptsova\nIska Parladiiska\nIva Dencheva\nRositsa Zabunova\nLubomir Petrov\nYana Stoeva\n\nNikolai Fartunkov\nVladimir Mitov\nDaniel Gerov, Blagoslav Jenkov, Viktor Dimitrov, Alexander Stoyanov, Emil Petrov, Antoni Fartunkov\n\nStoyan Rusev\nGeorgi Chakurov, Valentin Donov, Stiv Todorov, Ivelin Ilchev\nMiroslav Manov\nSilvia Dimitrova, Krasimir Mentzel, Ilian Valkov, Marian Tomov, Vladislav Yordanov, Stanislav Hristov\nIvan Ivanov, Jivko Metodiev, Nikolai Asenov\nV&V Catering – Valentin Vuchev, Georgi Gergishanov, Martin Alexiev\nMC Spektromed\n\nExplore full cast\nKeep exploring\nCalgon\nNew Promise\nCommercial\nVanish\nPit S"
+  }
+}

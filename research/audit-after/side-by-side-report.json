@@ -1,0 +1,3756 @@
+{
+  "capturedAt": "2026-12-17T06:53:56.764Z",
+  "pairs": {
+    "home-1440": {
+      "route": "/home",
+      "viewport": "1440x900",
+      "ref": {
+        "label": "ref:home-1440",
+        "url": "https://www.handplayed.co/home",
+        "viewport": "1440x900",
+        "scrollHeight": 900,
+        "overflowX": false,
+        "header": {
+          "sel": "header, nav.nav, .nav",
+          "tag": "NAV",
+          "text": "Work /Services /About /Blog /EDF Les SurprisesCommercial Fea",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 1440,
+            "h": 64,
+            "right": 1440,
+            "bottom": 64
+          },
+          "font": "Satoshi, sans-serif",
+          "fontSize": "16px",
+          "fontWeight": "400",
+          "lineHeight": "25.6px",
+          "letterSpacing": "normal",
+          "color": "rgb(36, 36, 36)",
+          "bg": "rgba(255, 255, 255, 0)",
+          "padding": "10px 16px 10px 16px",
+          "margin": "0px 0px 0px 0px",
+          "borderRadius": "0px",
+          "border": "0px none rgb(36, 36, 36)",
+          "opacity": "1",
+          "position": "fixed",
+          "display": "flex"
+        },
+        "visibleHeaderLinks": [
+          {
+            "text": "nav__logo-wrapper w-inline-block w--current",
+            "rect": {
+              "x": 16,
+              "y": 21,
+              "w": 128,
+              "h": 22
+            },
+            "color": "rgb(36, 36, 36)",
+            "bg": "rgba(0, 0, 0, 0)",
+            "fontSize": "16px"
+          }
+        ],
+        "h1All": [
+          {
+            "text": "Hola, we do videos that play to change your heart",
+            "visible": true,
+            "rect": {
+              "x": 209,
+              "y": 186,
+              "w": 1022,
+              "h": 176
+            },
+            "fontSize": "88px",
+            "lineHeight": "88px",
+            "fontWeight": "300",
+            "letterSpacing": "normal",
+            "color": "rgb(36, 36, 36)"
+          }
+        ],
+        "heroSlideH2": {
+          "sel": ".hero-slide-title, .swiper-slide-active h2, h2.heading-style-h1, h2",
+          "tag": "H2",
+          "text": "EDF",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 0,
+            "h": 0,
+            "right": 0,
+            "bottom": 0
+          },
+          "font": "Satoshi, sans-serif",
+          "fontSize": "28.8px",
+          "fontWeight": "400",
+          "lineHeight": "37.44px",
+          "letterSpacing": "normal",
+          "color": "rgb(240, 240, 240)",
+          "bg": "rgba(0, 0, 0, 0)",
+          "padding": "0px 0px 0px 0px",
+          "margin": "0px 0px 0px 0px",
+          "borderRadius": "0px",
+          "border": "0px none rgb(240, 240, 240)",
+          "opacity": "1",
+          "position": "relative",
+          "display": "block"
+        },
+        "body": {
+          "sel": "body",
+          "tag": "BODY",
+          "text": "Work /Services /About /Blog /EDF Les SurprisesCommercial Fea",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 1440,
+            "h": 900,
+            "right": 1440,
+            "bottom": 900
+          },
+          "font": "Satoshi, sans-serif",
+          "fontSize": "16px",
+          "fontWeight": "400",
+          "lineHeight": "25.6px",
+          "letterSpacing": "normal",
+          "color": "rgb(36, 36, 36)",
+          "bg": "rgb(38, 38, 38)",
+          "padding": "0px 0px 0px 0px",
+          "margin": "0px 0px 0px 0px",
+          "borderRadius": "0px",
+          "border": "0px none rgb(36, 36, 36)",
+          "opacity": "1",
+          "position": "static",
+          "display": "block"
+        },
+        "cursor": {
+          "sel": ".cursor",
+          "tag": "DIV",
+          "text": "PlayExplore",
+          "rect": {
+            "x": 715,
+            "y": 445,
+            "w": 10,
+            "h": 10,
+            "right": 725,
+            "bottom": 455
+          },
+          "font": "Satoshi, sans-serif",
+          "fontSize": "1px",
+          "fontWeight": "500",
+          "lineHeight": "1.6px",
+          "letterSpacing": "normal",
+          "color": "rgba(255, 255, 255, 0.8)",
+          "bg": "rgba(0, 0, 0, 0.3)",
+          "padding": "0px 0px 0px 0px",
+          "margin": "0px 0px 0px 0px",
+          "borderRadius": "100%",
+          "border": "0px none rgba(255, 255, 255, 0.8)",
+          "opacity": "0",
+          "position": "static",
+          "display": "flex"
+        }
+      },
+      "loc": {
+        "label": "loc:home-1440",
+        "url": "http://127.0.0.1:3000/home",
+        "viewport": "1440x900",
+        "scrollHeight": 900,
+        "overflowX": false,
+        "header": {
+          "sel": "header, nav.nav, .nav",
+          "tag": "HEADER",
+          "text": "handplayed.",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 1440,
+            "h": 64,
+            "right": 1440,
+            "bottom": 64
+          },
+          "font": "Satoshi, system-ui, -apple-system, sans-serif",
+          "fontSize": "16px",
+          "fontWeight": "400",
+          "lineHeight": "25.6px",
+          "letterSpacing": "normal",
+          "color": "rgb(255, 255, 255)",
+          "bg": "rgba(0, 0, 0, 0)",
+          "padding": "0px 0px 0px 0px",
+          "margin": "0px 0px 0px 0px",
+          "borderRadius": "0px",
+          "border": "0px none rgb(255, 255, 255)",
+          "opacity": "1",
+          "position": "fixed",
+          "display": "block"
+        },
+        "visibleHeaderLinks": [
+          {
+            "text": "handplayed.",
+            "rect": {
+              "x": 16,
+              "y": 14,
+              "w": 116,
+              "h": 36
+            },
+            "color": "rgb(255, 255, 255)",
+            "bg": "rgba(0, 0, 0, 0)",
+            "fontSize": "16px"
+          },
+          {
+            "text": "Open navigation menu",
+            "rect": {
+              "x": 693,
+              "y": 5,
+              "w": 54,
+              "h": 54
+            },
+            "color": "rgb(255, 255, 255)",
+            "bg": "rgba(0, 0, 0, 0)",
+            "fontSize": "16px"
+          }
+        ],
+        "h1All": [
+          {
+            "text": "Hola, we do videos that play to change your heart",
+            "visible": true,
+            "rect": {
+              "x": 240,
+              "y": 362,
+              "w": 960,
+              "h": 176
+            },
+            "fontSize": "87.9999px",
+            "lineHeight": "87.9999px",
+            "fontWeight": "300",
+            "letterSpacing": "-1.32px",
+            "color": "rgba(255, 255, 255, 0.92)"
+          }
+        ],
+        "heroSlideH2": {
+          "sel": ".hero-slide-title, .swiper-slide-active h2, h2.heading-style-h1, h2",
+          "tag": "H2",
+          "text": "EDFLes Surprises",
+          "rect": {
+            "x": -1234,
+            "y": 90,
+            "w": 405,
+            "h": 176,
+            "right": -828,
+            "bottom": 266
+          },
+          "font": "Cormorant, Georgia, serif",
+          "fontSize": "79.9999px",
+          "fontWeight": "300",
+          "lineHeight": "87.9999px",
+          "letterSpacing": "normal",
+          "color": "rgb(255, 255, 255)",
+          "bg": "rgba(0, 0, 0, 0)",
+          "padding": "0px 0px 0px 0px",
+          "margin": "0px 0px 0px 0px",
+          "borderRadius": "0px",
+          "border": "0px none rgb(255, 255, 255)",
+          "opacity": "1",
+          "position": "static",
+          "display": "block"
+        },
+        "body": {
+          "sel": "body",
+          "tag": "BODY",
+          "text": "Skip to main contenthandplayed.PlayExploreHola, we do videos",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 1440,
+            "h": 900,
+            "right": 1440,
+            "bottom": 900
+          },
+          "font": "Satoshi, system-ui, -apple-system, sans-serif",
+          "fontSize": "16px",
+          "fontWeight": "400",
+          "lineHeight": "25.6px",
+          "letterSpacing": "normal",
+          "color": "rgb(36, 36, 36)",
+          "bg": "rgb(240, 240, 240)",
+          "padding": "0px 0px 0px 0px",
+          "margin": "0px 0px 0px 0px",
+          "borderRadius": "0px",
+          "border": "0px none rgb(36, 36, 36)",
+          "opacity": "1",
+          "position": "static",
+          "display": "block"
+        },
+        "cursor": {
+          "sel": ".cursor",
+          "tag": "DIV",
+          "text": "PlayExplore",
+          "rect": {
+            "x": -125,
+            "y": -125,
+            "w": 10,
+            "h": 10,
+            "right": -115,
+            "bottom": -115
+          },
+          "font": "Satoshi, system-ui, -apple-system, sans-serif",
+          "fontSize": "1px",
+          "fontWeight": "500",
+          "lineHeight": "1.6px",
+          "letterSpacing": "normal",
+          "color": "rgba(255, 255, 255, 0.85)",
+          "bg": "rgba(0, 0, 0, 0.3)",
+          "padding": "0px 0px 0px 0px",
+          "margin": "0px 0px 0px 0px",
+          "borderRadius": "100%",
+          "border": "0px none rgba(255, 255, 255, 0.85)",
+          "opacity": "0",
+          "position": "fixed",
+          "display": "flex"
+        }
+      },
+      "refHomeExtra": {
+        "logo": {
+          "cls": "nav__logo-wrapper w-inline-block w--current",
+          "txt": "",
+          "rect": {
+            "x": 16,
+            "y": 21,
+            "w": 128,
+            "h": 22,
+            "right": 144,
+            "bottom": 43
+          },
+          "fontSize": "16px",
+          "lineHeight": "25.6px",
+          "letterSpacing": "normal",
+          "color": "rgb(36, 36, 36)",
+          "bg": "rgba(0, 0, 0, 0)",
+          "padding": "0px 0px 0px 0px",
+          "border": "0px none rgb(36, 36, 36)",
+          "borderRadius": "0px"
+        },
+        "trig": {
+          "cls": "nav__menu--inner-wrapper",
+          "txt": "",
+          "rect": {
+            "x": 693,
+            "y": 5,
+            "w": 54,
+            "h": 54,
+            "right": 747,
+            "bottom": 59
+          },
+          "fontSize": "16px",
+          "lineHeight": "25.6px",
+          "letterSpacing": "normal",
+          "color": "rgb(36, 36, 36)",
+          "bg": "rgba(0, 0, 0, 0)",
+          "padding": "0px 0px 0px 0px",
+          "border": "0px none rgb(36, 36, 36)",
+          "borderRadius": "0px"
+        },
+        "slideHeading": {
+          "cls": "home__heading is--bgtext-white is--lighter",
+          "txt": "Calgon",
+          "rect": {
+            "x": 14,
+            "y": 100,
+            "w": 441,
+            "h": 88,
+            "right": 455,
+            "bottom": 188
+          },
+          "fontSize": "80px",
+          "lineHeight": "88px",
+          "letterSpacing": "normal",
+          "color": "rgb(255, 255, 255)",
+          "bg": "rgba(0, 0, 0, 0)",
+          "padding": "0px 0px 0px 0px",
+          "border": "0px none rgb(255, 255, 255)",
+          "borderRadius": "0px"
+        },
+        "cat": null,
+        "learn": {
+          "cls": "button is--oposite modal-button in-home w-button",
+          "txt": "Learn more",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 0,
+            "h": 0,
+            "right": 0,
+            "bottom": 0
+          },
+          "fontSize": "16px",
+          "lineHeight": "25.6px",
+          "letterSpacing": "normal",
+          "color": "rgb(36, 36, 36)",
+          "bg": "rgb(240, 240, 240)",
+          "padding": "12px 24px 12px 24px",
+          "border": "0px none rgb(36, 36, 36)",
+          "borderRadius": "100px"
+        },
+        "pag": {
+          "cls": "swiper-pagination",
+          "txt": "",
+          "rect": {
+            "x": 0,
+            "y": 833,
+            "w": 1440,
+            "h": 51,
+            "right": 1440,
+            "bottom": 884
+          },
+          "fontSize": "16px",
+          "lineHeight": "25.6px",
+          "letterSpacing": "normal",
+          "color": "rgb(36, 36, 36)",
+          "bg": "rgba(0, 0, 0, 0)",
+          "padding": "0px 0px 0px 0px",
+          "border": "0px none rgb(36, 36, 36)",
+          "borderRadius": "0px"
+        },
+        "bulletCount": 6,
+        "firstBullet": {
+          "cls": "swiper-bullet",
+          "txt": "",
+          "rect": {
+            "x": 5,
+            "y": 833,
+            "w": 232,
+            "h": 51,
+            "right": 236,
+            "bottom": 884
+          },
+          "fontSize": "16px",
+          "lineHeight": "25.6px",
+          "letterSpacing": "normal",
+          "color": "rgb(36, 36, 36)",
+          "bg": "rgba(255, 255, 255, 0)",
+          "padding": "50px 6px 1px 6px",
+          "border": "0px none rgb(36, 36, 36)",
+          "borderRadius": "0px"
+        }
+      },
+      "locHomeExtra": {
+        "logo": {
+          "cls": "yqGzEa_logoLink",
+          "txt": "handplayed.",
+          "rect": {
+            "x": 16,
+            "y": 14,
+            "w": 116,
+            "h": 36,
+            "right": 132,
+            "bottom": 50
+          },
+          "fontSize": "16px",
+          "lineHeight": "25.6px",
+          "letterSpacing": "normal",
+          "color": "rgb(255, 255, 255)",
+          "bg": "rgba(0, 0, 0, 0)",
+          "padding": "0px 0px 0px 0px",
+          "border": "0px none rgb(255, 255, 255)",
+          "borderRadius": "0px"
+        },
+        "trig": {
+          "cls": "yqGzEa_menuButton",
+          "txt": "",
+          "rect": {
+            "x": 693,
+            "y": 5,
+            "w": 54,
+            "h": 54,
+            "right": 747,
+            "bottom": 59
+          },
+          "fontSize": "16px",
+          "lineHeight": "25.6px",
+          "letterSpacing": "normal",
+          "color": "rgb(255, 255, 255)",
+          "bg": "rgba(0, 0, 0, 0)",
+          "padding": "0px 0px 0px 0px",
+          "border": "0px none rgb(255, 255, 255)",
+          "borderRadius": "0px"
+        },
+        "slideHeading": {
+          "cls": "hero-slide-title",
+          "txt": "EDFLes Surprises",
+          "rect": {
+            "x": -2864,
+            "y": 90,
+            "w": 405,
+            "h": 176,
+            "right": -2459,
+            "bottom": 266
+          },
+          "fontSize": "79.9999px",
+          "lineHeight": "87.9999px",
+          "letterSpacing": "normal",
+          "color": "rgb(255, 255, 255)",
+          "bg": "rgba(0, 0, 0, 0)",
+          "padding": "0px 0px 0px 0px",
+          "border": "0px none rgb(255, 255, 255)",
+          "borderRadius": "0px"
+        },
+        "cat": {
+          "cls": "hero-category siJq4q_categoryBelow",
+          "txt": "Commercial",
+          "rect": {
+            "x": -2864,
+            "y": 280,
+            "w": 405,
+            "h": 20,
+            "right": -2459,
+            "bottom": 300
+          },
+          "fontSize": "14.08px",
+          "lineHeight": "19.712px",
+          "letterSpacing": "7.03999px",
+          "color": "rgba(255, 255, 255, 0.88)",
+          "bg": "rgba(0, 0, 0, 0)",
+          "padding": "0px 0px 0px 0px",
+          "border": "0px none rgba(255, 255, 255, 0.88)",
+          "borderRadius": "0px"
+        },
+        "learn": null,
+        "pag": {
+          "cls": "siJq4q_paginationWrap",
+          "txt": "EDFFinish Like a BoschCalgonPufiesVanishDurex",
+          "rect": {
+            "x": 0,
+            "y": 842,
+            "w": 1440,
+            "h": 58,
+            "right": 1440,
+            "bottom": 900
+          },
+          "fontSize": "16px",
+          "lineHeight": "25.6px",
+          "letterSpacing": "normal",
+          "color": "rgb(255, 255, 255)",
+          "bg": "rgba(0, 0, 0, 0)",
+          "padding": "0px 16px 18px 16px",
+          "border": "0px none rgb(255, 255, 255)",
+          "borderRadius": "0px"
+        },
+        "bulletCount": 6,
+        "firstBullet": {
+          "cls": "siJq4q_bullet ",
+          "txt": "EDF",
+          "rect": {
+            "x": 16,
+            "y": 842,
+            "w": 221,
+            "h": 40,
+            "right": 237,
+            "bottom": 882
+          },
+          "fontSize": "16px",
+          "lineHeight": "25.6px",
+          "letterSpacing": "normal",
+          "color": "rgb(255, 255, 255)",
+          "bg": "rgba(0, 0, 0, 0)",
+          "padding": "6px 0px 6px 0px",
+          "border": "0px none rgb(255, 255, 255)",
+          "borderRadius": "0px"
+        }
+      }
+    },
+    "menu-1440": {
+      "ref": {
+        "links": [
+          {
+            "txt": "Work /",
+            "rect": {
+              "x": 16,
+              "y": 410.4375,
+              "width": 480,
+              "height": 118.390625,
+              "top": 410.4375,
+              "right": 496,
+              "bottom": 528.828125,
+              "left": 16
+            },
+            "fs": "16px"
+          },
+          {
+            "txt": "Work /",
+            "rect": {
+              "x": 16,
+              "y": 410.4375,
+              "width": 480,
+              "height": 96,
+              "top": 410.4375,
+              "right": 496,
+              "bottom": 506.4375,
+              "left": 16
+            },
+            "fs": "96px"
+          },
+          {
+            "txt": "Services /",
+            "rect": {
+              "x": 16,
+              "y": 528.828125,
+              "width": 480,
+              "height": 118.390625,
+              "top": 528.828125,
+              "right": 496,
+              "bottom": 647.21875,
+              "left": 16
+            },
+            "fs": "16px"
+          },
+          {
+            "txt": "Services /",
+            "rect": {
+              "x": 16,
+              "y": 528.828125,
+              "width": 480,
+              "height": 96,
+              "top": 528.828125,
+              "right": 496,
+              "bottom": 624.828125,
+              "left": 16
+            },
+            "fs": "96px"
+          },
+          {
+            "txt": "About /",
+            "rect": {
+              "x": 16,
+              "y": 647.21875,
+              "width": 480,
+              "height": 118.390625,
+              "top": 647.21875,
+              "right": 496,
+              "bottom": 765.609375,
+              "left": 16
+            },
+            "fs": "16px"
+          },
+          {
+            "txt": "About /",
+            "rect": {
+              "x": 16,
+              "y": 647.21875,
+              "width": 480,
+              "height": 96,
+              "top": 647.21875,
+              "right": 496,
+              "bottom": 743.21875,
+              "left": 16
+            },
+            "fs": "96px"
+          }
+        ],
+        "featured": {
+          "txt": "EDF Les SurprisesCommercial Featured project",
+          "rect": {
+            "x": 848,
+            "y": 88,
+            "width": 576,
+            "height": 288,
+            "top": 88,
+            "right": 1424,
+            "bottom": 376,
+            "left": 848
+          },
+          "fs": "16px"
+        },
+        "contact": {
+          "txt": "+359 877 161 266+359 877 161 266hola@handplayed.co",
+          "rect": {
+            "x": 1040,
+            "y": 729.625,
+            "width": 192,
+            "height": 154.375,
+            "top": 729.625,
+            "right": 1232,
+            "bottom": 884,
+            "left": 1040
+          },
+          "fs": "16px"
+        },
+        "trigger": {
+          "txt": "",
+          "rect": {
+            "x": 693,
+            "y": -5.90625,
+            "width": 54,
+            "height": 54,
+            "top": -5.90625,
+            "right": 747,
+            "bottom": 48.09375,
+            "left": 693
+          },
+          "fs": "16px"
+        }
+      },
+      "loc": {
+        "links": [
+          {
+            "txt": "Work /",
+            "rect": {
+              "x": 16,
+              "y": 430.875,
+              "width": 265.359375,
+              "height": 110.28125,
+              "top": 430.875,
+              "right": 281.359375,
+              "bottom": 541.15625,
+              "left": 16
+            },
+            "fs": "95.904px"
+          },
+          {
+            "txt": "Services /",
+            "rect": {
+              "x": 16,
+              "y": 541.15625,
+              "width": 352.4375,
+              "height": 110.28125,
+              "top": 541.15625,
+              "right": 368.4375,
+              "bottom": 651.4375,
+              "left": 16
+            },
+            "fs": "95.904px"
+          },
+          {
+            "txt": "About /",
+            "rect": {
+              "x": 16,
+              "y": 651.4375,
+              "width": 295.859375,
+              "height": 110.28125,
+              "top": 651.4375,
+              "right": 311.859375,
+              "bottom": 761.71875,
+              "left": 16
+            },
+            "fs": "95.904px"
+          },
+          {
+            "txt": "Blog /",
+            "rect": {
+              "x": 16,
+              "y": 761.71875,
+              "width": 218.953125,
+              "height": 110.28125,
+              "top": 761.71875,
+              "right": 234.953125,
+              "bottom": 872,
+              "left": 16
+            },
+            "fs": "95.904px"
+          }
+        ],
+        "featured": null,
+        "contact": null,
+        "trigger": {
+          "txt": "",
+          "rect": {
+            "x": 693,
+            "y": 5,
+            "width": 54,
+            "height": 54,
+            "top": 5,
+            "right": 747,
+            "bottom": 59,
+            "left": 693
+          },
+          "fs": "16px"
+        }
+      }
+    },
+    "home-390": {
+      "route": "/home",
+      "viewport": "390x844",
+      "ref": {
+        "label": "ref:home-390",
+        "url": "https://www.handplayed.co/home",
+        "viewport": "390x844",
+        "scrollHeight": 844,
+        "overflowX": false,
+        "header": {
+          "sel": "header, nav.nav, .nav",
+          "tag": "NAV",
+          "text": "Work /Services /About /Blog /EDF Les SurprisesCommercial Fea",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 390,
+            "h": 62,
+            "right": 390,
+            "bottom": 62
+          },
+          "font": "Satoshi, sans-serif",
+          "fontSize": "11.0111px",
+          "fontWeight": "400",
+          "lineHeight": "17.6178px",
+          "letterSpacing": "normal",
+          "color": "rgb(36, 36, 36)",
+          "bg": "rgba(255, 255, 255, 0)",
+          "padding": "8px 11.0111px 8px 11.0111px",
+          "margin": "0px 0px 0px 0px",
+          "borderRadius": "0px",
+          "border": "0px none rgb(36, 36, 36)",
+          "opacity": "1",
+          "position": "fixed",
+          "display": "flex"
+        },
+        "visibleHeaderLinks": [
+          {
+            "text": "nav__logo-wrapper w-inline-block w--current",
+            "rect": {
+              "x": 11,
+              "y": 19,
+              "w": 140,
+              "h": 24
+            },
+            "color": "rgb(36, 36, 36)",
+            "bg": "rgba(0, 0, 0, 0)",
+            "fontSize": "11.0111px"
+          }
+        ],
+        "h1All": [
+          {
+            "text": "Hola, we do videos that play to change your heart",
+            "visible": true,
+            "rect": {
+              "x": 11,
+              "y": 256,
+              "w": 368,
+              "h": 216
+            },
+            "fontSize": "54px",
+            "lineHeight": "54px",
+            "fontWeight": "300",
+            "letterSpacing": "normal",
+            "color": "rgb(36, 36, 36)"
+          }
+        ],
+        "heroSlideH2": {
+          "sel": ".hero-slide-title, .swiper-slide-active h2, h2.heading-style-h1, h2",
+          "tag": "H2",
+          "text": "EDF",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 0,
+            "h": 0,
+            "right": 0,
+            "bottom": 0
+          },
+          "font": "Satoshi, sans-serif",
+          "fontSize": "24px",
+          "fontWeight": "400",
+          "lineHeight": "31.2px",
+          "letterSpacing": "normal",
+          "color": "rgb(240, 240, 240)",
+          "bg": "rgba(0, 0, 0, 0)",
+          "padding": "0px 0px 0px 0px",
+          "margin": "0px 0px 0px 0px",
+          "borderRadius": "0px",
+          "border": "0px none rgb(240, 240, 240)",
+          "opacity": "1",
+          "position": "relative",
+          "display": "block"
+        },
+        "body": {
+          "sel": "body",
+          "tag": "BODY",
+          "text": "Work /Services /About /Blog /EDF Les SurprisesCommercial Fea",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 390,
+            "h": 844,
+            "right": 390,
+            "bottom": 844
+          },
+          "font": "Satoshi, sans-serif",
+          "fontSize": "11.0111px",
+          "fontWeight": "400",
+          "lineHeight": "17.6178px",
+          "letterSpacing": "normal",
+          "color": "rgb(36, 36, 36)",
+          "bg": "rgb(38, 38, 38)",
+          "padding": "0px 0px 0px 0px",
+          "margin": "0px 0px 0px 0px",
+          "borderRadius": "0px",
+          "border": "0px none rgb(36, 36, 36)",
+          "opacity": "1",
+          "position": "static",
+          "display": "block"
+        },
+        "cursor": {
+          "sel": ".cursor",
+          "tag": "DIV",
+          "text": "PlayExplore",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 0,
+            "h": 0,
+            "right": 0,
+            "bottom": 0
+          },
+          "font": "Satoshi, sans-serif",
+          "fontSize": "1px",
+          "fontWeight": "500",
+          "lineHeight": "1.6px",
+          "letterSpacing": "normal",
+          "color": "rgba(255, 255, 255, 0.8)",
+          "bg": "rgba(0, 0, 0, 0.3)",
+          "padding": "0px 0px 0px 0px",
+          "margin": "0px 0px 0px 0px",
+          "borderRadius": "100%",
+          "border": "0px none rgba(255, 255, 255, 0.8)",
+          "opacity": "0",
+          "position": "static",
+          "display": "flex"
+        }
+      },
+      "loc": {
+        "label": "loc:home-390",
+        "url": "http://127.0.0.1:3000/home",
+        "viewport": "390x844",
+        "scrollHeight": 844,
+        "overflowX": false,
+        "header": {
+          "sel": "header, nav.nav, .nav",
+          "tag": "HEADER",
+          "text": "handplayed.",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 390,
+            "h": 62,
+            "right": 390,
+            "bottom": 62
+          },
+          "font": "Satoshi, system-ui, -apple-system, sans-serif",
+          "fontSize": "14px",
+          "fontWeight": "400",
+          "lineHeight": "22.4px",
+          "letterSpacing": "normal",
+          "color": "rgb(255, 255, 255)",
+          "bg": "rgba(0, 0, 0, 0)",
+          "padding": "0px 0px 0px 0px",
+          "margin": "0px 0px 0px 0px",
+          "borderRadius": "0px",
+          "border": "0px none rgb(255, 255, 255)",
+          "opacity": "1",
+          "position": "fixed",
+          "display": "block"
+        },
+        "visibleHeaderLinks": [
+          {
+            "text": "handplayed.",
+            "rect": {
+              "x": 11,
+              "y": 13,
+              "w": 116,
+              "h": 36
+            },
+            "color": "rgb(255, 255, 255)",
+            "bg": "rgba(0, 0, 0, 0)",
+            "fontSize": "14px"
+          },
+          {
+            "text": "Open navigation menu",
+            "rect": {
+              "x": 333,
+              "y": 8,
+              "w": 46,
+              "h": 46
+            },
+            "color": "rgb(255, 255, 255)",
+            "bg": "rgba(0, 0, 0, 0)",
+            "fontSize": "14px"
+          }
+        ],
+        "h1All": [
+          {
+            "text": "Hola, we do videos that play to change your heart",
+            "visible": true,
+            "rect": {
+              "x": 32,
+              "y": 314,
+              "w": 326,
+              "h": 216
+            },
+            "fontSize": "54px",
+            "lineHeight": "54px",
+            "fontWeight": "300",
+            "letterSpacing": "-0.81px",
+            "color": "rgba(255, 255, 255, 0.92)"
+          }
+        ],
+        "heroSlideH2": {
+          "sel": ".hero-slide-title, .swiper-slide-active h2, h2.heading-style-h1, h2",
+          "tag": "H2",
+          "text": "EDFLes Surprises",
+          "rect": {
+            "x": -379,
+            "y": 104,
+            "w": 284,
+            "h": 123,
+            "right": -95,
+            "bottom": 227
+          },
+          "font": "Cormorant, Georgia, serif",
+          "fontSize": "56px",
+          "fontWeight": "300",
+          "lineHeight": "61.6px",
+          "letterSpacing": "normal",
+          "color": "rgb(255, 255, 255)",
+          "bg": "rgba(0, 0, 0, 0)",
+          "padding": "0px 0px 0px 0px",
+          "margin": "0px 0px 0px 0px",
+          "borderRadius": "0px",
+          "border": "0px none rgb(255, 255, 255)",
+          "opacity": "1",
+          "position": "static",
+          "display": "block"
+        },
+        "body": {
+          "sel": "body",
+          "tag": "BODY",
+          "text": "Skip to main contenthandplayed.PlayExploreHola, we do videos",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 390,
+            "h": 844,
+            "right": 390,
+            "bottom": 844
+          },
+          "font": "Satoshi, system-ui, -apple-system, sans-serif",
+          "fontSize": "14px",
+          "fontWeight": "400",
+          "lineHeight": "22.4px",
+          "letterSpacing": "normal",
+          "color": "rgb(36, 36, 36)",
+          "bg": "rgb(240, 240, 240)",
+          "padding": "0px 0px 0px 0px",
+          "margin": "0px 0px 0px 0px",
+          "borderRadius": "0px",
+          "border": "0px none rgb(36, 36, 36)",
+          "opacity": "1",
+          "position": "static",
+          "display": "block"
+        },
+        "cursor": {
+          "sel": ".cursor",
+          "tag": "DIV",
+          "text": "PlayExplore",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 0,
+            "h": 0,
+            "right": 0,
+            "bottom": 0
+          },
+          "font": "Satoshi, system-ui, -apple-system, sans-serif",
+          "fontSize": "1px",
+          "fontWeight": "500",
+          "lineHeight": "1.6px",
+          "letterSpacing": "normal",
+          "color": "rgba(255, 255, 255, 0.85)",
+          "bg": "rgba(0, 0, 0, 0.3)",
+          "padding": "0px 0px 0px 0px",
+          "margin": "0px 0px 0px 0px",
+          "borderRadius": "100%",
+          "border": "0px none rgba(255, 255, 255, 0.85)",
+          "opacity": "0",
+          "position": "fixed",
+          "display": "flex"
+        }
+      }
+    },
+    "work-1440": {
+      "route": "/work",
+      "viewport": "1440x900",
+      "ref": {
+        "label": "ref:work-1440",
+        "url": "https://www.handplayed.co/work",
+        "viewport": "1440x900",
+        "scrollHeight": 2582,
+        "overflowX": false,
+        "header": {
+          "sel": "header, nav.nav, .nav",
+          "tag": "NAV",
+          "text": "Work /Services /About /Blog /EDF Les SurprisesCommercial Fea",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 1440,
+            "h": 64,
+            "right": 1440,
+            "bottom": 64
+          },
+          "font": "Satoshi, sans-serif",
+          "fontSize": "16px",
+          "fontWeight": "400",
+          "lineHeight": "25.6px",
+          "letterSpacing": "normal",
+          "color": "rgb(36, 36, 36)",
+          "bg": "rgb(240, 240, 240)",
+          "padding": "10px 16px 10px 16px",
+          "margin": "0px 0px 0px 0px",
+          "borderRadius": "0px",
+          "border": "0px none rgb(36, 36, 36)",
+          "opacity": "1",
+          "position": "fixed",
+          "display": "flex"
+        },
+        "visibleHeaderLinks": [
+          {
+            "text": "nav__logo-wrapper w-inline-block",
+            "rect": {
+              "x": 16,
+              "y": 21,
+              "w": 128,
+              "h": 22
+            },
+            "color": "rgb(36, 36, 36)",
+            "bg": "rgba(0, 0, 0, 0)",
+            "fontSize": "16px"
+          }
+        ],
+        "h1All": [
+          {
+            "text": "Explore our work",
+            "visible": true,
+            "rect": {
+              "x": 408,
+              "y": 234,
+              "w": 623,
+              "h": 88
+            },
+            "fontSize": "88px",
+            "lineHeight": "88px",
+            "fontWeight": "300",
+            "letterSpacing": "normal",
+            "color": "rgb(36, 36, 36)"
+          }
+        ],
+        "heroSlideH2": {
+          "sel": ".hero-slide-title, .swiper-slide-active h2, h2.heading-style-h1, h2",
+          "tag": "H2",
+          "text": "EDF",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 0,
+            "h": 0,
+            "right": 0,
+            "bottom": 0
+          },
+          "font": "Satoshi, sans-serif",
+          "fontSize": "28.8px",
+          "fontWeight": "400",
+          "lineHeight": "37.44px",
+          "letterSpacing": "normal",
+          "color": "rgb(240, 240, 240)",
+          "bg": "rgba(0, 0, 0, 0)",
+          "padding": "0px 0px 0px 0px",
+          "margin": "0px 0px 0px 0px",
+          "borderRadius": "0px",
+          "border": "0px none rgb(240, 240, 240)",
+          "opacity": "1",
+          "position": "relative",
+          "display": "block"
+        },
+        "body": {
+          "sel": "body",
+          "tag": "BODY",
+          "text": "/* Responsive technique - https://wizardry-technique.webflow",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 1440,
+            "h": 2582,
+            "right": 1440,
+            "bottom": 2582
+          },
+          "font": "Satoshi, sans-serif",
+          "fontSize": "16px",
+          "fontWeight": "400",
+          "lineHeight": "25.6px",
+          "letterSpacing": "normal",
+          "color": "rgb(36, 36, 36)",
+          "bg": "rgb(38, 38, 38)",
+          "padding": "0px 0px 0px 0px",
+          "margin": "0px 0px 0px 0px",
+          "borderRadius": "0px",
+          "border": "0px none rgb(36, 36, 36)",
+          "opacity": "1",
+          "position": "static",
+          "display": "block"
+        },
+        "cursor": {
+          "sel": ".cursor",
+          "tag": "DIV",
+          "text": "PlayExplore",
+          "rect": {
+            "x": 715,
+            "y": 445,
+            "w": 10,
+            "h": 10,
+            "right": 725,
+            "bottom": 455
+          },
+          "font": "Satoshi, sans-serif",
+          "fontSize": "1px",
+          "fontWeight": "500",
+          "lineHeight": "1.6px",
+          "letterSpacing": "normal",
+          "color": "rgba(255, 255, 255, 0.8)",
+          "bg": "rgba(0, 0, 0, 0.3)",
+          "padding": "0px 0px 0px 0px",
+          "margin": "0px 0px 0px 0px",
+          "borderRadius": "100%",
+          "border": "0px none rgba(255, 255, 255, 0.8)",
+          "opacity": "0",
+          "position": "static",
+          "display": "flex"
+        }
+      },
+      "loc": {
+        "label": "loc:work-1440",
+        "url": "http://127.0.0.1:3000/work",
+        "viewport": "1440x900",
+        "scrollHeight": 2886,
+        "overflowX": false,
+        "header": {
+          "sel": "header, nav.nav, .nav",
+          "tag": "HEADER",
+          "text": "handplayed.",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 1440,
+            "h": 64,
+            "right": 1440,
+            "bottom": 64
+          },
+          "font": "Satoshi, system-ui, -apple-system, sans-serif",
+          "fontSize": "16px",
+          "fontWeight": "400",
+          "lineHeight": "25.6px",
+          "letterSpacing": "normal",
+          "color": "rgb(36, 36, 36)",
+          "bg": "rgb(240, 240, 240)",
+          "padding": "0px 0px 0px 0px",
+          "margin": "0px 0px 0px 0px",
+          "borderRadius": "0px",
+          "border": "0px none rgb(36, 36, 36)",
+          "opacity": "1",
+          "position": "fixed",
+          "display": "block"
+        },
+        "visibleHeaderLinks": [
+          {
+            "text": "handplayed.",
+            "rect": {
+              "x": 16,
+              "y": 14,
+              "w": 116,
+              "h": 36
+            },
+            "color": "rgb(36, 36, 36)",
+            "bg": "rgba(0, 0, 0, 0)",
+            "fontSize": "16px"
+          },
+          {
+            "text": "Open navigation menu",
+            "rect": {
+              "x": 693,
+              "y": 5,
+              "w": 54,
+              "h": 54
+            },
+            "color": "rgb(36, 36, 36)",
+            "bg": "rgba(0, 0, 0, 0)",
+            "fontSize": "16px"
+          },
+          {
+            "text": "Switch to dark theme",
+            "rect": {
+              "x": 1380,
+              "y": 10,
+              "w": 44,
+              "h": 44
+            },
+            "color": "rgb(36, 36, 36)",
+            "bg": "rgba(128, 128, 128, 0.14)",
+            "fontSize": "16px"
+          }
+        ],
+        "h1All": [
+          {
+            "text": "Explore our work",
+            "visible": true,
+            "rect": {
+              "x": 16,
+              "y": 234,
+              "w": 1408,
+              "h": 88
+            },
+            "fontSize": "87.9999px",
+            "lineHeight": "87.9999px",
+            "fontWeight": "300",
+            "letterSpacing": "-1.32px",
+            "color": "rgb(36, 36, 36)"
+          }
+        ],
+        "heroSlideH2": {
+          "sel": ".hero-slide-title, .swiper-slide-active h2, h2.heading-style-h1, h2",
+          "tag": "H2",
+          "text": "EDF",
+          "rect": {
+            "x": 38,
+            "y": 775,
+            "w": 652,
+            "h": 36,
+            "right": 690,
+            "bottom": 811
+          },
+          "font": "Satoshi, system-ui, -apple-system, sans-serif",
+          "fontSize": "28.8px",
+          "fontWeight": "400",
+          "lineHeight": "36px",
+          "letterSpacing": "normal",
+          "color": "rgb(255, 255, 255)",
+          "bg": "rgba(0, 0, 0, 0)",
+          "padding": "0px 0px 0px 0px",
+          "margin": "0px 0px 0px 0px",
+          "borderRadius": "0px",
+          "border": "0px none rgb(255, 255, 255)",
+          "opacity": "1",
+          "position": "static",
+          "display": "block"
+        },
+        "body": {
+          "sel": "body",
+          "tag": "BODY",
+          "text": "Skip to main contenthandplayed.PlayExploreExplore our workED",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 1440,
+            "h": 2886,
+            "right": 1440,
+            "bottom": 2886
+          },
+          "font": "Satoshi, system-ui, -apple-system, sans-serif",
+          "fontSize": "16px",
+          "fontWeight": "400",
+          "lineHeight": "25.6px",
+          "letterSpacing": "normal",
+          "color": "rgb(36, 36, 36)",
+          "bg": "rgb(240, 240, 240)",
+          "padding": "0px 0px 0px 0px",
+          "margin": "0px 0px 0px 0px",
+          "borderRadius": "0px",
+          "border": "0px none rgb(36, 36, 36)",
+          "opacity": "1",
+          "position": "static",
+          "display": "block"
+        },
+        "cursor": {
+          "sel": ".cursor",
+          "tag": "DIV",
+          "text": "PlayExplore",
+          "rect": {
+            "x": -125,
+            "y": -125,
+            "w": 10,
+            "h": 10,
+            "right": -115,
+            "bottom": -115
+          },
+          "font": "Satoshi, system-ui, -apple-system, sans-serif",
+          "fontSize": "1px",
+          "fontWeight": "500",
+          "lineHeight": "1.6px",
+          "letterSpacing": "normal",
+          "color": "rgba(255, 255, 255, 0.85)",
+          "bg": "rgba(0, 0, 0, 0.3)",
+          "padding": "0px 0px 0px 0px",
+          "margin": "0px 0px 0px 0px",
+          "borderRadius": "100%",
+          "border": "0px none rgba(255, 255, 255, 0.85)",
+          "opacity": "0",
+          "position": "fixed",
+          "display": "flex"
+        }
+      },
+      "extra": [
+        {
+          "count": 53,
+          "firstCard": {
+            "rect": {
+              "x": 16,
+              "y": 498,
+              "width": 696,
+              "height": 345.59375,
+              "top": 498,
+              "right": 712,
+              "bottom": 843.59375,
+              "left": 16
+            },
+            "bg": "rgba(0, 0, 0, 0)",
+            "br": "0px"
+          },
+          "secondCard": {
+            "rect": {
+              "x": 728,
+              "y": 498,
+              "width": 696,
+              "height": 345.59375,
+              "top": 498,
+              "right": 1424,
+              "bottom": 843.59375,
+              "left": 728
+            },
+            "bg": "rgba(0, 0, 0, 0)",
+            "br": "0px"
+          },
+          "filter": null
+        },
+        {
+          "count": 10,
+          "firstCard": {
+            "rect": {
+              "x": 16,
+              "y": 496,
+              "width": 696,
+              "height": 348,
+              "top": 496,
+              "right": 712,
+              "bottom": 844,
+              "left": 16
+            },
+            "bg": "rgb(20, 20, 20)",
+            "br": "16px"
+          },
+          "secondCard": {
+            "rect": {
+              "x": 728,
+              "y": 496,
+              "width": 696,
+              "height": 348,
+              "top": 496,
+              "right": 1424,
+              "bottom": 844,
+              "left": 728
+            },
+            "bg": "rgb(20, 20, 20)",
+            "br": "16px"
+          },
+          "filter": {
+            "rect": {
+              "x": 488.3671875,
+              "y": 781.609375,
+              "width": 463.265625,
+              "height": 52.390625,
+              "top": 781.609375,
+              "right": 951.6328125,
+              "bottom": 834,
+              "left": 488.3671875
+            },
+            "bg": "rgba(255, 255, 255, 0.84)",
+            "br": "100px"
+          }
+        }
+      ]
+    },
+    "services-1440": {
+      "route": "/our-services",
+      "viewport": "1440x900",
+      "ref": {
+        "label": "ref:services-1440",
+        "url": "https://www.handplayed.co/our-services",
+        "viewport": "1440x900",
+        "scrollHeight": 1641,
+        "overflowX": false,
+        "header": {
+          "sel": "header, nav.nav, .nav",
+          "tag": "NAV",
+          "text": "Work /Services /About /Blog /EDF Les SurprisesCommercial Fea",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 1440,
+            "h": 64,
+            "right": 1440,
+            "bottom": 64
+          },
+          "font": "Satoshi, sans-serif",
+          "fontSize": "16px",
+          "fontWeight": "400",
+          "lineHeight": "25.6px",
+          "letterSpacing": "normal",
+          "color": "rgb(36, 36, 36)",
+          "bg": "rgb(240, 240, 240)",
+          "padding": "10px 16px 10px 16px",
+          "margin": "0px 0px 0px 0px",
+          "borderRadius": "0px",
+          "border": "0px none rgb(36, 36, 36)",
+          "opacity": "1",
+          "position": "fixed",
+          "display": "flex"
+        },
+        "visibleHeaderLinks": [
+          {
+            "text": "nav__logo-wrapper w-inline-block",
+            "rect": {
+              "x": 16,
+              "y": 21,
+              "w": 128,
+              "h": 22
+            },
+            "color": "rgb(36, 36, 36)",
+            "bg": "rgba(0, 0, 0, 0)",
+            "fontSize": "16px"
+          }
+        ],
+        "h1All": [
+          {
+            "text": "What we offer",
+            "visible": true,
+            "rect": {
+              "x": 48,
+              "y": 112,
+              "w": 640,
+              "h": 88
+            },
+            "fontSize": "88px",
+            "lineHeight": "88px",
+            "fontWeight": "300",
+            "letterSpacing": "normal",
+            "color": "rgb(36, 36, 36)"
+          }
+        ],
+        "heroSlideH2": {
+          "sel": ".hero-slide-title, .swiper-slide-active h2, h2.heading-style-h1, h2",
+          "tag": "H2",
+          "text": "EDF",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 0,
+            "h": 0,
+            "right": 0,
+            "bottom": 0
+          },
+          "font": "Satoshi, sans-serif",
+          "fontSize": "28.8px",
+          "fontWeight": "400",
+          "lineHeight": "37.44px",
+          "letterSpacing": "normal",
+          "color": "rgb(240, 240, 240)",
+          "bg": "rgba(0, 0, 0, 0)",
+          "padding": "0px 0px 0px 0px",
+          "margin": "0px 0px 0px 0px",
+          "borderRadius": "0px",
+          "border": "0px none rgb(240, 240, 240)",
+          "opacity": "1",
+          "position": "relative",
+          "display": "block"
+        },
+        "body": {
+          "sel": "body",
+          "tag": "BODY",
+          "text": "/* Responsive technique - https://wizardry-technique.webflow",
+          "rect": {
+            "x": 0,
+            "y": 64,
+            "w": 1440,
+            "h": 1577,
+            "right": 1440,
+            "bottom": 1641
+          },
+          "font": "Satoshi, sans-serif",
+          "fontSize": "16px",
+          "fontWeight": "400",
+          "lineHeight": "25.6px",
+          "letterSpacing": "normal",
+          "color": "rgb(36, 36, 36)",
+          "bg": "rgb(38, 38, 38)",
+          "padding": "0px 0px 0px 0px",
+          "margin": "0px 0px 0px 0px",
+          "borderRadius": "0px",
+          "border": "0px none rgb(36, 36, 36)",
+          "opacity": "1",
+          "position": "static",
+          "display": "block"
+        },
+        "cursor": {
+          "sel": ".cursor",
+          "tag": "DIV",
+          "text": "PlayExplore",
+          "rect": {
+            "x": 715,
+            "y": 445,
+            "w": 10,
+            "h": 10,
+            "right": 725,
+            "bottom": 455
+          },
+          "font": "Satoshi, sans-serif",
+          "fontSize": "1px",
+          "fontWeight": "500",
+          "lineHeight": "1.6px",
+          "letterSpacing": "normal",
+          "color": "rgba(255, 255, 255, 0.8)",
+          "bg": "rgba(0, 0, 0, 0.3)",
+          "padding": "0px 0px 0px 0px",
+          "margin": "0px 0px 0px 0px",
+          "borderRadius": "100%",
+          "border": "0px none rgba(255, 255, 255, 0.8)",
+          "opacity": "0",
+          "position": "static",
+          "display": "flex"
+        }
+      },
+      "loc": {
+        "label": "loc:services-1440",
+        "url": "http://127.0.0.1:3000/our-services",
+        "viewport": "1440x900",
+        "scrollHeight": 1474,
+        "overflowX": false,
+        "header": {
+          "sel": "header, nav.nav, .nav",
+          "tag": "HEADER",
+          "text": "handplayed.",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 1440,
+            "h": 64,
+            "right": 1440,
+            "bottom": 64
+          },
+          "font": "Satoshi, system-ui, -apple-system, sans-serif",
+          "fontSize": "16px",
+          "fontWeight": "400",
+          "lineHeight": "25.6px",
+          "letterSpacing": "normal",
+          "color": "rgb(36, 36, 36)",
+          "bg": "rgb(240, 240, 240)",
+          "padding": "0px 0px 0px 0px",
+          "margin": "0px 0px 0px 0px",
+          "borderRadius": "0px",
+          "border": "0px none rgb(36, 36, 36)",
+          "opacity": "1",
+          "position": "fixed",
+          "display": "block"
+        },
+        "visibleHeaderLinks": [
+          {
+            "text": "handplayed.",
+            "rect": {
+              "x": 16,
+              "y": 14,
+              "w": 116,
+              "h": 36
+            },
+            "color": "rgb(36, 36, 36)",
+            "bg": "rgba(0, 0, 0, 0)",
+            "fontSize": "16px"
+          },
+          {
+            "text": "Open navigation menu",
+            "rect": {
+              "x": 693,
+              "y": 5,
+              "w": 54,
+              "h": 54
+            },
+            "color": "rgb(36, 36, 36)",
+            "bg": "rgba(0, 0, 0, 0)",
+            "fontSize": "16px"
+          },
+          {
+            "text": "Switch to dark theme",
+            "rect": {
+              "x": 1380,
+              "y": 10,
+              "w": 44,
+              "h": 44
+            },
+            "color": "rgb(36, 36, 36)",
+            "bg": "rgba(128, 128, 128, 0.14)",
+            "fontSize": "16px"
+          }
+        ],
+        "h1All": [
+          {
+            "text": "What we offer",
+            "visible": true,
+            "rect": {
+              "x": 48,
+              "y": 112,
+              "w": 632,
+              "h": 88
+            },
+            "fontSize": "87.9999px",
+            "lineHeight": "87.9999px",
+            "fontWeight": "300",
+            "letterSpacing": "-1.32px",
+            "color": "rgb(36, 36, 36)"
+          },
+          {
+            "text": "What we offer",
+            "visible": false,
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "w": 0,
+              "h": 0
+            },
+            "fontSize": "87.9999px",
+            "lineHeight": "87.9999px",
+            "fontWeight": "300",
+            "letterSpacing": "-1.32px",
+            "color": "rgb(36, 36, 36)"
+          }
+        ],
+        "heroSlideH2": {
+          "sel": ".hero-slide-title, .swiper-slide-active h2, h2.heading-style-h1, h2",
+          "tag": "H2",
+          "text": "Have an idea? Drop us a line.",
+          "rect": {
+            "x": 24,
+            "y": 1013,
+            "w": 405,
+            "h": 147,
+            "right": 429,
+            "bottom": 1160
+          },
+          "font": "Cormorant, Georgia, serif",
+          "fontSize": "72px",
+          "fontWeight": "300",
+          "lineHeight": "73.44px",
+          "letterSpacing": "normal",
+          "color": "rgb(36, 36, 36)",
+          "bg": "rgba(0, 0, 0, 0)",
+          "padding": "0px 0px 0px 0px",
+          "margin": "0px 0px 0px 0px",
+          "borderRadius": "0px",
+          "border": "0px none rgb(36, 36, 36)",
+          "opacity": "1",
+          "position": "static",
+          "display": "block"
+        },
+        "body": {
+          "sel": "body",
+          "tag": "BODY",
+          "text": "Skip to main contenthandplayed.PlayExploreWhat we offerWe do",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 1440,
+            "h": 1474,
+            "right": 1440,
+            "bottom": 1474
+          },
+          "font": "Satoshi, system-ui, -apple-system, sans-serif",
+          "fontSize": "16px",
+          "fontWeight": "400",
+          "lineHeight": "25.6px",
+          "letterSpacing": "normal",
+          "color": "rgb(36, 36, 36)",
+          "bg": "rgb(240, 240, 240)",
+          "padding": "0px 0px 0px 0px",
+          "margin": "0px 0px 0px 0px",
+          "borderRadius": "0px",
+          "border": "0px none rgb(36, 36, 36)",
+          "opacity": "1",
+          "position": "static",
+          "display": "block"
+        },
+        "cursor": {
+          "sel": ".cursor",
+          "tag": "DIV",
+          "text": "PlayExplore",
+          "rect": {
+            "x": -125,
+            "y": -125,
+            "w": 10,
+            "h": 10,
+            "right": -115,
+            "bottom": -115
+          },
+          "font": "Satoshi, system-ui, -apple-system, sans-serif",
+          "fontSize": "1px",
+          "fontWeight": "500",
+          "lineHeight": "1.6px",
+          "letterSpacing": "normal",
+          "color": "rgba(255, 255, 255, 0.85)",
+          "bg": "rgba(0, 0, 0, 0.3)",
+          "padding": "0px 0px 0px 0px",
+          "margin": "0px 0px 0px 0px",
+          "borderRadius": "100%",
+          "border": "0px none rgba(255, 255, 255, 0.85)",
+          "opacity": "0",
+          "position": "fixed",
+          "display": "flex"
+        }
+      }
+    },
+    "about-1440": {
+      "route": "/about",
+      "viewport": "1440x900",
+      "ref": {
+        "label": "ref:about-1440",
+        "url": "https://www.handplayed.co/about",
+        "viewport": "1440x900",
+        "scrollHeight": 7135,
+        "overflowX": false,
+        "header": {
+          "sel": "header, nav.nav, .nav",
+          "tag": "NAV",
+          "text": "Work /Services /About /Blog /EDF Les SurprisesCommercial Fea",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 1440,
+            "h": 64,
+            "right": 1440,
+            "bottom": 64
+          },
+          "font": "Satoshi, sans-serif",
+          "fontSize": "16px",
+          "fontWeight": "400",
+          "lineHeight": "25.6px",
+          "letterSpacing": "normal",
+          "color": "rgb(36, 36, 36)",
+          "bg": "rgb(240, 240, 240)",
+          "padding": "10px 16px 10px 16px",
+          "margin": "0px 0px 0px 0px",
+          "borderRadius": "0px",
+          "border": "0px none rgb(36, 36, 36)",
+          "opacity": "1",
+          "position": "fixed",
+          "display": "flex"
+        },
+        "visibleHeaderLinks": [
+          {
+            "text": "nav__logo-wrapper w-inline-block",
+            "rect": {
+              "x": 16,
+              "y": 21,
+              "w": 128,
+              "h": 22
+            },
+            "color": "rgb(36, 36, 36)",
+            "bg": "rgba(0, 0, 0, 0)",
+            "fontSize": "16px"
+          }
+        ],
+        "h1All": [
+          {
+            "text": "the faces behind the hands",
+            "visible": true,
+            "rect": {
+              "x": 218,
+              "y": 396,
+              "w": 1003,
+              "h": 88
+            },
+            "fontSize": "88px",
+            "lineHeight": "88px",
+            "fontWeight": "300",
+            "letterSpacing": "normal",
+            "color": "rgb(240, 240, 240)"
+          },
+          {
+            "text": "Handplayed showreel 2022",
+            "visible": false,
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "w": 0,
+              "h": 0
+            },
+            "fontSize": "32px",
+            "lineHeight": "44.8px",
+            "fontWeight": "400",
+            "letterSpacing": "normal",
+            "color": "rgb(240, 240, 240)"
+          }
+        ],
+        "heroSlideH2": {
+          "sel": ".hero-slide-title, .swiper-slide-active h2, h2.heading-style-h1, h2",
+          "tag": "H2",
+          "text": "EDF",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 0,
+            "h": 0,
+            "right": 0,
+            "bottom": 0
+          },
+          "font": "Satoshi, sans-serif",
+          "fontSize": "28.8px",
+          "fontWeight": "400",
+          "lineHeight": "37.44px",
+          "letterSpacing": "normal",
+          "color": "rgb(240, 240, 240)",
+          "bg": "rgba(0, 0, 0, 0)",
+          "padding": "0px 0px 0px 0px",
+          "margin": "0px 0px 0px 0px",
+          "borderRadius": "0px",
+          "border": "0px none rgb(240, 240, 240)",
+          "opacity": "1",
+          "position": "relative",
+          "display": "block"
+        },
+        "body": {
+          "sel": "body",
+          "tag": "BODY",
+          "text": "/* Responsive technique - https://wizardry-technique.webflow",
+          "rect": {
+            "x": 0,
+            "y": 64,
+            "w": 1440,
+            "h": 7071,
+            "right": 1440,
+            "bottom": 7135
+          },
+          "font": "Satoshi, sans-serif",
+          "fontSize": "16px",
+          "fontWeight": "400",
+          "lineHeight": "25.6px",
+          "letterSpacing": "normal",
+          "color": "rgb(36, 36, 36)",
+          "bg": "rgb(38, 38, 38)",
+          "padding": "0px 0px 0px 0px",
+          "margin": "0px 0px 0px 0px",
+          "borderRadius": "0px",
+          "border": "0px none rgb(36, 36, 36)",
+          "opacity": "1",
+          "position": "static",
+          "display": "block"
+        },
+        "cursor": {
+          "sel": ".cursor",
+          "tag": "DIV",
+          "text": "PlayExplore",
+          "rect": {
+            "x": 715,
+            "y": 445,
+            "w": 10,
+            "h": 10,
+            "right": 725,
+            "bottom": 455
+          },
+          "font": "Satoshi, sans-serif",
+          "fontSize": "1px",
+          "fontWeight": "500",
+          "lineHeight": "1.6px",
+          "letterSpacing": "normal",
+          "color": "rgba(255, 255, 255, 0.8)",
+          "bg": "rgba(0, 0, 0, 0.3)",
+          "padding": "0px 0px 0px 0px",
+          "margin": "0px 0px 0px 0px",
+          "borderRadius": "100%",
+          "border": "0px none rgba(255, 255, 255, 0.8)",
+          "opacity": "0",
+          "position": "static",
+          "display": "flex"
+        }
+      },
+      "loc": {
+        "label": "loc:about-1440",
+        "url": "http://127.0.0.1:3000/about",
+        "viewport": "1440x900",
+        "scrollHeight": 5527,
+        "overflowX": false,
+        "header": {
+          "sel": "header, nav.nav, .nav",
+          "tag": "HEADER",
+          "text": "handplayed.",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 1440,
+            "h": 64,
+            "right": 1440,
+            "bottom": 64
+          },
+          "font": "Satoshi, system-ui, -apple-system, sans-serif",
+          "fontSize": "16px",
+          "fontWeight": "400",
+          "lineHeight": "25.6px",
+          "letterSpacing": "normal",
+          "color": "rgb(36, 36, 36)",
+          "bg": "rgb(240, 240, 240)",
+          "padding": "0px 0px 0px 0px",
+          "margin": "0px 0px 0px 0px",
+          "borderRadius": "0px",
+          "border": "0px none rgb(36, 36, 36)",
+          "opacity": "1",
+          "position": "fixed",
+          "display": "block"
+        },
+        "visibleHeaderLinks": [
+          {
+            "text": "handplayed.",
+            "rect": {
+              "x": 16,
+              "y": 14,
+              "w": 116,
+              "h": 36
+            },
+            "color": "rgb(36, 36, 36)",
+            "bg": "rgba(0, 0, 0, 0)",
+            "fontSize": "16px"
+          },
+          {
+            "text": "Open navigation menu",
+            "rect": {
+              "x": 693,
+              "y": 5,
+              "w": 54,
+              "h": 54
+            },
+            "color": "rgb(36, 36, 36)",
+            "bg": "rgba(0, 0, 0, 0)",
+            "fontSize": "16px"
+          },
+          {
+            "text": "Switch to dark theme",
+            "rect": {
+              "x": 1380,
+              "y": 10,
+              "w": 44,
+              "h": 44
+            },
+            "color": "rgb(36, 36, 36)",
+            "bg": "rgba(128, 128, 128, 0.14)",
+            "fontSize": "16px"
+          }
+        ],
+        "h1All": [
+          {
+            "text": "the faces behind the hands",
+            "visible": true,
+            "rect": {
+              "x": 285,
+              "y": 407,
+              "w": 870,
+              "h": 88
+            },
+            "fontSize": "87.9999px",
+            "lineHeight": "87.9999px",
+            "fontWeight": "300",
+            "letterSpacing": "-1.32px",
+            "color": "rgb(255, 255, 255)"
+          }
+        ],
+        "heroSlideH2": {
+          "sel": ".hero-slide-title, .swiper-slide-active h2, h2.heading-style-h1, h2",
+          "tag": "H2",
+          "text": "The people behind handplayed",
+          "rect": {
+            "x": 16,
+            "y": 1809,
+            "w": 578,
+            "h": 115,
+            "right": 594,
+            "bottom": 1924
+          },
+          "font": "Cormorant, Georgia, serif",
+          "fontSize": "54.72px",
+          "fontWeight": "300",
+          "lineHeight": "57.456px",
+          "letterSpacing": "normal",
+          "color": "rgb(36, 36, 36)",
+          "bg": "rgba(0, 0, 0, 0)",
+          "padding": "0px 0px 0px 0px",
+          "margin": "0px 0px 0px 0px",
+          "borderRadius": "0px",
+          "border": "0px none rgb(36, 36, 36)",
+          "opacity": "1",
+          "position": "static",
+          "display": "block"
+        },
+        "body": {
+          "sel": "body",
+          "tag": "BODY",
+          "text": "Skip to main contenthandplayed.PlayExplorethe faces behind t",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 1440,
+            "h": 5527,
+            "right": 1440,
+            "bottom": 5527
+          },
+          "font": "Satoshi, system-ui, -apple-system, sans-serif",
+          "fontSize": "16px",
+          "fontWeight": "400",
+          "lineHeight": "25.6px",
+          "letterSpacing": "normal",
+          "color": "rgb(36, 36, 36)",
+          "bg": "rgb(240, 240, 240)",
+          "padding": "0px 0px 0px 0px",
+          "margin": "0px 0px 0px 0px",
+          "borderRadius": "0px",
+          "border": "0px none rgb(36, 36, 36)",
+          "opacity": "1",
+          "position": "static",
+          "display": "block"
+        },
+        "cursor": {
+          "sel": ".cursor",
+          "tag": "DIV",
+          "text": "PlayExplore",
+          "rect": {
+            "x": -125,
+            "y": -125,
+            "w": 10,
+            "h": 10,
+            "right": -115,
+            "bottom": -115
+          },
+          "font": "Satoshi, system-ui, -apple-system, sans-serif",
+          "fontSize": "1px",
+          "fontWeight": "500",
+          "lineHeight": "1.6px",
+          "letterSpacing": "normal",
+          "color": "rgba(255, 255, 255, 0.85)",
+          "bg": "rgba(0, 0, 0, 0.3)",
+          "padding": "0px 0px 0px 0px",
+          "margin": "0px 0px 0px 0px",
+          "borderRadius": "100%",
+          "border": "0px none rgba(255, 255, 255, 0.85)",
+          "opacity": "0",
+          "position": "fixed",
+          "display": "flex"
+        }
+      }
+    },
+    "blog-1440": {
+      "route": "/blog-page",
+      "viewport": "1440x900",
+      "ref": {
+        "label": "ref:blog-1440",
+        "url": "https://www.handplayed.co/blog-page",
+        "viewport": "1440x900",
+        "scrollHeight": 7505,
+        "overflowX": false,
+        "header": {
+          "sel": "header, nav.nav, .nav",
+          "tag": "NAV",
+          "text": "Work /Services /About /Blog /EDF Les SurprisesCommercial Fea",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 1440,
+            "h": 64,
+            "right": 1440,
+            "bottom": 64
+          },
+          "font": "Satoshi, sans-serif",
+          "fontSize": "16px",
+          "fontWeight": "400",
+          "lineHeight": "25.6px",
+          "letterSpacing": "normal",
+          "color": "rgb(36, 36, 36)",
+          "bg": "rgb(240, 240, 240)",
+          "padding": "10px 16px 10px 16px",
+          "margin": "0px 0px 0px 0px",
+          "borderRadius": "0px",
+          "border": "0px none rgb(36, 36, 36)",
+          "opacity": "1",
+          "position": "fixed",
+          "display": "flex"
+        },
+        "visibleHeaderLinks": [
+          {
+            "text": "nav__logo-wrapper w-inline-block",
+            "rect": {
+              "x": 16,
+              "y": 21,
+              "w": 128,
+              "h": 22
+            },
+            "color": "rgb(36, 36, 36)",
+            "bg": "rgba(0, 0, 0, 0)",
+            "fontSize": "16px"
+          }
+        ],
+        "h1All": [
+          {
+            "text": "Read what excites and moves us",
+            "visible": true,
+            "rect": {
+              "x": 80,
+              "y": 235,
+              "w": 427,
+              "h": 216
+            },
+            "fontSize": "72px",
+            "lineHeight": "72px",
+            "fontWeight": "300",
+            "letterSpacing": "normal",
+            "color": "rgb(36, 36, 36)"
+          }
+        ],
+        "heroSlideH2": {
+          "sel": ".hero-slide-title, .swiper-slide-active h2, h2.heading-style-h1, h2",
+          "tag": "H2",
+          "text": "EDF",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 0,
+            "h": 0,
+            "right": 0,
+            "bottom": 0
+          },
+          "font": "Satoshi, sans-serif",
+          "fontSize": "28.8px",
+          "fontWeight": "400",
+          "lineHeight": "37.44px",
+          "letterSpacing": "normal",
+          "color": "rgb(240, 240, 240)",
+          "bg": "rgba(0, 0, 0, 0)",
+          "padding": "0px 0px 0px 0px",
+          "margin": "0px 0px 0px 0px",
+          "borderRadius": "0px",
+          "border": "0px none rgb(240, 240, 240)",
+          "opacity": "1",
+          "position": "relative",
+          "display": "block"
+        },
+        "body": {
+          "sel": "body",
+          "tag": "BODY",
+          "text": "/* Responsive technique - https://wizardry-technique.webflow",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 1440,
+            "h": 7505,
+            "right": 1440,
+            "bottom": 7505
+          },
+          "font": "Satoshi, sans-serif",
+          "fontSize": "16px",
+          "fontWeight": "400",
+          "lineHeight": "25.6px",
+          "letterSpacing": "normal",
+          "color": "rgb(36, 36, 36)",
+          "bg": "rgb(38, 38, 38)",
+          "padding": "0px 0px 0px 0px",
+          "margin": "0px 0px 0px 0px",
+          "borderRadius": "0px",
+          "border": "0px none rgb(36, 36, 36)",
+          "opacity": "1",
+          "position": "static",
+          "display": "block"
+        },
+        "cursor": {
+          "sel": ".cursor",
+          "tag": "DIV",
+          "text": "PlayExplore",
+          "rect": {
+            "x": 715,
+            "y": 445,
+            "w": 10,
+            "h": 10,
+            "right": 725,
+            "bottom": 455
+          },
+          "font": "Satoshi, sans-serif",
+          "fontSize": "1px",
+          "fontWeight": "500",
+          "lineHeight": "1.6px",
+          "letterSpacing": "normal",
+          "color": "rgba(255, 255, 255, 0.8)",
+          "bg": "rgba(0, 0, 0, 0.3)",
+          "padding": "0px 0px 0px 0px",
+          "margin": "0px 0px 0px 0px",
+          "borderRadius": "100%",
+          "border": "0px none rgba(255, 255, 255, 0.8)",
+          "opacity": "0",
+          "position": "static",
+          "display": "flex"
+        }
+      },
+      "loc": {
+        "label": "loc:blog-1440",
+        "url": "http://127.0.0.1:3000/blog-page",
+        "viewport": "1440x900",
+        "scrollHeight": 2577,
+        "overflowX": false,
+        "header": {
+          "sel": "header, nav.nav, .nav",
+          "tag": "HEADER",
+          "text": "handplayed.",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 1440,
+            "h": 64,
+            "right": 1440,
+            "bottom": 64
+          },
+          "font": "Satoshi, system-ui, -apple-system, sans-serif",
+          "fontSize": "16px",
+          "fontWeight": "400",
+          "lineHeight": "25.6px",
+          "letterSpacing": "normal",
+          "color": "rgb(36, 36, 36)",
+          "bg": "rgb(240, 240, 240)",
+          "padding": "0px 0px 0px 0px",
+          "margin": "0px 0px 0px 0px",
+          "borderRadius": "0px",
+          "border": "0px none rgb(36, 36, 36)",
+          "opacity": "1",
+          "position": "fixed",
+          "display": "block"
+        },
+        "visibleHeaderLinks": [
+          {
+            "text": "handplayed.",
+            "rect": {
+              "x": 16,
+              "y": 14,
+              "w": 116,
+              "h": 36
+            },
+            "color": "rgb(36, 36, 36)",
+            "bg": "rgba(0, 0, 0, 0)",
+            "fontSize": "16px"
+          },
+          {
+            "text": "Open navigation menu",
+            "rect": {
+              "x": 693,
+              "y": 5,
+              "w": 54,
+              "h": 54
+            },
+            "color": "rgb(36, 36, 36)",
+            "bg": "rgba(0, 0, 0, 0)",
+            "fontSize": "16px"
+          },
+          {
+            "text": "Switch to dark theme",
+            "rect": {
+              "x": 1380,
+              "y": 10,
+              "w": 44,
+              "h": 44
+            },
+            "color": "rgb(36, 36, 36)",
+            "bg": "rgba(128, 128, 128, 0.14)",
+            "fontSize": "16px"
+          }
+        ],
+        "h1All": [
+          {
+            "text": "Read what excites and moves us",
+            "visible": true,
+            "rect": {
+              "x": 16,
+              "y": 108,
+              "w": 340,
+              "h": 194
+            },
+            "fontSize": "64.8px",
+            "lineHeight": "64.8px",
+            "fontWeight": "300",
+            "letterSpacing": "normal",
+            "color": "rgb(36, 36, 36)"
+          }
+        ],
+        "heroSlideH2": {
+          "sel": ".hero-slide-title, .swiper-slide-active h2, h2.heading-style-h1, h2",
+          "tag": "H2",
+          "text": "Heartbreak Into Art: Behind Our Award-Winning Campaign for P",
+          "rect": {
+            "x": 571,
+            "y": 389,
+            "w": 387,
+            "h": 99,
+            "right": 959,
+            "bottom": 489
+          },
+          "font": "Cormorant, Georgia, serif",
+          "fontSize": "28.8px",
+          "fontWeight": "300",
+          "lineHeight": "33.12px",
+          "letterSpacing": "normal",
+          "color": "rgb(36, 36, 36)",
+          "bg": "rgba(0, 0, 0, 0)",
+          "padding": "0px 0px 0px 0px",
+          "margin": "0px 0px 0px 0px",
+          "borderRadius": "0px",
+          "border": "0px none rgb(36, 36, 36)",
+          "opacity": "1",
+          "position": "static",
+          "display": "block"
+        },
+        "body": {
+          "sel": "body",
+          "tag": "BODY",
+          "text": "Skip to main contenthandplayed.PlayExploreRead what excites ",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 1440,
+            "h": 2577,
+            "right": 1440,
+            "bottom": 2577
+          },
+          "font": "Satoshi, system-ui, -apple-system, sans-serif",
+          "fontSize": "16px",
+          "fontWeight": "400",
+          "lineHeight": "25.6px",
+          "letterSpacing": "normal",
+          "color": "rgb(36, 36, 36)",
+          "bg": "rgb(240, 240, 240)",
+          "padding": "0px 0px 0px 0px",
+          "margin": "0px 0px 0px 0px",
+          "borderRadius": "0px",
+          "border": "0px none rgb(36, 36, 36)",
+          "opacity": "1",
+          "position": "static",
+          "display": "block"
+        },
+        "cursor": {
+          "sel": ".cursor",
+          "tag": "DIV",
+          "text": "PlayExplore",
+          "rect": {
+            "x": -125,
+            "y": -125,
+            "w": 10,
+            "h": 10,
+            "right": -115,
+            "bottom": -115
+          },
+          "font": "Satoshi, system-ui, -apple-system, sans-serif",
+          "fontSize": "1px",
+          "fontWeight": "500",
+          "lineHeight": "1.6px",
+          "letterSpacing": "normal",
+          "color": "rgba(255, 255, 255, 0.85)",
+          "bg": "rgba(0, 0, 0, 0.3)",
+          "padding": "0px 0px 0px 0px",
+          "margin": "0px 0px 0px 0px",
+          "borderRadius": "100%",
+          "border": "0px none rgba(255, 255, 255, 0.85)",
+          "opacity": "0",
+          "position": "fixed",
+          "display": "flex"
+        }
+      }
+    },
+    "project-edf-1440": {
+      "route": "/projects/edf-les-surprises",
+      "viewport": "1440x900",
+      "ref": {
+        "label": "ref:project-edf-1440",
+        "url": "https://www.handplayed.co/projects/edf-les-surprises",
+        "viewport": "1440x900",
+        "scrollHeight": 4060,
+        "overflowX": false,
+        "header": {
+          "sel": "header, nav.nav, .nav",
+          "tag": "NAV",
+          "text": "Work /Services /About /Blog /EDF Les SurprisesCommercial Fea",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 1440,
+            "h": 64,
+            "right": 1440,
+            "bottom": 64
+          },
+          "font": "Satoshi, sans-serif",
+          "fontSize": "16px",
+          "fontWeight": "400",
+          "lineHeight": "25.6px",
+          "letterSpacing": "normal",
+          "color": "rgb(36, 36, 36)",
+          "bg": "rgb(240, 240, 240)",
+          "padding": "10px 16px 10px 16px",
+          "margin": "0px 0px 0px 0px",
+          "borderRadius": "0px",
+          "border": "0px none rgb(36, 36, 36)",
+          "opacity": "1",
+          "position": "fixed",
+          "display": "flex"
+        },
+        "visibleHeaderLinks": [
+          {
+            "text": "nav__logo-wrapper w-inline-block",
+            "rect": {
+              "x": 16,
+              "y": 21,
+              "w": 128,
+              "h": 22
+            },
+            "color": "rgb(36, 36, 36)",
+            "bg": "rgba(0, 0, 0, 0)",
+            "fontSize": "16px"
+          }
+        ],
+        "h1All": [
+          {
+            "text": "EDF",
+            "visible": true,
+            "rect": {
+              "x": 482,
+              "y": 261,
+              "w": 477,
+              "h": 88
+            },
+            "fontSize": "88px",
+            "lineHeight": "88px",
+            "fontWeight": "300",
+            "letterSpacing": "normal",
+            "color": "rgb(255, 255, 255)"
+          }
+        ],
+        "heroSlideH2": {
+          "sel": ".hero-slide-title, .swiper-slide-active h2, h2.heading-style-h1, h2",
+          "tag": "H2",
+          "text": "EDF",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 0,
+            "h": 0,
+            "right": 0,
+            "bottom": 0
+          },
+          "font": "Satoshi, sans-serif",
+          "fontSize": "28.8px",
+          "fontWeight": "400",
+          "lineHeight": "37.44px",
+          "letterSpacing": "normal",
+          "color": "rgb(240, 240, 240)",
+          "bg": "rgba(0, 0, 0, 0)",
+          "padding": "0px 0px 0px 0px",
+          "margin": "0px 0px 0px 0px",
+          "borderRadius": "0px",
+          "border": "0px none rgb(240, 240, 240)",
+          "opacity": "1",
+          "position": "relative",
+          "display": "block"
+        },
+        "body": {
+          "sel": "body",
+          "tag": "BODY",
+          "text": "/* Responsive technique - https://wizardry-technique.webflow",
+          "rect": {
+            "x": 0,
+            "y": 64,
+            "w": 1440,
+            "h": 3996,
+            "right": 1440,
+            "bottom": 4060
+          },
+          "font": "Satoshi, sans-serif",
+          "fontSize": "16px",
+          "fontWeight": "400",
+          "lineHeight": "25.6px",
+          "letterSpacing": "normal",
+          "color": "rgb(36, 36, 36)",
+          "bg": "rgb(38, 38, 38)",
+          "padding": "0px 0px 0px 0px",
+          "margin": "0px 0px 0px 0px",
+          "borderRadius": "0px",
+          "border": "0px none rgb(36, 36, 36)",
+          "opacity": "1",
+          "position": "static",
+          "display": "block"
+        },
+        "cursor": {
+          "sel": ".cursor",
+          "tag": "DIV",
+          "text": "PlayExplore",
+          "rect": {
+            "x": 715,
+            "y": 445,
+            "w": 10,
+            "h": 10,
+            "right": 725,
+            "bottom": 455
+          },
+          "font": "Satoshi, sans-serif",
+          "fontSize": "1px",
+          "fontWeight": "500",
+          "lineHeight": "1.6px",
+          "letterSpacing": "normal",
+          "color": "rgba(255, 255, 255, 0.8)",
+          "bg": "rgba(0, 0, 0, 0.3)",
+          "padding": "0px 0px 0px 0px",
+          "margin": "0px 0px 0px 0px",
+          "borderRadius": "100%",
+          "border": "0px none rgba(255, 255, 255, 0.8)",
+          "opacity": "0",
+          "position": "static",
+          "display": "flex"
+        }
+      },
+      "loc": {
+        "label": "loc:project-edf-1440",
+        "url": "http://127.0.0.1:3000/projects/edf-les-surprises",
+        "viewport": "1440x900",
+        "scrollHeight": 2661,
+        "overflowX": false,
+        "header": {
+          "sel": "header, nav.nav, .nav",
+          "tag": "HEADER",
+          "text": "handplayed.",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 1440,
+            "h": 64,
+            "right": 1440,
+            "bottom": 64
+          },
+          "font": "Satoshi, system-ui, -apple-system, sans-serif",
+          "fontSize": "16px",
+          "fontWeight": "400",
+          "lineHeight": "25.6px",
+          "letterSpacing": "normal",
+          "color": "rgb(36, 36, 36)",
+          "bg": "rgb(240, 240, 240)",
+          "padding": "0px 0px 0px 0px",
+          "margin": "0px 0px 0px 0px",
+          "borderRadius": "0px",
+          "border": "0px none rgb(36, 36, 36)",
+          "opacity": "1",
+          "position": "fixed",
+          "display": "block"
+        },
+        "visibleHeaderLinks": [
+          {
+            "text": "handplayed.",
+            "rect": {
+              "x": 16,
+              "y": 14,
+              "w": 116,
+              "h": 36
+            },
+            "color": "rgb(36, 36, 36)",
+            "bg": "rgba(0, 0, 0, 0)",
+            "fontSize": "16px"
+          },
+          {
+            "text": "Open navigation menu",
+            "rect": {
+              "x": 693,
+              "y": 5,
+              "w": 54,
+              "h": 54
+            },
+            "color": "rgb(36, 36, 36)",
+            "bg": "rgba(0, 0, 0, 0)",
+            "fontSize": "16px"
+          },
+          {
+            "text": "Switch to dark theme",
+            "rect": {
+              "x": 1380,
+              "y": 10,
+              "w": 44,
+              "h": 44
+            },
+            "color": "rgb(36, 36, 36)",
+            "bg": "rgba(128, 128, 128, 0.14)",
+            "fontSize": "16px"
+          }
+        ],
+        "h1All": [
+          {
+            "text": "EDFLes Surprises",
+            "visible": true,
+            "rect": {
+              "x": 506,
+              "y": 286,
+              "w": 429,
+              "h": 176
+            },
+            "fontSize": "87.9999px",
+            "lineHeight": "87.9999px",
+            "fontWeight": "300",
+            "letterSpacing": "-1.32px",
+            "color": "rgb(255, 255, 255)"
+          }
+        ],
+        "heroSlideH2": {
+          "sel": ".hero-slide-title, .swiper-slide-active h2, h2.heading-style-h1, h2",
+          "tag": "H2",
+          "text": "Services provided",
+          "rect": {
+            "x": 16,
+            "y": 923,
+            "w": 544,
+            "h": 18,
+            "right": 560,
+            "bottom": 941
+          },
+          "font": "Satoshi, system-ui, -apple-system, sans-serif",
+          "fontSize": "11px",
+          "fontWeight": "500",
+          "lineHeight": "17.6px",
+          "letterSpacing": "3.08px",
+          "color": "rgb(85, 85, 85)",
+          "bg": "rgba(0, 0, 0, 0)",
+          "padding": "0px 0px 0px 0px",
+          "margin": "0px 0px 0px 0px",
+          "borderRadius": "0px",
+          "border": "0px none rgb(85, 85, 85)",
+          "opacity": "1",
+          "position": "static",
+          "display": "block"
+        },
+        "body": {
+          "sel": "body",
+          "tag": "BODY",
+          "text": "Skip to main contenthandplayed.PlayExploreEDFLes SurprisesCo",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 1440,
+            "h": 2661,
+            "right": 1440,
+            "bottom": 2661
+          },
+          "font": "Satoshi, system-ui, -apple-system, sans-serif",
+          "fontSize": "16px",
+          "fontWeight": "400",
+          "lineHeight": "25.6px",
+          "letterSpacing": "normal",
+          "color": "rgb(36, 36, 36)",
+          "bg": "rgb(240, 240, 240)",
+          "padding": "0px 0px 0px 0px",
+          "margin": "0px 0px 0px 0px",
+          "borderRadius": "0px",
+          "border": "0px none rgb(36, 36, 36)",
+          "opacity": "1",
+          "position": "static",
+          "display": "block"
+        },
+        "cursor": {
+          "sel": ".cursor",
+          "tag": "DIV",
+          "text": "PlayExplore",
+          "rect": {
+            "x": -125,
+            "y": -125,
+            "w": 10,
+            "h": 10,
+            "right": -115,
+            "bottom": -115
+          },
+          "font": "Satoshi, system-ui, -apple-system, sans-serif",
+          "fontSize": "1px",
+          "fontWeight": "500",
+          "lineHeight": "1.6px",
+          "letterSpacing": "normal",
+          "color": "rgba(255, 255, 255, 0.85)",
+          "bg": "rgba(0, 0, 0, 0.3)",
+          "padding": "0px 0px 0px 0px",
+          "margin": "0px 0px 0px 0px",
+          "borderRadius": "100%",
+          "border": "0px none rgba(255, 255, 255, 0.85)",
+          "opacity": "0",
+          "position": "fixed",
+          "display": "flex"
+        }
+      }
+    },
+    "offer-1440": {
+      "route": "/get-an-offer",
+      "viewport": "1440x900",
+      "ref": {
+        "label": "ref:offer-1440",
+        "url": "https://www.handplayed.co/get-an-offer",
+        "viewport": "1440x900",
+        "scrollHeight": 964,
+        "overflowX": false,
+        "header": {
+          "sel": "header, nav.nav, .nav",
+          "tag": "NAV",
+          "text": "Work /Services /About /Blog /EDF Les SurprisesCommercial Fea",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 1440,
+            "h": 64,
+            "right": 1440,
+            "bottom": 64
+          },
+          "font": "Satoshi, sans-serif",
+          "fontSize": "16px",
+          "fontWeight": "400",
+          "lineHeight": "25.6px",
+          "letterSpacing": "normal",
+          "color": "rgb(36, 36, 36)",
+          "bg": "rgb(240, 240, 240)",
+          "padding": "10px 16px 10px 16px",
+          "margin": "0px 0px 0px 0px",
+          "borderRadius": "0px",
+          "border": "0px none rgb(36, 36, 36)",
+          "opacity": "1",
+          "position": "fixed",
+          "display": "flex"
+        },
+        "visibleHeaderLinks": [
+          {
+            "text": "nav__logo-wrapper w-inline-block",
+            "rect": {
+              "x": 16,
+              "y": 21,
+              "w": 128,
+              "h": 22
+            },
+            "color": "rgb(36, 36, 36)",
+            "bg": "rgba(0, 0, 0, 0)",
+            "fontSize": "16px"
+          }
+        ],
+        "h1All": [
+          {
+            "text": "Let's makesomething, you and us",
+            "visible": true,
+            "rect": {
+              "x": 48,
+              "y": 160,
+              "w": 640,
+              "h": 216
+            },
+            "fontSize": "72px",
+            "lineHeight": "72px",
+            "fontWeight": "300",
+            "letterSpacing": "normal",
+            "color": "rgb(36, 36, 36)"
+          },
+          {
+            "text": "Let's create something great together",
+            "visible": false,
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "w": 0,
+              "h": 0
+            },
+            "fontSize": "72px",
+            "lineHeight": "72px",
+            "fontWeight": "300",
+            "letterSpacing": "normal",
+            "color": "rgb(36, 36, 36)"
+          }
+        ],
+        "heroSlideH2": {
+          "sel": ".hero-slide-title, .swiper-slide-active h2, h2.heading-style-h1, h2",
+          "tag": "H2",
+          "text": "EDF",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 0,
+            "h": 0,
+            "right": 0,
+            "bottom": 0
+          },
+          "font": "Satoshi, sans-serif",
+          "fontSize": "28.8px",
+          "fontWeight": "400",
+          "lineHeight": "37.44px",
+          "letterSpacing": "normal",
+          "color": "rgb(240, 240, 240)",
+          "bg": "rgba(0, 0, 0, 0)",
+          "padding": "0px 0px 0px 0px",
+          "margin": "0px 0px 0px 0px",
+          "borderRadius": "0px",
+          "border": "0px none rgb(240, 240, 240)",
+          "opacity": "1",
+          "position": "relative",
+          "display": "block"
+        },
+        "body": {
+          "sel": "body",
+          "tag": "BODY",
+          "text": "/* Responsive technique - https://wizardry-technique.webflow",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 1440,
+            "h": 900,
+            "right": 1440,
+            "bottom": 900
+          },
+          "font": "Satoshi, sans-serif",
+          "fontSize": "16px",
+          "fontWeight": "400",
+          "lineHeight": "25.6px",
+          "letterSpacing": "normal",
+          "color": "rgb(36, 36, 36)",
+          "bg": "rgb(38, 38, 38)",
+          "padding": "0px 0px 0px 0px",
+          "margin": "0px 0px 0px 0px",
+          "borderRadius": "0px",
+          "border": "0px none rgb(36, 36, 36)",
+          "opacity": "1",
+          "position": "static",
+          "display": "block"
+        },
+        "cursor": {
+          "sel": ".cursor",
+          "tag": "DIV",
+          "text": "PlayExplore",
+          "rect": {
+            "x": 715,
+            "y": 445,
+            "w": 10,
+            "h": 10,
+            "right": 725,
+            "bottom": 455
+          },
+          "font": "Satoshi, sans-serif",
+          "fontSize": "1px",
+          "fontWeight": "500",
+          "lineHeight": "1.6px",
+          "letterSpacing": "normal",
+          "color": "rgba(255, 255, 255, 0.8)",
+          "bg": "rgba(0, 0, 0, 0.3)",
+          "padding": "0px 0px 0px 0px",
+          "margin": "0px 0px 0px 0px",
+          "borderRadius": "100%",
+          "border": "0px none rgba(255, 255, 255, 0.8)",
+          "opacity": "0",
+          "position": "static",
+          "display": "flex"
+        }
+      },
+      "loc": {
+        "label": "loc:offer-1440",
+        "url": "http://127.0.0.1:3000/get-an-offer",
+        "viewport": "1440x900",
+        "scrollHeight": 1463,
+        "overflowX": false,
+        "header": {
+          "sel": "header, nav.nav, .nav",
+          "tag": "HEADER",
+          "text": "handplayed.",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 1440,
+            "h": 64,
+            "right": 1440,
+            "bottom": 64
+          },
+          "font": "Satoshi, system-ui, -apple-system, sans-serif",
+          "fontSize": "16px",
+          "fontWeight": "400",
+          "lineHeight": "25.6px",
+          "letterSpacing": "normal",
+          "color": "rgb(36, 36, 36)",
+          "bg": "rgb(240, 240, 240)",
+          "padding": "0px 0px 0px 0px",
+          "margin": "0px 0px 0px 0px",
+          "borderRadius": "0px",
+          "border": "0px none rgb(36, 36, 36)",
+          "opacity": "1",
+          "position": "fixed",
+          "display": "block"
+        },
+        "visibleHeaderLinks": [
+          {
+            "text": "handplayed.",
+            "rect": {
+              "x": 16,
+              "y": 14,
+              "w": 116,
+              "h": 36
+            },
+            "color": "rgb(36, 36, 36)",
+            "bg": "rgba(0, 0, 0, 0)",
+            "fontSize": "16px"
+          },
+          {
+            "text": "Open navigation menu",
+            "rect": {
+              "x": 693,
+              "y": 5,
+              "w": 54,
+              "h": 54
+            },
+            "color": "rgb(36, 36, 36)",
+            "bg": "rgba(0, 0, 0, 0)",
+            "fontSize": "16px"
+          },
+          {
+            "text": "Switch to dark theme",
+            "rect": {
+              "x": 1380,
+              "y": 10,
+              "w": 44,
+              "h": 44
+            },
+            "color": "rgb(36, 36, 36)",
+            "bg": "rgba(128, 128, 128, 0.14)",
+            "fontSize": "16px"
+          }
+        ],
+        "h1All": [
+          {
+            "text": "Let's make something, you and us",
+            "visible": true,
+            "rect": {
+              "x": 16,
+              "y": 188,
+              "w": 330,
+              "h": 207
+            },
+            "fontSize": "69.12px",
+            "lineHeight": "69.12px",
+            "fontWeight": "300",
+            "letterSpacing": "normal",
+            "color": "rgb(36, 36, 36)"
+          },
+          {
+            "text": "Let's create something great together",
+            "visible": false,
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "w": 0,
+              "h": 0
+            },
+            "fontSize": "69.12px",
+            "lineHeight": "69.12px",
+            "fontWeight": "300",
+            "letterSpacing": "normal",
+            "color": "rgb(36, 36, 36)"
+          }
+        ],
+        "heroSlideH2": {
+          "sel": ".hero-slide-title, .swiper-slide-active h2, h2.heading-style-h1, h2",
+          "tag": "H2",
+          "text": "A little bit about yourself",
+          "rect": {
+            "x": 744,
+            "y": 188,
+            "w": 680,
+            "h": 32,
+            "right": 1424,
+            "bottom": 220
+          },
+          "font": "Satoshi, system-ui, -apple-system, sans-serif",
+          "fontSize": "20px",
+          "fontWeight": "400",
+          "lineHeight": "32px",
+          "letterSpacing": "normal",
+          "color": "rgb(36, 36, 36)",
+          "bg": "rgba(0, 0, 0, 0)",
+          "padding": "0px 0px 0px 0px",
+          "margin": "0px 0px 0px 0px",
+          "borderRadius": "0px",
+          "border": "0px none rgb(36, 36, 36)",
+          "opacity": "1",
+          "position": "static",
+          "display": "block"
+        },
+        "body": {
+          "sel": "body",
+          "tag": "BODY",
+          "text": "Skip to main contenthandplayed.PlayExplorePrefer to talk to ",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 1440,
+            "h": 1463,
+            "right": 1440,
+            "bottom": 1463
+          },
+          "font": "Satoshi, system-ui, -apple-system, sans-serif",
+          "fontSize": "16px",
+          "fontWeight": "400",
+          "lineHeight": "25.6px",
+          "letterSpacing": "normal",
+          "color": "rgb(36, 36, 36)",
+          "bg": "rgb(240, 240, 240)",
+          "padding": "0px 0px 0px 0px",
+          "margin": "0px 0px 0px 0px",
+          "borderRadius": "0px",
+          "border": "0px none rgb(36, 36, 36)",
+          "opacity": "1",
+          "position": "static",
+          "display": "block"
+        },
+        "cursor": {
+          "sel": ".cursor",
+          "tag": "DIV",
+          "text": "PlayExplore",
+          "rect": {
+            "x": -125,
+            "y": -125,
+            "w": 10,
+            "h": 10,
+            "right": -115,
+            "bottom": -115
+          },
+          "font": "Satoshi, system-ui, -apple-system, sans-serif",
+          "fontSize": "1px",
+          "fontWeight": "500",
+          "lineHeight": "1.6px",
+          "letterSpacing": "normal",
+          "color": "rgba(255, 255, 255, 0.85)",
+          "bg": "rgba(0, 0, 0, 0.3)",
+          "padding": "0px 0px 0px 0px",
+          "margin": "0px 0px 0px 0px",
+          "borderRadius": "100%",
+          "border": "0px none rgba(255, 255, 255, 0.85)",
+          "opacity": "0",
+          "position": "fixed",
+          "display": "flex"
+        }
+      }
+    }
+  },
+  "animations": {
+    "menuOpen": {
+      "ref": [
+        {
+          "t": 0,
+          "actual": 187,
+          "links": [
+            {
+              "txt": "Work /",
+              "op": 1,
+              "tr": "matrix(1, 0, 0, 1, 0, 134.4)",
+              "y": -823,
+              "fs": "96px"
+            },
+            {
+              "txt": "Services /",
+              "op": 1,
+              "tr": "matrix(1, 0, 0, 1, 0, 134.4)",
+              "y": -705,
+              "fs": "96px"
+            },
+            {
+              "txt": "About /",
+              "op": 1,
+              "tr": "matrix(1, 0, 0, 1, 0, 134.4)",
+              "y": -586,
+              "fs": "96px"
+            },
+            {
+              "txt": "Blog /",
+              "op": 1,
+              "tr": "matrix(1, 0, 0, 1, 0, 134.4)",
+              "y": -468,
+              "fs": "96px"
+            }
+          ]
+        },
+        {
+          "t": 50,
+          "actual": 199,
+          "links": [
+            {
+              "txt": "Work /",
+              "op": 1,
+              "tr": "matrix(1, 0, 0, 1, 0, 134.4)",
+              "y": -823,
+              "fs": "96px"
+            },
+            {
+              "txt": "Services /",
+              "op": 1,
+              "tr": "matrix(1, 0, 0, 1, 0, 134.4)",
+              "y": -705,
+              "fs": "96px"
+            },
+            {
+              "txt": "About /",
+              "op": 1,
+              "tr": "matrix(1, 0, 0, 1, 0, 134.4)",
+              "y": -586,
+              "fs": "96px"
+            },
+            {
+              "txt": "Blog /",
+              "op": 1,
+              "tr": "matrix(1, 0, 0, 1, 0, 134.4)",
+              "y": -468,
+              "fs": "96px"
+            }
+          ]
+        },
+        {
+          "t": 100,
+          "actual": 217,
+          "links": [
+            {
+              "txt": "Work /",
+              "op": 1,
+              "tr": "matrix(1, 0, 0, 1, 0, 134.4)",
+              "y": -823,
+              "fs": "96px"
+            },
+            {
+              "txt": "Services /",
+              "op": 1,
+              "tr": "matrix(1, 0, 0, 1, 0, 134.4)",
+              "y": -705,
+              "fs": "96px"
+            },
+            {
+              "txt": "About /",
+              "op": 1,
+              "tr": "matrix(1, 0, 0, 1, 0, 134.4)",
+              "y": -586,
+              "fs": "96px"
+            },
+            {
+              "txt": "Blog /",
+              "op": 1,
+              "tr": "matrix(1, 0, 0, 1, 0, 134.4)",
+              "y": -468,
+              "fs": "96px"
+            }
+          ]
+        },
+        {
+          "t": 200,
+          "actual": 221,
+          "links": [
+            {
+              "txt": "Work /",
+              "op": 1,
+              "tr": "matrix(1, 0, 0, 1, 0, 134.4)",
+              "y": -823,
+              "fs": "96px"
+            },
+            {
+              "txt": "Services /",
+              "op": 1,
+              "tr": "matrix(1, 0, 0, 1, 0, 134.4)",
+              "y": -705,
+              "fs": "96px"
+            },
+            {
+              "txt": "About /",
+              "op": 1,
+              "tr": "matrix(1, 0, 0, 1, 0, 134.4)",
+              "y": -586,
+              "fs": "96px"
+            },
+            {
+              "txt": "Blog /",
+              "op": 1,
+              "tr": "matrix(1, 0, 0, 1, 0, 134.4)",
+              "y": -468,
+              "fs": "96px"
+            }
+          ]
+        },
+        {
+          "t": 300,
+          "actual": 308,
+          "links": [
+            {
+              "txt": "Work /",
+              "op": 1,
+              "tr": "matrix(1, 0, 0, 1, 0, 134.4)",
+              "y": -336,
+              "fs": "96px"
+            },
+            {
+              "txt": "Services /",
+              "op": 1,
+              "tr": "matrix(1, 0, 0, 1, 0, 134.4)",
+              "y": -217,
+              "fs": "96px"
+            },
+            {
+              "txt": "About /",
+              "op": 1,
+              "tr": "matrix(1, 0, 0, 1, 0, 134.4)",
+              "y": -99,
+              "fs": "96px"
+            },
+            {
+              "txt": "Blog /",
+              "op": 1,
+              "tr": "matrix(1, 0, 0, 1, 0, 134.4)",
+              "y": 19,
+              "fs": "96px"
+            }
+          ]
+        },
+        {
+          "t": 500,
+          "actual": 517,
+          "links": [
+            {
+              "txt": "Work /",
+              "op": 1,
+              "tr": "matrix(1, 0, 0, 1, 0, 134.4)",
+              "y": 307,
+              "fs": "96px"
+            },
+            {
+              "txt": "Services /",
+              "op": 1,
+              "tr": "matrix(1, 0, 0, 1, 0, 134.4)",
+              "y": 425,
+              "fs": "96px"
+            },
+            {
+              "txt": "About /",
+              "op": 1,
+              "tr": "matrix(1, 0, 0, 1, 0, 134.4)",
+              "y": 544,
+              "fs": "96px"
+            },
+            {
+              "txt": "Blog /",
+              "op": 1,
+              "tr": "matrix(1, 0, 0, 1, 0, 134.4)",
+              "y": 662,
+              "fs": "96px"
+            }
+          ]
+        },
+        {
+          "t": 750,
+          "actual": 751,
+          "links": [
+            {
+              "txt": "Work /",
+              "op": 1,
+              "tr": "matrix(1, 0, 0, 1, 0, 134.4)",
+              "y": 523,
+              "fs": "96px"
+            },
+            {
+              "txt": "Services /",
+              "op": 1,
+              "tr": "matrix(1, 0, 0, 1, 0, 134.4)",
+              "y": 642,
+              "fs": "96px"
+            },
+            {
+              "txt": "About /",
+              "op": 1,
+              "tr": "matrix(1, 0, 0, 1, 0, 134.4)",
+              "y": 760,
+              "fs": "96px"
+            },
+            {
+              "txt": "Blog /",
+              "op": 1,
+              "tr": "matrix(1, 0, 0, 1, 0, 134.4)",
+              "y": 878,
+              "fs": "96px"
+            }
+          ]
+        },
+        {
+          "t": 1000,
+          "actual": 1003,
+          "links": [
+            {
+              "txt": "Work /",
+              "op": 0.813,
+              "tr": "matrix(1, 0, 0, 1, 0, 25.1558)",
+              "y": 436,
+              "fs": "96px"
+            },
+            {
+              "txt": "Services /",
+              "op": 0.663,
+              "tr": "matrix(1, 0, 0, 1, 0, 45.2582)",
+              "y": 574,
+              "fs": "96px"
+            },
+            {
+              "txt": "About /",
+              "op": 0.404,
+              "tr": "matrix(1, 0, 0, 1, 0, 80.0874)",
+              "y": 727,
+              "fs": "96px"
+            },
+            {
+              "txt": "Blog /",
+              "op": 0.048,
+              "tr": "matrix(1, 0, 0, 1, 0, 127.924)",
+              "y": 894,
+              "fs": "96px"
+            }
+          ]
+        },
+        {
+          "t": 1500,
+          "actual": 1511,
+          "links": [
+            {
+              "txt": "Work /",
+              "op": 0.997,
+              "tr": "matrix(1, 0, 0, 1, 0, 0.45126)",
+              "y": 411,
+              "fs": "96px"
+            },
+            {
+              "txt": "Services /",
+              "op": 0.993,
+              "tr": "matrix(1, 0, 0, 1, 0, 0.979413)",
+              "y": 530,
+              "fs": "96px"
+            },
+            {
+              "txt": "About /",
+              "op": 0.986,
+              "tr": "matrix(1, 0, 0, 1, 0, 1.92237)",
+              "y": 649,
+              "fs": "96px"
+            },
+            {
+              "txt": "Blog /",
+              "op": 0.974,
+              "tr": "matrix(1, 0, 0, 1, 0, 3.54487)",
+              "y": 769,
+              "fs": "96px"
+            }
+          ]
+        }
+      ],
+      "loc": [
+        {
+          "t": 0,
+          "actual": 187,
+          "links": [
+            {
+              "txt": "Work /",
+              "op": 1,
+              "tr": "matrix(1, 0, 0, 1, 0, 154.394)",
+              "y": 585,
+              "fs": "95.904px"
+            },
+            {
+              "txt": "Services /",
+              "op": 1,
+              "tr": "matrix(1, 0, 0, 1, 0, 154.394)",
+              "y": 696,
+              "fs": "95.904px"
+            },
+            {
+              "txt": "About /",
+              "op": 1,
+              "tr": "matrix(1, 0, 0, 1, 0, 154.394)",
+              "y": 806,
+              "fs": "95.904px"
+            },
+            {
+              "txt": "Blog /",
+              "op": 1,
+              "tr": "matrix(1, 0, 0, 1, 0, 154.394)",
+              "y": 916,
+              "fs": "95.904px"
+            }
+          ]
+        },
+        {
+          "t": 50,
+          "actual": 201,
+          "links": [
+            {
+              "txt": "Work /",
+              "op": 0.95,
+              "tr": "matrix(1, 0, 0, 1, 0, 154.394)",
+              "y": 585,
+              "fs": "95.904px"
+            },
+            {
+              "txt": "Services /",
+              "op": 0.95,
+              "tr": "matrix(1, 0, 0, 1, 0, 154.394)",
+              "y": 696,
+              "fs": "95.904px"
+            },
+            {
+              "txt": "About /",
+              "op": 0.95,
+              "tr": "matrix(1, 0, 0, 1, 0, 154.394)",
+              "y": 806,
+              "fs": "95.904px"
+            },
+            {
+              "txt": "Blog /",
+              "op": 0.95,
+              "tr": "matrix(1, 0, 0, 1, 0, 154.394)",
+              "y": 916,
+              "fs": "95.904px"
+            }
+          ]
+        },
+        {
+          "t": 100,
+          "actual": 207,
+          "links": [
+            {
+              "txt": "Work /",
+              "op": 0.95,
+              "tr": "matrix(1, 0, 0, 1, 0, 154.394)",
+              "y": 585,
+              "fs": "95.904px"
+            },
+            {
+              "txt": "Services /",
+              "op": 0.95,
+              "tr": "matrix(1, 0, 0, 1, 0, 154.394)",
+              "y": 696,
+              "fs": "95.904px"
+            },
+            {
+              "txt": "About /",
+              "op": 0.95,
+              "tr": "matrix(1, 0, 0, 1, 0, 154.394)",
+              "y": 806,
+              "fs": "95.904px"
+            },
+            {
+              "txt": "Blog /",
+              "op": 0.95,
+              "tr": "matrix(1, 0, 0, 1, 0, 154.394)",
+              "y": 916,
+              "fs": "95.904px"
+            }
+          ]
+        },
+        {
+          "t": 200,
+          "actual": 215,
+          "links": [
+            {
+              "txt": "Work /",
+              "op": 0.95,
+              "tr": "matrix(1, 0, 0, 1, 0, 154.394)",
+              "y": 585,
+              "fs": "95.904px"
+            },
+            {
+              "txt": "Services /",
+              "op": 0.95,
+              "tr": "matrix(1, 0, 0, 1, 0, 154.394)",
+              "y": 696,
+              "fs": "95.904px"
+            },
+            {
+              "txt": "About /",
+              "op": 0.95,
+              "tr": "matrix(1, 0, 0, 1, 0, 154.394)",
+              "y": 806,
+              "fs": "95.904px"
+            },
+            {
+              "txt": "Blog /",
+              "op": 0.95,
+              "tr": "matrix(1, 0, 0, 1, 0, 154.394)",
+              "y": 916,
+              "fs": "95.904px"
+            }
+          ]
+        },
+        {
+          "t": 300,
+          "actual": 306,
+          "links": [
+            {
+              "txt": "Work /",
+              "op": 0.115,
+              "tr": "matrix(1, 0, 0, 1, 0, 154.394)",
+              "y": 585,
+              "fs": "95.904px"
+            },
+            {
+              "txt": "Services /",
+              "op": 0.115,
+              "tr": "matrix(1, 0, 0, 1, 0, 154.394)",
+              "y": 696,
+              "fs": "95.904px"
+            },
+            {
+              "txt": "About /",
+              "op": 0.115,
+              "tr": "matrix(1, 0, 0, 1, 0, 154.394)",
+              "y": 806,
+              "fs": "95.904px"
+            },
+            {
+              "txt": "Blog /",
+              "op": 0.115,
+              "tr": "matrix(1, 0, 0, 1, 0, 154.394)",
+              "y": 916,
+              "fs": "95.904px"
+            }
+          ]
+        },
+        {
+          "t": 500,
+          "actual": 515,
+          "links": [
+            {
+              "txt": "Work /",
+              "op": 0.175,
+              "tr": "matrix(1, 0, 0, 1, 0, 55.8273)",
+              "y": 487,
+              "fs": "95.904px"
+            },
+            {
+              "txt": "Services /",
+              "op": 0.083,
+              "tr": "matrix(1, 0, 0, 1, 0, 91.885)",
+              "y": 633,
+              "fs": "95.904px"
+            },
+            {
+              "txt": "About /",
+              "op": 0,
+              "tr": "matrix(1, 0, 0, 1, 0, 151.503)",
+              "y": 803,
+              "fs": "95.904px"
+            },
+            {
+              "txt": "Blog /",
+              "op": 0,
+              "tr": "matrix(1, 0, 0, 1, 0, 154.394)",
+              "y": 916,
+              "fs": "95.904px"
+            }
+          ]
+        },
+        {
+          "t": 750,
+          "actual": 753,
+          "links": [
+            {
+              "txt": "Work /",
+              "op": 0.667,
+              "tr": "matrix(1, 0, 0, 1, 0, 11.0561)",
+              "y": 442,
+              "fs": "95.904px"
+            },
+            {
+              "txt": "Services /",
+              "op": 0.517,
+              "tr": "matrix(1, 0, 0, 1, 0, 19.3481)",
+              "y": 561,
+              "fs": "95.904px"
+            },
+            {
+              "txt": "About /",
+              "op": 0.281,
+              "tr": "matrix(1, 0, 0, 1, 0, 32.7868)",
+              "y": 684,
+              "fs": "95.904px"
+            },
+            {
+              "txt": "Blog /",
+              "op": 0.102,
+              "tr": "matrix(1, 0, 0, 1, 0, 54.4468)",
+              "y": 816,
+              "fs": "95.904px"
+            }
+          ]
+        },
+        {
+          "t": 1000,
+          "actual": 1003,
+          "links": [
+            {
+              "txt": "Work /",
+              "op": 0.829,
+              "tr": "matrix(1, 0, 0, 1, 0, 1.52122)",
+              "y": 432,
+              "fs": "95.904px"
+            },
+            {
+              "txt": "Services /",
+              "op": 0.745,
+              "tr": "matrix(1, 0, 0, 1, 0, 3.13033)",
+              "y": 544,
+              "fs": "95.904px"
+            },
+            {
+              "txt": "About /",
+              "op": 0.612,
+              "tr": "matrix(1, 0, 0, 1, 0, 6.04628)",
+              "y": 657,
+              "fs": "95.904px"
+            },
+            {
+              "txt": "Blog /",
+              "op": 0.49,
+              "tr": "matrix(1, 0, 0, 1, 0, 11.0561)",
+              "y": 773,
+              "fs": "95.904px"
+            }
+          ]
+        },
+        {
+          "t": 1500,
+          "actual": 1510,
+          "links": [
+            {
+              "txt": "Work /",
+              "op": 0.989,
+              "tr": "matrix(1, 0, 0, 1, 0, 0)",
+              "y": 431,
+              "fs": "95.904px"
+            },
+            {
+              "txt": "Services /",
+              "op": 0.961,
+              "tr": "matrix(1, 0, 0, 1, 0, 0.00275703)",
+              "y": 541,
+              "fs": "95.904px"
+            },
+            {
+              "txt": "About /",
+              "op": 0.922,
+              "tr": "matrix(1, 0, 0, 1, 0, 0.0250338)",
+              "y": 651,
+              "fs": "95.904px"
+            },
+            {
+              "txt": "Blog /",
+              "op": 0.888,
+              "tr": "matrix(1, 0, 0, 1, 0, 0.0771969)",
+              "y": 762,
+              "fs": "95.904px"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

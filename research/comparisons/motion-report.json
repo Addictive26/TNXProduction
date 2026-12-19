@@ -1,0 +1,431 @@
+{
+  "generatedAt": "2026-12-17T06:57:53.706Z",
+  "animations": {
+    "heroBulletProgress": [
+      {
+        "tMs": 0,
+        "actualMs": 11,
+        "val": {
+          "scaleX": 0.2023
+        }
+      },
+      {
+        "tMs": 50,
+        "actualMs": 56,
+        "val": {
+          "scaleX": 0.2079
+        }
+      },
+      {
+        "tMs": 100,
+        "actualMs": 115,
+        "val": {
+          "scaleX": 0.2195
+        }
+      },
+      {
+        "tMs": 200,
+        "actualMs": 210,
+        "val": {
+          "scaleX": 0.2372
+        }
+      },
+      {
+        "tMs": 300,
+        "actualMs": 307,
+        "val": {
+          "scaleX": 0.2546
+        }
+      },
+      {
+        "tMs": 500,
+        "actualMs": 506,
+        "val": {
+          "scaleX": 0.2896
+        }
+      },
+      {
+        "tMs": 750,
+        "actualMs": 756,
+        "val": {
+          "scaleX": 0.3335
+        }
+      },
+      {
+        "tMs": 1000,
+        "actualMs": 1005,
+        "val": {
+          "scaleX": 0.3775
+        }
+      },
+      {
+        "tMs": 1500,
+        "actualMs": 1511,
+        "val": {
+          "scaleX": 0.4651
+        }
+      }
+    ],
+    "menuLinkEntrance": [
+      {
+        "tMs": 0,
+        "actualMs": 2,
+        "val": [
+          {
+            "opacity": 1,
+            "transform": "matrix(1, 0, 0, 1, 0, 154.394)"
+          },
+          {
+            "opacity": 1,
+            "transform": "matrix(1, 0, 0, 1, 0, 154.394)"
+          },
+          {
+            "opacity": 1,
+            "transform": "matrix(1, 0, 0, 1, 0, 154.394)"
+          },
+          {
+            "opacity": 1,
+            "transform": "matrix(1, 0, 0, 1, 0, 154.394)"
+          }
+        ]
+      },
+      {
+        "tMs": 50,
+        "actualMs": 55,
+        "val": [
+          {
+            "opacity": 0.847,
+            "transform": "matrix(1, 0, 0, 1, 0, 154.394)"
+          },
+          {
+            "opacity": 0.847,
+            "transform": "matrix(1, 0, 0, 1, 0, 154.394)"
+          },
+          {
+            "opacity": 0.847,
+            "transform": "matrix(1, 0, 0, 1, 0, 154.394)"
+          },
+          {
+            "opacity": 0.847,
+            "transform": "matrix(1, 0, 0, 1, 0, 154.394)"
+          }
+        ]
+      },
+      {
+        "tMs": 100,
+        "actualMs": 109,
+        "val": [
+          {
+            "opacity": 0.317,
+            "transform": "matrix(1, 0, 0, 1, 0, 154.394)"
+          },
+          {
+            "opacity": 0.317,
+            "transform": "matrix(1, 0, 0, 1, 0, 154.394)"
+          },
+          {
+            "opacity": 0.317,
+            "transform": "matrix(1, 0, 0, 1, 0, 154.394)"
+          },
+          {
+            "opacity": 0.317,
+            "transform": "matrix(1, 0, 0, 1, 0, 154.394)"
+          }
+        ]
+      },
+      {
+        "tMs": 200,
+        "actualMs": 212,
+        "val": [
+          {
+            "opacity": 0.024,
+            "transform": "matrix(1, 0, 0, 1, 0, 141.377)"
+          },
+          {
+            "opacity": 0.024,
+            "transform": "matrix(1, 0, 0, 1, 0, 154.394)"
+          },
+          {
+            "opacity": 0.024,
+            "transform": "matrix(1, 0, 0, 1, 0, 154.394)"
+          },
+          {
+            "opacity": 0.024,
+            "transform": "matrix(1, 0, 0, 1, 0, 154.394)"
+          }
+        ]
+      },
+      {
+        "tMs": 300,
+        "actualMs": 304,
+        "val": [
+          {
+            "opacity": 0.075,
+            "transform": "matrix(1, 0, 0, 1, 0, 83.7008)"
+          },
+          {
+            "opacity": 0,
+            "transform": "matrix(1, 0, 0, 1, 0, 137.871)"
+          },
+          {
+            "opacity": 0,
+            "transform": "matrix(1, 0, 0, 1, 0, 154.394)"
+          },
+          {
+            "opacity": 0,
+            "transform": "matrix(1, 0, 0, 1, 0, 154.394)"
+          }
+        ]
+      },
+      {
+        "tMs": 500,
+        "actualMs": 518,
+        "val": [
+          {
+            "opacity": 0.385,
+            "transform": "matrix(1, 0, 0, 1, 0, 20.9779)"
+          },
+          {
+            "opacity": 0.254,
+            "transform": "matrix(1, 0, 0, 1, 0, 35.4141)"
+          },
+          {
+            "opacity": 0.132,
+            "transform": "matrix(1, 0, 0, 1, 0, 58.6907)"
+          },
+          {
+            "opacity": 0.033,
+            "transform": "matrix(1, 0, 0, 1, 0, 96.5747)"
+          }
+        ]
+      },
+      {
+        "tMs": 750,
+        "actualMs": 752,
+        "val": [
+          {
+            "opacity": 0.668,
+            "transform": "matrix(1, 0, 0, 1, 0, 3.6802)"
+          },
+          {
+            "opacity": 0.58,
+            "transform": "matrix(1, 0, 0, 1, 0, 7.01025)"
+          },
+          {
+            "opacity": 0.48,
+            "transform": "matrix(1, 0, 0, 1, 0, 12.6725)"
+          },
+          {
+            "opacity": 0.366,
+            "transform": "matrix(1, 0, 0, 1, 0, 21.9842)"
+          }
+        ]
+      },
+      {
+        "tMs": 1000,
+        "actualMs": 1010,
+        "val": [
+          {
+            "opacity": 0.85,
+            "transform": "matrix(1, 0, 0, 1, 0, 0.266991)"
+          },
+          {
+            "opacity": 0.806,
+            "transform": "matrix(1, 0, 0, 1, 0, 0.630147)"
+          },
+          {
+            "opacity": 0.754,
+            "transform": "matrix(1, 0, 0, 1, 0, 1.39682)"
+          },
+          {
+            "opacity": 0.689,
+            "transform": "matrix(1, 0, 0, 1, 0, 2.89577)"
+          }
+        ]
+      },
+      {
+        "tMs": 1500,
+        "actualMs": 1503,
+        "val": [
+          {
+            "opacity": 1,
+            "transform": "matrix(1, 0, 0, 1, 0, 0)"
+          },
+          {
+            "opacity": 0.994,
+            "transform": "matrix(1, 0, 0, 1, 0, 0)"
+          },
+          {
+            "opacity": 0.972,
+            "transform": "matrix(1, 0, 0, 1, 0, 0)"
+          },
+          {
+            "opacity": 0.944,
+            "transform": "matrix(1, 0, 0, 1, 0, 0.00771969)"
+          }
+        ]
+      }
+    ],
+    "menuSiblingDim": {
+      "hoveredOpacity": 1,
+      "siblingOpacity": 0.3
+    },
+    "pageTransitionWipe": [
+      {
+        "tMs": 0,
+        "actualMs": 3,
+        "val": {
+          "phase": "idle",
+          "display": "none",
+          "transform": "none"
+        }
+      },
+      {
+        "tMs": 50,
+        "actualMs": 64,
+        "val": {
+          "phase": "exiting",
+          "display": "flex",
+          "transform": "matrix(1, 0, 0, 1, 0, 1079.99)"
+        }
+      },
+      {
+        "tMs": 100,
+        "actualMs": 108,
+        "val": {
+          "phase": "exiting",
+          "display": "flex",
+          "transform": "matrix(1, 0, 0, 1, 0, 1079.83)"
+        }
+      },
+      {
+        "tMs": 200,
+        "actualMs": 216,
+        "val": {
+          "phase": "exiting",
+          "display": "flex",
+          "transform": "matrix(1, 0, 0, 1, 0, 1070.1)"
+        }
+      },
+      {
+        "tMs": 300,
+        "actualMs": 306,
+        "val": {
+          "phase": "exiting",
+          "display": "flex",
+          "transform": "matrix(1, 0, 0, 1, 0, 1036.09)"
+        }
+      },
+      {
+        "tMs": 500,
+        "actualMs": 506,
+        "val": {
+          "phase": "exiting",
+          "display": "flex",
+          "transform": "matrix(1, 0, 0, 1, 0, 669.057)"
+        }
+      },
+      {
+        "tMs": 750,
+        "actualMs": 767,
+        "val": {
+          "phase": "exiting",
+          "display": "flex",
+          "transform": "matrix(1, 0, 0, 1, 0, 43.9092)"
+        }
+      },
+      {
+        "tMs": 1000,
+        "actualMs": 1016,
+        "val": {
+          "phase": "exiting",
+          "display": "flex",
+          "transform": "matrix(1, 0, 0, 1, 0, 0.0009)"
+        }
+      },
+      {
+        "tMs": 1500,
+        "actualMs": 1507,
+        "val": {
+          "phase": "entering",
+          "display": "flex",
+          "transform": "matrix(1, 0, 0, 1, 0, -246.148)"
+        }
+      }
+    ],
+    "workPillGlide": [
+      {
+        "tMs": 0,
+        "actualMs": 2,
+        "val": {
+          "left": 493,
+          "width": 68
+        }
+      },
+      {
+        "tMs": 50,
+        "actualMs": 54,
+        "val": {
+          "left": 534,
+          "width": 70
+        }
+      },
+      {
+        "tMs": 100,
+        "actualMs": 115,
+        "val": {
+          "left": 640,
+          "width": 75
+        }
+      },
+      {
+        "tMs": 200,
+        "actualMs": 208,
+        "val": {
+          "left": 683,
+          "width": 78
+        }
+      },
+      {
+        "tMs": 300,
+        "actualMs": 316,
+        "val": {
+          "left": 689,
+          "width": 78
+        }
+      },
+      {
+        "tMs": 500,
+        "actualMs": 510,
+        "val": {
+          "left": 689,
+          "width": 78
+        }
+      },
+      {
+        "tMs": 750,
+        "actualMs": 754,
+        "val": {
+          "left": 689,
+          "width": 78
+        }
+      },
+      {
+        "tMs": 1000,
+        "actualMs": 1017,
+        "val": {
+          "left": 689,
+          "width": 78
+        }
+      },
+      {
+        "tMs": 1500,
+        "actualMs": 1518,
+        "val": {
+          "left": 689,
+          "width": 78
+        }
+      }
+    ]
+  }
+}

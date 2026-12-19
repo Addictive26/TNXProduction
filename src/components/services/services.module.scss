@@ -1,0 +1,556 @@
+.pageWrap {
+  padding-top: calc(var(--nav-height) + 12px);
+}
+
+.desktopSplit {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  min-height: calc(100vh - var(--nav-height) - 24px);
+}
+
+.leftCard {
+  border-radius: var(--radius-panel);
+  background-color: var(--surface-panel);
+  padding: 36px 32px 24px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 40px;
+}
+
+.leftTop {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.introCopy {
+  margin: 0;
+  max-width: 48ch;
+  font-size: 16px;
+  line-height: 1.5;
+  color: var(--ink-secondary);
+}
+
+.phaseList {
+  display: flex;
+  flex-direction: column;
+}
+
+.phaseRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  width: 100%;
+  padding: 20px 0;
+  border-top: 1px solid var(--border-subtle);
+  text-align: left;
+  transition: color 0.25s ease;
+}
+
+.phaseActiveRow .phaseTitle {
+  color: var(--ink-primary);
+}
+
+.phaseDimmed {
+  .phaseTitle {
+    color: var(--ink-muted);
+  }
+
+  .arrowCircle {
+    color: var(--ink-muted);
+  }
+
+  &:hover .phaseTitle,
+  &:hover .arrowCircle {
+    color: var(--ink-primary);
+  }
+}
+
+.phaseTitle {
+  font-family: var(--font-sans);
+  font-weight: 400;
+  font-size: 24px;
+  line-height: 1.25;
+  color: var(--ink-primary);
+  transition: color 0.25s ease;
+}
+
+.arrowCircle {
+  width: 40px;
+  height: 40px;
+  border-radius: 100%;
+  background-color: var(--pill-thumb);
+  color: var(--ink-primary);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  transition:
+    background-color 0.25s ease,
+    color 0.25s ease,
+    transform 0.25s ease;
+}
+
+.arrowCircleActive {
+  background-color: var(--ink-primary);
+  color: var(--surface);
+}
+
+.rightCard {
+  position: relative;
+  border-radius: var(--radius-panel);
+  overflow: hidden;
+  background-color: #141414;
+  min-height: 540px;
+}
+
+.rightFullImage {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.detailsOverlay {
+  position: relative;
+  z-index: 2;
+  height: 100%;
+  padding: 36px;
+  background: linear-gradient(
+    to top,
+    rgba(16, 16, 16, 0.92) 0%,
+    rgba(16, 16, 16, 0.72) 100%
+  );
+  color: #f0f0f0;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  gap: 24px;
+}
+
+.detailsHeader {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.detailsHeading {
+  margin: 0;
+  font-family: var(--font-serif);
+  font-weight: 300;
+  font-size: 52px;
+  line-height: 1.05;
+  color: #ffffff;
+}
+
+.phaseDesc {
+  margin: 0;
+  font-size: 16px;
+  line-height: 1.5;
+  color: rgba(240, 240, 240, 0.85);
+}
+
+.subItemList {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.subItemRow {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 13px 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.16);
+}
+
+.subIndex {
+  font-size: 12px;
+  opacity: 0.7;
+  font-variant-numeric: tabular-nums;
+}
+
+.subLabel {
+  font-size: 17px;
+  color: #ffffff;
+}
+
+.mobileHeader,
+.mobileAccordion {
+  display: none;
+}
+
+.accordionCard {
+  border-radius: 16px;
+  background-color: var(--surface-panel);
+  padding: 8px 16px;
+}
+
+.accordionBtn {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 14px 0;
+  text-align: left;
+}
+
+.arrowRotated {
+  transform: rotate(90deg);
+}
+
+.accordionBody {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  padding-bottom: 18px;
+}
+
+.accordionImage {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+.subItemListMobile {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.subItemRowMobile {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 10px 0;
+  border-bottom: 1px solid var(--border-subtle);
+  color: var(--ink-primary);
+}
+
+@media screen and (max-width: 991px) {
+  .desktopSplit,
+  .folderShowcase {
+    display: none;
+  }
+
+  .mobileHeader {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    padding: 20px 0 28px;
+  }
+
+  .mobileAccordion {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+}
+
+/* TNX Cascading Folder Tabs UI (matching tnxproduction.pdf pp. 09-16) */
+.folderShowcase {
+  width: 100%;
+}
+
+.folderCanvas {
+  border-radius: 20px;
+  background-color: #dcdcdc;
+  padding: 40px 32px 24px;
+  transition: background-color 0.35s ease;
+}
+
+:global(#content.dark-mode) .folderCanvas {
+  background-color: #161616;
+}
+
+.folderHeader {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-bottom: 32px;
+}
+
+.folderIntro {
+  margin: 0;
+  max-width: 62ch;
+  font-size: 14px;
+  line-height: 1.45;
+  color: #323231;
+}
+
+:global(#content.dark-mode) .folderIntro {
+  color: #b0b0b0;
+}
+
+.folderDeck {
+  --tab-w: 13.5%;
+  position: relative;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.folderTabStrip {
+  position: relative;
+  height: 46px;
+  width: 100%;
+}
+
+.folderTabSlot {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: calc(var(--folder-idx) * var(--tab-w));
+}
+
+.folderBodiesLayer {
+  position: relative;
+  min-height: 454px;
+  width: 100%;
+  margin-top: -1px;
+}
+
+.folderBodySheet {
+  --right-gap: calc(var(--folder-tail) * 14px);
+  position: absolute;
+  inset: 0;
+  left: calc(var(--folder-idx) * var(--tab-w));
+  right: var(--right-gap);
+  border-radius: 16px;
+  border-top-left-radius: 0;
+  background-color: var(--folder-bg);
+  color: var(--folder-ink);
+  padding: 40px 44px;
+  box-shadow: 0 -2px 14px rgba(0, 0, 0, 0.08);
+  transition: background-color 0.35s ease;
+}
+
+.folderEarBtn {
+  pointer-events: auto;
+  position: relative;
+  min-width: clamp(148px, 14vw, 220px);
+  height: 46px;
+  padding: 0 36px 0 22px;
+  border-top-left-radius: 14px;
+  background-color: var(--folder-bg);
+  color: var(--folder-ink);
+  display: inline-flex;
+  align-items: center;
+  clip-path: polygon(0 0, calc(100% - 22px) 0, 100% 100%, 0 100%);
+  text-align: left;
+  cursor: pointer;
+  transition: opacity 0.2s ease, transform 0.2s ease;
+
+  &:focus-visible {
+    outline: 2px solid var(--folder-ink);
+    outline-offset: -3px;
+  }
+}
+
+.folderEarLabel {
+  font-family: var(--font-sans);
+  font-size: 16px;
+  font-weight: 400;
+  white-space: nowrap;
+}
+
+.folderInnerGrid {
+  height: 100%;
+  display: grid;
+  grid-template-columns: 1fr 1.1fr;
+  align-items: center;
+  gap: 32px;
+  transition: opacity 0.25s ease;
+}
+
+.folderInnerVisible {
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+}
+
+.folderInnerHidden {
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+}
+
+.folderServiceList {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.folderServiceItem {
+  font-family: var(--font-sans);
+  font-weight: 400;
+  font-size: clamp(18px, 1.35vw, 22px);
+  line-height: 1.35;
+  color: var(--folder-ink);
+}
+
+.folderSlash {
+  opacity: 0.72;
+}
+
+.folderMediaCol {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+}
+
+.artworkStage {
+  width: 100%;
+  max-height: 360px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.artworkImg {
+  max-width: 100%;
+  max-height: 340px;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+  display: block;
+}
+
+:global(#content.dark-mode) .artworkImg {
+  filter: drop-shadow(0 0 1px rgba(255, 255, 255, 0.45));
+}
+
+.photoStage {
+  width: 100%;
+  max-width: 440px;
+  aspect-ratio: 16 / 10;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.14);
+}
+
+.stagePhotoImg {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: grayscale(1) contrast(1.06);
+  display: block;
+}
+
+/* Light theme cascading greys (all >= 4.5:1 AA contrast with --folder-ink) */
+.folderTone0 {
+  --folder-bg: #c9c9c9;
+  --folder-ink: #1e1e1e;
+}
+
+.folderTone1 {
+  --folder-bg: #b7b8ba;
+  --folder-ink: #1e1e1e;
+}
+
+.folderTone2 {
+  --folder-bg: #9a9a9a;
+  --folder-ink: #141414;
+}
+
+.folderTone3 {
+  --folder-bg: #545454;
+  --folder-ink: #f5f5f5;
+}
+
+/* Dark theme cascading charcoals (all >= 5.1:1 AA contrast with #ffffff) */
+:global(#content.dark-mode) .folderTone0 {
+  --folder-bg: #6a6a6a;
+  --folder-ink: #ffffff;
+}
+
+:global(#content.dark-mode) .folderTone1 {
+  --folder-bg: #595959;
+  --folder-ink: #ffffff;
+}
+
+:global(#content.dark-mode) .folderTone2 {
+  --folder-bg: #464646;
+  --folder-ink: #ffffff;
+}
+
+:global(#content.dark-mode) .folderTone3 {
+  --folder-bg: #262626;
+  --folder-ink: #ffffff;
+}
+
+.accordionFolderTone0 {
+  background-color: #c9c9c9;
+  color: #1e1e1e;
+}
+
+.accordionFolderTone1 {
+  background-color: #b7b8ba;
+  color: #1e1e1e;
+}
+
+.accordionFolderTone2 {
+  background-color: #9a9a9a;
+  color: #141414;
+}
+
+.accordionFolderTone3 {
+  background-color: #545454;
+  color: #f5f5f5;
+}
+
+:global(#content.dark-mode) .accordionFolderTone0 {
+  background-color: #6a6a6a;
+  color: #ffffff;
+}
+
+:global(#content.dark-mode) .accordionFolderTone1 {
+  background-color: #595959;
+  color: #ffffff;
+}
+
+:global(#content.dark-mode) .accordionFolderTone2 {
+  background-color: #464646;
+  color: #ffffff;
+}
+
+:global(#content.dark-mode) .accordionFolderTone3 {
+  background-color: #262626;
+  color: #ffffff;
+}
+
+.accordionFolderTone0 .phaseTitle,
+.accordionFolderTone1 .phaseTitle,
+.accordionFolderTone2 .phaseTitle,
+.accordionFolderTone3 .phaseTitle,
+.accordionFolderTone3 .subItemRowMobile {
+  color: inherit;
+}
+
+.accordionArtwork {
+  object-fit: contain;
+  background-color: rgba(255, 255, 255, 0.25);
+  padding: 8px;
+}
+
+@media screen and (max-width: 1200px) and (min-width: 992px) {
+  .folderDeck {
+    --tab-w: 16%;
+  }
+
+  .folderBodySheet {
+    padding: 32px 28px;
+  }
+}

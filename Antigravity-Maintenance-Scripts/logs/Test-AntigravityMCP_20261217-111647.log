@@ -1,0 +1,27 @@
+﻿[2026-12-17 11:16:48] [INFO] [
+[2026-12-17 11:16:48] [INFO]   {
+[2026-12-17 11:16:48] [INFO]     "name": "chrome-devtools",
+[2026-12-17 11:16:48] [INFO]     "ok": true,
+[2026-12-17 11:16:48] [INFO]     "serverInfo": {
+[2026-12-17 11:16:48] [INFO]       "name": "chrome_devtools",
+[2026-12-17 11:16:48] [INFO]       "title": "Chrome DevTools MCP server",
+[2026-12-17 11:16:48] [INFO]       "version": "1.16.0"
+[2026-12-17 11:16:48] [INFO]     },
+[2026-12-17 11:16:48] [INFO]     "toolCount": 37
+[2026-12-17 11:16:48] [INFO]   },
+[2026-12-17 11:16:48] [INFO]   {
+[2026-12-17 11:16:48] [INFO]     "name": "playwright",
+[2026-12-17 11:16:48] [INFO]     "ok": true,
+[2026-12-17 11:16:48] [INFO]     "serverInfo": {
+[2026-12-17 11:16:48] [INFO]       "name": "Playwright",
+[2026-12-17 11:16:48] [INFO]       "version": "1.66.0-alpha-2026-12-10"
+[2026-12-17 11:16:48] [INFO]     },
+[2026-12-17 11:16:48] [INFO]     "toolCount": 25
+[2026-12-17 11:16:48] [INFO]   }
+[2026-12-17 11:16:48] [INFO] ]
+[2026-12-17 11:16:48] [INFO] --- agy mcp list ---
+[2026-12-17 11:16:49] [INFO] NAME             TYPE   STATUS   COMMAND/URL
+[2026-12-17 11:16:49] [INFO] chrome-devtools  stdio  enabled  C:\Users\user\AppData\Local\Programs\nodejs\node.exe C:\Users\user\AppData\Local\Programs\antigravity-mcp\node_modules\chrome-devtools-mcp\out\Default\gen\src\bin\chrome-devtools-mcp.js --isolated --no-usage-statistics
+[2026-12-17 11:16:49] [INFO] playwright       stdio  enabled  C:\Users\user\AppData\Local\Programs\nodejs\node.exe C:\Users\user\AppData\Local\Programs\antigravity-mcp\node_modules\@playwright\mcp\cli.js --isolated --browser chrome
+[2026-12-17 11:16:51] [PASS] LS State: chrome-devtools -> MCP_SERVER_STATUS_READY (37 tools)
+[2026-12-17 11:16:51] [PASS] LS State: playwright -> MCP_SERVER_STATUS_READY (25 tools)

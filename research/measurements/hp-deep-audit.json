@@ -1,0 +1,3030 @@
+{
+  "loadTimeline": [
+    {
+      "targetMs": 0,
+      "actualElapsed": 127,
+      "transition": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 1440,
+          "height": 900,
+          "top": 0,
+          "right": 1440,
+          "bottom": 900,
+          "left": 0
+        },
+        "op": "1",
+        "tr": "none",
+        "br": "0px",
+        "disp": "flex",
+        "bg": "rgb(38, 38, 38)"
+      },
+      "transLogo": {
+        "rect": {
+          "x": 640,
+          "y": 436,
+          "width": 160,
+          "height": 28,
+          "top": 436,
+          "right": 800,
+          "bottom": 464,
+          "left": 640
+        },
+        "op": "1",
+        "tr": "none",
+        "br": "0px",
+        "disp": "block",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      "fakeHome": {
+        "rect": {
+          "x": 209.15625,
+          "y": 186,
+          "width": 1021.671875,
+          "height": 176,
+          "top": 186,
+          "right": 1230.828125,
+          "bottom": 362,
+          "left": 209.15625
+        },
+        "op": "1",
+        "tr": "matrix(1, 0, 0, 1, 0, -176)",
+        "br": "0px",
+        "disp": "block",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      "homeLoader": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 1440,
+          "height": 900,
+          "top": 0,
+          "right": 1440,
+          "bottom": 900,
+          "left": 0
+        },
+        "op": "1",
+        "tr": "none",
+        "br": "0px",
+        "disp": "flex",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      "sliderComp": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 1440,
+          "height": 900,
+          "top": 0,
+          "right": 1440,
+          "bottom": 900,
+          "left": 0
+        },
+        "op": "1",
+        "tr": "none",
+        "br": "0px",
+        "disp": "block",
+        "bg": "rgba(0, 0, 0, 0)"
+      }
+    },
+    {
+      "targetMs": 150,
+      "actualElapsed": 1191,
+      "transition": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        },
+        "op": "1",
+        "tr": "none",
+        "br": "0px",
+        "disp": "none",
+        "bg": "rgb(38, 38, 38)"
+      },
+      "transLogo": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        },
+        "op": "1",
+        "tr": "none",
+        "br": "0px",
+        "disp": "block",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      "fakeHome": {
+        "rect": {
+          "x": 209.15625,
+          "y": 186,
+          "width": 1021.671875,
+          "height": 176,
+          "top": 186,
+          "right": 1230.828125,
+          "bottom": 362,
+          "left": 209.15625
+        },
+        "op": "1",
+        "tr": "matrix(1, 0, 0, 1, 0, -176)",
+        "br": "0px",
+        "disp": "block",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      "homeLoader": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 1440,
+          "height": 900,
+          "top": 0,
+          "right": 1440,
+          "bottom": 900,
+          "left": 0
+        },
+        "op": "1",
+        "tr": "none",
+        "br": "0px",
+        "disp": "flex",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      "sliderComp": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 1440,
+          "height": 900,
+          "top": 0,
+          "right": 1440,
+          "bottom": 900,
+          "left": 0
+        },
+        "op": "1",
+        "tr": "none",
+        "br": "0px",
+        "disp": "block",
+        "bg": "rgba(0, 0, 0, 0)"
+      }
+    },
+    {
+      "targetMs": 350,
+      "actualElapsed": 1224,
+      "transition": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        },
+        "op": "1",
+        "tr": "none",
+        "br": "0px",
+        "disp": "none",
+        "bg": "rgb(38, 38, 38)"
+      },
+      "transLogo": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        },
+        "op": "1",
+        "tr": "none",
+        "br": "0px",
+        "disp": "block",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      "fakeHome": {
+        "rect": {
+          "x": 209.15625,
+          "y": 186,
+          "width": 1021.671875,
+          "height": 176,
+          "top": 186,
+          "right": 1230.828125,
+          "bottom": 362,
+          "left": 209.15625
+        },
+        "op": "1",
+        "tr": "matrix(1, 0, 0, 1, 0, -176)",
+        "br": "0px",
+        "disp": "block",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      "homeLoader": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 1440,
+          "height": 900,
+          "top": 0,
+          "right": 1440,
+          "bottom": 900,
+          "left": 0
+        },
+        "op": "1",
+        "tr": "none",
+        "br": "0px",
+        "disp": "flex",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      "sliderComp": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 1440,
+          "height": 900,
+          "top": 0,
+          "right": 1440,
+          "bottom": 900,
+          "left": 0
+        },
+        "op": "1",
+        "tr": "none",
+        "br": "0px",
+        "disp": "block",
+        "bg": "rgba(0, 0, 0, 0)"
+      }
+    },
+    {
+      "targetMs": 600,
+      "actualElapsed": 2191,
+      "transition": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        },
+        "op": "1",
+        "tr": "none",
+        "br": "0px",
+        "disp": "none",
+        "bg": "rgb(38, 38, 38)"
+      },
+      "transLogo": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        },
+        "op": "1",
+        "tr": "none",
+        "br": "0px",
+        "disp": "block",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      "fakeHome": {
+        "rect": {
+          "x": 209.15625,
+          "y": 186,
+          "width": 1021.671875,
+          "height": 176,
+          "top": 186,
+          "right": 1230.828125,
+          "bottom": 362,
+          "left": 209.15625
+        },
+        "op": "1",
+        "tr": "matrix(1, 0, 0, 1, 0, -176)",
+        "br": "0px",
+        "disp": "block",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      "homeLoader": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 1440,
+          "height": 900,
+          "top": 0,
+          "right": 1440,
+          "bottom": 900,
+          "left": 0
+        },
+        "op": "1",
+        "tr": "none",
+        "br": "0px",
+        "disp": "flex",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      "sliderComp": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 1440,
+          "height": 900,
+          "top": 0,
+          "right": 1440,
+          "bottom": 900,
+          "left": 0
+        },
+        "op": "1",
+        "tr": "none",
+        "br": "0px",
+        "disp": "block",
+        "bg": "rgba(0, 0, 0, 0)"
+      }
+    },
+    {
+      "targetMs": 900,
+      "actualElapsed": 2199,
+      "transition": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        },
+        "op": "1",
+        "tr": "none",
+        "br": "0px",
+        "disp": "none",
+        "bg": "rgb(38, 38, 38)"
+      },
+      "transLogo": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        },
+        "op": "1",
+        "tr": "none",
+        "br": "0px",
+        "disp": "block",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      "fakeHome": {
+        "rect": {
+          "x": 209.15625,
+          "y": 186,
+          "width": 1021.671875,
+          "height": 176,
+          "top": 186,
+          "right": 1230.828125,
+          "bottom": 362,
+          "left": 209.15625
+        },
+        "op": "1",
+        "tr": "matrix(1, 0, 0, 1, 0, -176)",
+        "br": "0px",
+        "disp": "block",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      "homeLoader": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 1440,
+          "height": 900,
+          "top": 0,
+          "right": 1440,
+          "bottom": 900,
+          "left": 0
+        },
+        "op": "1",
+        "tr": "none",
+        "br": "0px",
+        "disp": "flex",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      "sliderComp": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 1440,
+          "height": 900,
+          "top": 0,
+          "right": 1440,
+          "bottom": 900,
+          "left": 0
+        },
+        "op": "1",
+        "tr": "none",
+        "br": "0px",
+        "disp": "block",
+        "bg": "rgba(0, 0, 0, 0)"
+      }
+    },
+    {
+      "targetMs": 1200,
+      "actualElapsed": 2412,
+      "transition": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        },
+        "op": "1",
+        "tr": "none",
+        "br": "0px",
+        "disp": "none",
+        "bg": "rgb(38, 38, 38)"
+      },
+      "transLogo": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        },
+        "op": "1",
+        "tr": "none",
+        "br": "0px",
+        "disp": "block",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      "fakeHome": {
+        "rect": {
+          "x": 209.15625,
+          "y": 186,
+          "width": 1021.671875,
+          "height": 176,
+          "top": 186,
+          "right": 1230.828125,
+          "bottom": 362,
+          "left": 209.15625
+        },
+        "op": "1",
+        "tr": "matrix(1, 0, 0, 1, 0, -176)",
+        "br": "0px",
+        "disp": "block",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      "homeLoader": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 1440,
+          "height": 900,
+          "top": 0,
+          "right": 1440,
+          "bottom": 900,
+          "left": 0
+        },
+        "op": "1",
+        "tr": "none",
+        "br": "0px",
+        "disp": "flex",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      "sliderComp": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 1440,
+          "height": 900,
+          "top": 0,
+          "right": 1440,
+          "bottom": 900,
+          "left": 0
+        },
+        "op": "1",
+        "tr": "none",
+        "br": "0px",
+        "disp": "block",
+        "bg": "rgba(0, 0, 0, 0)"
+      }
+    },
+    {
+      "targetMs": 1600,
+      "actualElapsed": 2423,
+      "transition": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        },
+        "op": "1",
+        "tr": "none",
+        "br": "0px",
+        "disp": "none",
+        "bg": "rgb(38, 38, 38)"
+      },
+      "transLogo": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        },
+        "op": "1",
+        "tr": "none",
+        "br": "0px",
+        "disp": "block",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      "fakeHome": {
+        "rect": {
+          "x": 209.15625,
+          "y": 186,
+          "width": 1021.671875,
+          "height": 176,
+          "top": 186,
+          "right": 1230.828125,
+          "bottom": 362,
+          "left": 209.15625
+        },
+        "op": "1",
+        "tr": "matrix(1, 0, 0, 1, 0, -176)",
+        "br": "0px",
+        "disp": "block",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      "homeLoader": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 1440,
+          "height": 900,
+          "top": 0,
+          "right": 1440,
+          "bottom": 900,
+          "left": 0
+        },
+        "op": "1",
+        "tr": "none",
+        "br": "0px",
+        "disp": "flex",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      "sliderComp": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 1440,
+          "height": 900,
+          "top": 0,
+          "right": 1440,
+          "bottom": 900,
+          "left": 0
+        },
+        "op": "1",
+        "tr": "none",
+        "br": "0px",
+        "disp": "block",
+        "bg": "rgba(0, 0, 0, 0)"
+      }
+    },
+    {
+      "targetMs": 2100,
+      "actualElapsed": 2874,
+      "transition": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        },
+        "op": "1",
+        "tr": "none",
+        "br": "0px",
+        "disp": "none",
+        "bg": "rgb(38, 38, 38)"
+      },
+      "transLogo": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        },
+        "op": "1",
+        "tr": "none",
+        "br": "0px",
+        "disp": "block",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      "fakeHome": {
+        "rect": {
+          "x": 209.15625,
+          "y": 186,
+          "width": 1021.671875,
+          "height": 176,
+          "top": 186,
+          "right": 1230.828125,
+          "bottom": 362,
+          "left": 209.15625
+        },
+        "op": "1",
+        "tr": "matrix(1, 0, 0, 1, 0, -176)",
+        "br": "0px",
+        "disp": "block",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      "homeLoader": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 1440,
+          "height": 900,
+          "top": 0,
+          "right": 1440,
+          "bottom": 900,
+          "left": 0
+        },
+        "op": "1",
+        "tr": "none",
+        "br": "0px",
+        "disp": "flex",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      "sliderComp": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 1440,
+          "height": 900,
+          "top": 0,
+          "right": 1440,
+          "bottom": 900,
+          "left": 0
+        },
+        "op": "1",
+        "tr": "none",
+        "br": "0px",
+        "disp": "block",
+        "bg": "rgba(0, 0, 0, 0)"
+      }
+    },
+    {
+      "targetMs": 2800,
+      "actualElapsed": 2881,
+      "transition": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        },
+        "op": "1",
+        "tr": "none",
+        "br": "0px",
+        "disp": "none",
+        "bg": "rgb(38, 38, 38)"
+      },
+      "transLogo": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        },
+        "op": "1",
+        "tr": "none",
+        "br": "0px",
+        "disp": "block",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      "fakeHome": {
+        "rect": {
+          "x": 209.15625,
+          "y": 186,
+          "width": 1021.671875,
+          "height": 176,
+          "top": 186,
+          "right": 1230.828125,
+          "bottom": 362,
+          "left": 209.15625
+        },
+        "op": "1",
+        "tr": "matrix(1, 0, 0, 1, 0, -176)",
+        "br": "0px",
+        "disp": "block",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      "homeLoader": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 1440,
+          "height": 900,
+          "top": 0,
+          "right": 1440,
+          "bottom": 900,
+          "left": 0
+        },
+        "op": "1",
+        "tr": "none",
+        "br": "0px",
+        "disp": "flex",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      "sliderComp": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 1440,
+          "height": 900,
+          "top": 0,
+          "right": 1440,
+          "bottom": 900,
+          "left": 0
+        },
+        "op": "1",
+        "tr": "none",
+        "br": "0px",
+        "disp": "block",
+        "bg": "rgba(0, 0, 0, 0)"
+      }
+    },
+    {
+      "targetMs": 3600,
+      "actualElapsed": 3700,
+      "transition": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        },
+        "op": "1",
+        "tr": "none",
+        "br": "0px",
+        "disp": "none",
+        "bg": "rgb(38, 38, 38)"
+      },
+      "transLogo": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        },
+        "op": "1",
+        "tr": "none",
+        "br": "0px",
+        "disp": "block",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      "fakeHome": {
+        "rect": {
+          "x": 209.15625,
+          "y": 186,
+          "width": 1021.671875,
+          "height": 176,
+          "top": 186,
+          "right": 1230.828125,
+          "bottom": 362,
+          "left": 209.15625
+        },
+        "op": "1",
+        "tr": "matrix(1, 0, 0, 1, 0, -176)",
+        "br": "0px",
+        "disp": "block",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      "homeLoader": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 1440,
+          "height": 900,
+          "top": 0,
+          "right": 1440,
+          "bottom": 900,
+          "left": 0
+        },
+        "op": "1",
+        "tr": "none",
+        "br": "0px",
+        "disp": "flex",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      "sliderComp": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 1440,
+          "height": 900,
+          "top": 0,
+          "right": 1440,
+          "bottom": 900,
+          "left": 0
+        },
+        "op": "1",
+        "tr": "none",
+        "br": "0px",
+        "disp": "block",
+        "bg": "rgba(0, 0, 0, 0)"
+      }
+    }
+  ],
+  "cursorHoverPlay": {
+    "cursorCls": "cursor is--play",
+    "cursorRect": {
+      "x": 690,
+      "y": 420,
+      "width": 60,
+      "height": 60,
+      "top": 420,
+      "right": 750,
+      "bottom": 480,
+      "left": 690
+    },
+    "cursorCss": {
+      "w": "60px",
+      "h": "60px",
+      "fs": "14px",
+      "bg": "rgba(0, 0, 0, 0.3)",
+      "op": "1",
+      "tr": "matrix(1, 0, 0, 1, 0, 0)"
+    },
+    "playTextCss": {
+      "op": "1",
+      "fs": "14px",
+      "w": "26.3125px",
+      "h": "19.5938px"
+    }
+  },
+  "allSlides": {
+    "slideCount": 6,
+    "bullets": [
+      {
+        "idx": 0,
+        "cls": "swiper-bullet",
+        "rect": {
+          "x": 4.515625,
+          "y": 833,
+          "width": 231.828125,
+          "height": 51,
+          "top": 833,
+          "right": 236.34375,
+          "bottom": 884,
+          "left": 4.515625
+        },
+        "label": "EDF",
+        "labelCss": {
+          "font": "Satoshi, sans-serif",
+          "size": "13.6px",
+          "col": "rgba(192, 192, 192, 0.6)"
+        }
+      },
+      {
+        "idx": 1,
+        "cls": "swiper-bullet is-active",
+        "rect": {
+          "x": 244.34375,
+          "y": 833,
+          "width": 231.828125,
+          "height": 51,
+          "top": 833,
+          "right": 476.171875,
+          "bottom": 884,
+          "left": 244.34375
+        },
+        "label": "Finish Like a Bosch",
+        "labelCss": {
+          "font": "Satoshi, sans-serif",
+          "size": "13.6px",
+          "col": "rgba(192, 192, 192, 0.6)"
+        }
+      },
+      {
+        "idx": 2,
+        "cls": "swiper-bullet",
+        "rect": {
+          "x": 484.171875,
+          "y": 833,
+          "width": 231.828125,
+          "height": 51,
+          "top": 833,
+          "right": 716,
+          "bottom": 884,
+          "left": 484.171875
+        },
+        "label": "Calgon",
+        "labelCss": {
+          "font": "Satoshi, sans-serif",
+          "size": "13.6px",
+          "col": "rgba(192, 192, 192, 0.6)"
+        }
+      },
+      {
+        "idx": 3,
+        "cls": "swiper-bullet",
+        "rect": {
+          "x": 724,
+          "y": 833,
+          "width": 231.828125,
+          "height": 51,
+          "top": 833,
+          "right": 955.828125,
+          "bottom": 884,
+          "left": 724
+        },
+        "label": "Pufies",
+        "labelCss": {
+          "font": "Satoshi, sans-serif",
+          "size": "13.6px",
+          "col": "rgba(192, 192, 192, 0.6)"
+        }
+      },
+      {
+        "idx": 4,
+        "cls": "swiper-bullet",
+        "rect": {
+          "x": 963.828125,
+          "y": 833,
+          "width": 231.828125,
+          "height": 51,
+          "top": 833,
+          "right": 1195.65625,
+          "bottom": 884,
+          "left": 963.828125
+        },
+        "label": "Vanish",
+        "labelCss": {
+          "font": "Satoshi, sans-serif",
+          "size": "13.6px",
+          "col": "rgba(192, 192, 192, 0.6)"
+        }
+      },
+      {
+        "idx": 5,
+        "cls": "swiper-bullet",
+        "rect": {
+          "x": 1203.65625,
+          "y": 833,
+          "width": 231.828125,
+          "height": 51,
+          "top": 833,
+          "right": 1435.484375,
+          "bottom": 884,
+          "left": 1203.65625
+        },
+        "label": "Durex",
+        "labelCss": {
+          "font": "Satoshi, sans-serif",
+          "size": "13.6px",
+          "col": "rgba(192, 192, 192, 0.6)"
+        }
+      }
+    ],
+    "slides": [
+      {
+        "idx": 0,
+        "videoSrc": null,
+        "vimeoSrc": "https://player.vimeo.com/video/1229513957",
+        "projectHref": "/projects/edf-les-surprises",
+        "headings": [
+          {
+            "tag": "H2",
+            "cls": "home__heading is--bgtext-white is--lighter",
+            "text": "EDF",
+            "font": "Handplayed-Serif, sans-serif",
+            "size": "80px",
+            "lh": "88px",
+            "fw": "300",
+            "col": "rgb(255, 255, 255)"
+          },
+          {
+            "tag": "H2",
+            "cls": "home__heading is--bgtext-white is--opacity-06",
+            "text": "Les Surprises",
+            "font": "Handplayed-Serif, sans-serif",
+            "size": "80px",
+            "lh": "88px",
+            "fw": "300",
+            "col": "rgb(240, 240, 240)"
+          }
+        ],
+        "catText": [
+          {
+            "cls": "subtitle is--bgtext-white is-home",
+            "text": "Commercial",
+            "font": "Satoshi, sans-serif",
+            "size": "14.08px",
+            "ls": "7.04px",
+            "col": "rgb(240, 240, 240)"
+          }
+        ]
+      },
+      {
+        "idx": 1,
+        "videoSrc": null,
+        "vimeoSrc": "https://player.vimeo.com/video/1102215837",
+        "projectHref": "/projects/finish-and-bosch",
+        "headings": [
+          {
+            "tag": "H2",
+            "cls": "home__heading is--bgtext-white is--lighter",
+            "text": "Finish Like a Bosch",
+            "font": "Handplayed-Serif, sans-serif",
+            "size": "80px",
+            "lh": "88px",
+            "fw": "300",
+            "col": "rgb(255, 255, 255)"
+          },
+          {
+            "tag": "H2",
+            "cls": "home__heading is--bgtext-white is--opacity-06 w-dyn-bind-empty",
+            "text": "",
+            "font": "Handplayed-Serif, sans-serif",
+            "size": "80px",
+            "lh": "88px",
+            "fw": "300",
+            "col": "rgb(240, 240, 240)"
+          }
+        ],
+        "catText": [
+          {
+            "cls": "subtitle is--bgtext-white is-home",
+            "text": "Commercial",
+            "font": "Satoshi, sans-serif",
+            "size": "14.08px",
+            "ls": "7.04px",
+            "col": "rgb(240, 240, 240)"
+          }
+        ]
+      },
+      {
+        "idx": 2,
+        "videoSrc": null,
+        "vimeoSrc": "https://player.vimeo.com/video/1234381643",
+        "projectHref": "/projects/calgon-new-promise",
+        "headings": [
+          {
+            "tag": "H2",
+            "cls": "home__heading is--bgtext-white is--lighter",
+            "text": "Calgon",
+            "font": "Handplayed-Serif, sans-serif",
+            "size": "80px",
+            "lh": "88px",
+            "fw": "300",
+            "col": "rgb(255, 255, 255)"
+          },
+          {
+            "tag": "H2",
+            "cls": "home__heading is--bgtext-white is--opacity-06",
+            "text": "New Promise",
+            "font": "Handplayed-Serif, sans-serif",
+            "size": "80px",
+            "lh": "88px",
+            "fw": "300",
+            "col": "rgb(240, 240, 240)"
+          }
+        ],
+        "catText": [
+          {
+            "cls": "subtitle is--bgtext-white is-home",
+            "text": "Commercial",
+            "font": "Satoshi, sans-serif",
+            "size": "14.08px",
+            "ls": "7.04px",
+            "col": "rgb(240, 240, 240)"
+          }
+        ]
+      },
+      {
+        "idx": 3,
+        "videoSrc": null,
+        "vimeoSrc": "https://player.vimeo.com/video/1157546464",
+        "projectHref": "/projects/pufies-soft-cuddles",
+        "headings": [
+          {
+            "tag": "H2",
+            "cls": "home__heading is--bgtext-white is--lighter",
+            "text": "Pufies",
+            "font": "Handplayed-Serif, sans-serif",
+            "size": "80px",
+            "lh": "88px",
+            "fw": "300",
+            "col": "rgb(255, 255, 255)"
+          },
+          {
+            "tag": "H2",
+            "cls": "home__heading is--bgtext-white is--opacity-06",
+            "text": "Soft Cuddles",
+            "font": "Handplayed-Serif, sans-serif",
+            "size": "80px",
+            "lh": "88px",
+            "fw": "300",
+            "col": "rgb(240, 240, 240)"
+          }
+        ],
+        "catText": [
+          {
+            "cls": "subtitle is--bgtext-white is-home",
+            "text": "Commercial",
+            "font": "Satoshi, sans-serif",
+            "size": "14.08px",
+            "ls": "7.04px",
+            "col": "rgb(240, 240, 240)"
+          }
+        ]
+      },
+      {
+        "idx": 4,
+        "videoSrc": null,
+        "vimeoSrc": "https://player.vimeo.com/video/1176528446",
+        "projectHref": "/projects/vanish-pit-stop",
+        "headings": [
+          {
+            "tag": "H2",
+            "cls": "home__heading is--bgtext-white is--lighter",
+            "text": "Vanish",
+            "font": "Handplayed-Serif, sans-serif",
+            "size": "80px",
+            "lh": "88px",
+            "fw": "300",
+            "col": "rgb(255, 255, 255)"
+          },
+          {
+            "tag": "H2",
+            "cls": "home__heading is--bgtext-white is--opacity-06",
+            "text": "Pit Stop",
+            "font": "Handplayed-Serif, sans-serif",
+            "size": "80px",
+            "lh": "88px",
+            "fw": "300",
+            "col": "rgb(240, 240, 240)"
+          }
+        ],
+        "catText": [
+          {
+            "cls": "subtitle is--bgtext-white is-home",
+            "text": "Commercial",
+            "font": "Satoshi, sans-serif",
+            "size": "14.08px",
+            "ls": "7.04px",
+            "col": "rgb(240, 240, 240)"
+          }
+        ]
+      },
+      {
+        "idx": 5,
+        "videoSrc": null,
+        "vimeoSrc": "https://vimeo.com/1110878598?fl=pl&fe=sh",
+        "projectHref": "/projects/durex",
+        "headings": [
+          {
+            "tag": "H2",
+            "cls": "home__heading is--bgtext-white is--lighter",
+            "text": "Durex",
+            "font": "Handplayed-Serif, sans-serif",
+            "size": "80px",
+            "lh": "88px",
+            "fw": "300",
+            "col": "rgb(255, 255, 255)"
+          },
+          {
+            "tag": "H2",
+            "cls": "home__heading is--bgtext-white is--opacity-06 w-dyn-bind-empty",
+            "text": "",
+            "font": "Handplayed-Serif, sans-serif",
+            "size": "80px",
+            "lh": "88px",
+            "fw": "300",
+            "col": "rgb(240, 240, 240)"
+          }
+        ],
+        "catText": [
+          {
+            "cls": "subtitle is--bgtext-white is-home",
+            "text": "Commercial",
+            "font": "Satoshi, sans-serif",
+            "size": "14.08px",
+            "ls": "7.04px",
+            "col": "rgb(240, 240, 240)"
+          }
+        ]
+      }
+    ]
+  },
+  "modalInfo": {
+    "cls": "cms-video-modal is-home show",
+    "rect": {
+      "x": -1440,
+      "y": 0,
+      "width": 1440,
+      "height": 900,
+      "top": 0,
+      "right": 0,
+      "bottom": 900,
+      "left": -1440
+    },
+    "bg": "rgba(0, 0, 0, 0.9)",
+    "wrapperRect": {
+      "x": -1132.796875,
+      "y": 241,
+      "width": 825.59375,
+      "height": 418,
+      "top": 241,
+      "right": -307.203125,
+      "bottom": 659,
+      "left": -1132.796875
+    },
+    "iframeSrc": "https://player.vimeo.com/video/1229513957",
+    "closeRect": {
+      "x": -60,
+      "y": 10,
+      "width": 44,
+      "height": 44,
+      "top": 10,
+      "right": -16,
+      "bottom": 54,
+      "left": -60
+    }
+  },
+  "mobHome": {
+    "scrollW": 390,
+    "clientW": 390,
+    "scrollH": 844,
+    "navRect": {
+      "x": 0,
+      "y": 0,
+      "width": 390,
+      "height": 62,
+      "top": 0,
+      "right": 390,
+      "bottom": 62,
+      "left": 0
+    },
+    "heading": [
+      {
+        "text": "EDF",
+        "size": "56px",
+        "lh": "61.6px",
+        "rect": {
+          "x": 11,
+          "y": 100,
+          "width": 303.359375,
+          "height": 61.59375,
+          "top": 100,
+          "right": 314.359375,
+          "bottom": 161.59375,
+          "left": 11
+        }
+      },
+      {
+        "text": "Les Surprises",
+        "size": "56px",
+        "lh": "61.6px",
+        "rect": {
+          "x": 11,
+          "y": 161.59375,
+          "width": 303.359375,
+          "height": 61.59375,
+          "top": 161.59375,
+          "right": 314.359375,
+          "bottom": 223.1875,
+          "left": 11
+        }
+      }
+    ],
+    "bulletRects": [
+      {
+        "x": 5.75,
+        "y": 785,
+        "width": 58.5,
+        "height": 51,
+        "top": 785,
+        "right": 64.25,
+        "bottom": 836,
+        "left": 5.75
+      },
+      {
+        "x": 69.75,
+        "y": 785,
+        "width": 58.5,
+        "height": 51,
+        "top": 785,
+        "right": 128.25,
+        "bottom": 836,
+        "left": 69.75
+      },
+      {
+        "x": 133.75,
+        "y": 785,
+        "width": 58.5,
+        "height": 51,
+        "top": 785,
+        "right": 192.25,
+        "bottom": 836,
+        "left": 133.75
+      },
+      {
+        "x": 197.75,
+        "y": 785,
+        "width": 58.5,
+        "height": 51,
+        "top": 785,
+        "right": 256.25,
+        "bottom": 836,
+        "left": 197.75
+      },
+      {
+        "x": 261.75,
+        "y": 785,
+        "width": 58.5,
+        "height": 51,
+        "top": 785,
+        "right": 320.25,
+        "bottom": 836,
+        "left": 261.75
+      },
+      {
+        "x": 325.75,
+        "y": 785,
+        "width": 58.5,
+        "height": 51,
+        "top": 785,
+        "right": 384.25,
+        "bottom": 836,
+        "left": 325.75
+      }
+    ]
+  },
+  "serviceFirstClick": {
+    "clickedClass": "services__single-wrapper",
+    "visiblePanels": [
+      {
+        "cls": "services__colection-item w-dyn-item",
+        "text": "Empty State/////",
+        "rect": {
+          "x": 56.45892333984375,
+          "y": 80,
+          "width": 704,
+          "height": 804,
+          "top": 80,
+          "right": 760.4589233398438,
+          "bottom": 884,
+          "left": 56.45892333984375
+        }
+      },
+      {
+        "cls": "services__subservice-single-item w-dyn-bind-empty",
+        "text": "",
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      {
+        "cls": "services__subservice-single-item is--separator",
+        "text": "/",
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      {
+        "cls": "services__subservice-single-item w-dyn-bind-empty",
+        "text": "",
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      {
+        "cls": "services__subservice-single-item is--separator",
+        "text": "/",
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      {
+        "cls": "services__subservice-single-item w-dyn-bind-empty",
+        "text": "",
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      {
+        "cls": "services__subservice-single-item is--separator",
+        "text": "/",
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      {
+        "cls": "services__subservice-single-item w-dyn-bind-empty",
+        "text": "",
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      {
+        "cls": "services__subservice-single-item is--separator",
+        "text": "/",
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      {
+        "cls": "services__subservice-single-item w-dyn-bind-empty",
+        "text": "",
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      {
+        "cls": "services__subservice-single-item is--separator",
+        "text": "/",
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      {
+        "cls": "services__colection-item w-dyn-item",
+        "text": "CreativeCopywriting/Creative Direction/Content & Brand Strategy/Storyboarding/Animatics/",
+        "rect": {
+          "x": 760.4589233398438,
+          "y": 80,
+          "width": 704.0000610351562,
+          "height": 804,
+          "top": 80,
+          "right": 1464.458984375,
+          "bottom": 884,
+          "left": 760.4589233398438
+        }
+      },
+      {
+        "cls": "services__subservice-single-item",
+        "text": "Copywriting",
+        "rect": {
+          "x": 792.4589233398438,
+          "y": 680.109375,
+          "width": 130.875,
+          "height": 35.828125,
+          "top": 680.109375,
+          "right": 923.3339233398438,
+          "bottom": 715.9375,
+          "left": 792.4589233398438
+        }
+      },
+      {
+        "cls": "services__subservice-single-item is--separator",
+        "text": "/",
+        "rect": {
+          "x": 929.7245483398438,
+          "y": 680.109375,
+          "width": 8.296875,
+          "height": 35.828125,
+          "top": 680.109375,
+          "right": 938.0214233398438,
+          "bottom": 715.9375,
+          "left": 929.7245483398438
+        }
+      },
+      {
+        "cls": "services__subservice-single-item",
+        "text": "Creative Direction",
+        "rect": {
+          "x": 792.4589233398438,
+          "y": 719.125,
+          "width": 193.390625,
+          "height": 35.828125,
+          "top": 719.125,
+          "right": 985.8495483398438,
+          "bottom": 754.953125,
+          "left": 792.4589233398438
+        }
+      },
+      {
+        "cls": "services__subservice-single-item is--separator",
+        "text": "/",
+        "rect": {
+          "x": 992.2401733398438,
+          "y": 719.125,
+          "width": 8.296875,
+          "height": 35.828125,
+          "top": 719.125,
+          "right": 1000.5370483398438,
+          "bottom": 754.953125,
+          "left": 992.2401733398438
+        }
+      },
+      {
+        "cls": "services__subservice-single-item",
+        "text": "Content & Brand Strategy",
+        "rect": {
+          "x": 792.4589233398438,
+          "y": 758.140625,
+          "width": 278.28131103515625,
+          "height": 35.828125,
+          "top": 758.140625,
+          "right": 1070.740234375,
+          "bottom": 793.96875,
+          "left": 792.4589233398438
+        }
+      },
+      {
+        "cls": "services__subservice-single-item is--separator",
+        "text": "/",
+        "rect": {
+          "x": 1077.130859375,
+          "y": 758.140625,
+          "width": 8.296875,
+          "height": 35.828125,
+          "top": 758.140625,
+          "right": 1085.427734375,
+          "bottom": 793.96875,
+          "left": 1077.130859375
+        }
+      },
+      {
+        "cls": "services__subservice-single-item",
+        "text": "Storyboarding",
+        "rect": {
+          "x": 792.4589233398438,
+          "y": 797.15625,
+          "width": 153.53125,
+          "height": 35.828125,
+          "top": 797.15625,
+          "right": 945.9901733398438,
+          "bottom": 832.984375,
+          "left": 792.4589233398438
+        }
+      },
+      {
+        "cls": "services__subservice-single-item is--separator",
+        "text": "/",
+        "rect": {
+          "x": 952.3807983398438,
+          "y": 797.15625,
+          "width": 8.296875,
+          "height": 35.828125,
+          "top": 797.15625,
+          "right": 960.6776733398438,
+          "bottom": 832.984375,
+          "left": 952.3807983398438
+        }
+      }
+    ]
+  },
+  "workInventory": {
+    "filters": [
+      {
+        "text": "All",
+        "cls": "projects-filter-single-button is--first w-radio",
+        "rect": {
+          "x": 400,
+          "y": 791,
+          "width": 128,
+          "height": 64,
+          "top": 791,
+          "right": 528,
+          "bottom": 855,
+          "left": 400
+        }
+      },
+      {
+        "text": "Commercial",
+        "cls": "projects-filter-single-button is-second w-radio",
+        "rect": {
+          "x": 528,
+          "y": 791,
+          "width": 128,
+          "height": 64,
+          "top": 791,
+          "right": 656,
+          "bottom": 855,
+          "left": 528
+        }
+      },
+      {
+        "text": "Film",
+        "cls": "projects-filter-single-button is--third w-radio",
+        "rect": {
+          "x": 656,
+          "y": 791,
+          "width": 128,
+          "height": 64,
+          "top": 791,
+          "right": 784,
+          "bottom": 855,
+          "left": 656
+        }
+      },
+      {
+        "text": "Social",
+        "cls": "projects-filter-single-button is--fifth w-radio",
+        "rect": {
+          "x": 784,
+          "y": 791,
+          "width": 128,
+          "height": 64,
+          "top": 791,
+          "right": 912,
+          "bottom": 855,
+          "left": 784
+        }
+      },
+      {
+        "text": "Music",
+        "cls": "projects-filter-single-button is--fifth w-radio",
+        "rect": {
+          "x": 912,
+          "y": 791,
+          "width": 128,
+          "height": 64,
+          "top": 791,
+          "right": 1040,
+          "bottom": 855,
+          "left": 912
+        }
+      },
+      {
+        "text": "All",
+        "cls": "projects-filter-single-button is--mobile w-radio",
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      {
+        "text": "Commercial",
+        "cls": "projects-filter-single-button is--mobile w-radio",
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      {
+        "text": "Music",
+        "cls": "projects-filter-single-button is--mobile w-radio",
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      {
+        "text": "Film",
+        "cls": "projects-filter-single-button is--mobile w-radio",
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      {
+        "text": "Social",
+        "cls": "projects-filter-single-button is--mobile w-radio",
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      }
+    ],
+    "projects": [
+      {
+        "href": "/projects/edf-les-surprises",
+        "text": "EDF Les SurprisesCommercial",
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      {
+        "href": "/projects/calgon-new-promise",
+        "text": "Learn moreLearn more",
+        "rect": {
+          "x": 1251.46875,
+          "y": 10,
+          "width": 120.53125,
+          "height": 44.78125,
+          "top": 10,
+          "right": 1372,
+          "bottom": 54.78125,
+          "left": 1251.46875
+        }
+      },
+      {
+        "href": "/projects/edf-les-surprises",
+        "text": "Learn moreLearn more",
+        "rect": {
+          "x": 1251.46875,
+          "y": 10,
+          "width": 120.53125,
+          "height": 44.78125,
+          "top": 10,
+          "right": 1372,
+          "bottom": 54.78125,
+          "left": 1251.46875
+        }
+      },
+      {
+        "href": "/projects/vanish-pit-stop",
+        "text": "Learn moreLearn more",
+        "rect": {
+          "x": 1251.46875,
+          "y": 10,
+          "width": 120.53125,
+          "height": 44.78125,
+          "top": 10,
+          "right": 1372,
+          "bottom": 54.78125,
+          "left": 1251.46875
+        }
+      },
+      {
+        "href": "/projects/dont-let-me-die",
+        "text": "Learn moreLearn more",
+        "rect": {
+          "x": 1251.46875,
+          "y": 10,
+          "width": 120.53125,
+          "height": 44.78125,
+          "top": 10,
+          "right": 1372,
+          "bottom": 54.78125,
+          "left": 1251.46875
+        }
+      },
+      {
+        "href": "/projects/pufies-soft-cuddles",
+        "text": "Learn moreLearn more",
+        "rect": {
+          "x": 1251.46875,
+          "y": 10,
+          "width": 120.53125,
+          "height": 44.78125,
+          "top": 10,
+          "right": 1372,
+          "bottom": 54.78125,
+          "left": 1251.46875
+        }
+      },
+      {
+        "href": "/projects/durex",
+        "text": "Learn moreLearn more",
+        "rect": {
+          "x": 1251.46875,
+          "y": 10,
+          "width": 120.53125,
+          "height": 44.78125,
+          "top": 10,
+          "right": 1372,
+          "bottom": 54.78125,
+          "left": 1251.46875
+        }
+      },
+      {
+        "href": "/projects/calgon-new-promise",
+        "text": "Learn more",
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      {
+        "href": "/projects/edf-les-surprises",
+        "text": "Learn more",
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      {
+        "href": "/projects/vanish-pit-stop",
+        "text": "Learn more",
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      {
+        "href": "/projects/dont-let-me-die",
+        "text": "Learn more",
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      {
+        "href": "/projects/pufies-soft-cuddles",
+        "text": "Learn more",
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      {
+        "href": "/projects/durex",
+        "text": "Learn more",
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      {
+        "href": "/projects/finish-and-bosch",
+        "text": "Learn more",
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      {
+        "href": "/projects/finish",
+        "text": "Learn more",
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      {
+        "href": "/projects/mypos",
+        "text": "Learn more",
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      {
+        "href": "/projects/airwick-nose-worlds",
+        "text": "Learn more",
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      {
+        "href": "/projects/devin-spring",
+        "text": "Learn more",
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      {
+        "href": "/projects/semana-new-worlds",
+        "text": "Learn more",
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      {
+        "href": "/projects/ted-bed",
+        "text": "Learn more",
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      {
+        "href": "/projects/dsk-bank",
+        "text": "Learn more",
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      {
+        "href": "/projects/lidl-a-path-to-change",
+        "text": "Learn more",
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      {
+        "href": "/projects/tetra-pak",
+        "text": "Learn more",
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      {
+        "href": "/projects/sofias-team",
+        "text": "Learn more",
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      {
+        "href": "/projects/the-league-never-settle-tvc",
+        "text": "Learn more",
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      {
+        "href": "/projects/paypal-uk",
+        "text": "Learn more",
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      {
+        "href": "/projects/by-sense-of-touch-social-campaign",
+        "text": "Learn more",
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      {
+        "href": "/projects/trayana-sharing-is-caring-tvc",
+        "text": "Learn more",
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      {
+        "href": "/projects/the-independents",
+        "text": "Learn more",
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      {
+        "href": "/projects/world-heart-federation-bbc",
+        "text": "Learn more",
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      {
+        "href": "/projects/kan-wakan",
+        "text": "Learn more",
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      {
+        "href": "/projects/paypal-uks-summer-moments",
+        "text": "Learn more",
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      {
+        "href": "/projects/lidl-recycle-love-story",
+        "text": "Learn more",
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      {
+        "href": "/projects/ali-freedom-official-video",
+        "text": "Learn more",
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      {
+        "href": "/projects/born-ready-social-campaign",
+        "text": "Learn more",
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      {
+        "href": "/projects/lead-characters",
+        "text": "Learn more",
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      {
+        "href": "/projects/father-time-official-trailer-8",
+        "text": "Learn more",
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      {
+        "href": "/projects/love-speech",
+        "text": "Learn more",
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      {
+        "href": "/projects/tinashe",
+        "text": "Learn more",
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      {
+        "href": "/projects/devin-heroes-inside-us",
+        "text": "Learn more",
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      {
+        "href": "/projects/wwf-bulgaria-save-the-sturgeons",
+        "text": "Learn more",
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      {
+        "href": "/projects/hayes-y-safeplace",
+        "text": "Learn more",
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      {
+        "href": "/projects/lidl-casting-video",
+        "text": "Learn more",
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      {
+        "href": "/projects/sigrid-mine-right-now",
+        "text": "Learn more",
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      {
+        "href": "/projects/beat-social-campaign",
+        "text": "Learn more",
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      {
+        "href": "/projects/maybe-tomorrow",
+        "text": "Learn more",
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      {
+        "href": "/projects/dayo-soul-searchin",
+        "text": "Learn more",
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      {
+        "href": "/projects/devin-spring-tvc",
+        "text": "Learn more",
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      {
+        "href": "/projects/econt-the-telescope",
+        "text": "Learn more",
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      {
+        "href": "/projects/ubb-mobile-tvcs",
+        "text": "Learn more",
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      {
+        "href": "/projects/ubb-consumer-loans-tvc",
+        "text": "Learn more",
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      {
+        "href": "/projects/telenor-business-services-tvc",
+        "text": "Learn more",
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      {
+        "href": "/projects/shedd-queendom-tvc",
+        "text": "Learn more",
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      {
+        "href": "/projects/grandmas-coffee",
+        "text": "Learn more",
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      }
+    ]
+  },
+  "blogInventory": {
+    "allInternalLinks": [
+      "/work",
+      "/our-services",
+      "/about",
+      "/blog-page",
+      "/projects/edf-les-surprises",
+      "/home",
+      "/get-an-offer",
+      "/blog/heartbreak-into-art-behind-our-award-winning-campaign-for-payhawk",
+      "/blog/production-service-in-bulgaria",
+      "/blog/handplayed-joins-supercluster",
+      "/blog/once-upon-an-interactive-music-video-album",
+      "/blog/pale-blue-dot-passion-project-turned-into-a-star-e",
+      "/blog/the-manifest-ranks-handplayed-among-top-reviewed-video-production-companies-globally",
+      "/blog/fine-acts-speak-louder-than-words-6",
+      "/blog/spotlight-on-handplayeds-recent-international-recognitions",
+      "/blog/paypal-uks-summer-moments-in-bulgaria-case-study",
+      "/blog/a-walk-through-bulgaria-a-case-study",
+      "/blog/the-proposal-a-case-study",
+      "/blog/cake-news-a-case-study",
+      "/blog/handplayed-x-hug-or-handshake-meet-the-dops-0",
+      "/blog/handplayed-x-hug-or-handshake-meet-the-directors",
+      "/blog/once-upon-an-interactive-album",
+      "/blog/gdpr-compliance",
+      "/blog/tomislav-mihaylov-chocho-attention-to-detail-please",
+      "/blog/covinspiration-directors-choice",
+      "/blog/mirela-vasileva-the-kite-runner",
+      "/blog/milen-apostolov-music-is-the-highest-human-revelation",
+      "/blog/dimitris-georgiev",
+      "/blog/yordan-georgiev-move-heaven-and-earth",
+      "/blog/re-cap-of-this-years-fara2018",
+      "/blog/nikolay-kirkov-the-one-whose-eyes-light-up-talking-about-his-work",
+      "/blog/philippe-morozov-there-are-as-many-stories-to-tell-as-there-are-in-real-life",
+      "/blog/daniela-ivanova-garderob-style-comes-from-within",
+      "/blog/johana-trayanova-like-father-like-daughter",
+      "/blog/damian-dimitrov-camera-intuition",
+      "/blog/andrea-popova-follow-your-own-inner-compass"
+    ]
+  },
+  "offerSteps": {
+    "fields": [
+      {
+        "tag": "LABEL",
+        "cls": "w-checkbox switch-wrapper",
+        "id": "toggleTheme"
+      },
+      {
+        "tag": "INPUT",
+        "cls": "",
+        "id": "theme-switcher-2",
+        "name": "theme-switcher-2",
+        "type": "checkbox",
+        "text": ""
+      },
+      {
+        "tag": "INPUT",
+        "cls": "offer_input w-input",
+        "id": "Name-4",
+        "name": "Name",
+        "type": "text",
+        "placeholder": "Your name*",
+        "text": ""
+      },
+      {
+        "tag": "INPUT",
+        "cls": "offer_input w-input",
+        "id": "Company",
+        "name": "Company",
+        "type": "text",
+        "placeholder": "Company (Optional)",
+        "text": ""
+      },
+      {
+        "tag": "INPUT",
+        "cls": "offer_input w-input",
+        "id": "email",
+        "name": "email",
+        "type": "email",
+        "placeholder": "Email address*",
+        "text": ""
+      },
+      {
+        "tag": "INPUT",
+        "cls": "offer_input w-input",
+        "id": "phone_number-2",
+        "name": "phone_number",
+        "type": "tel",
+        "placeholder": "Phone number*",
+        "text": ""
+      },
+      {
+        "tag": "SELECT",
+        "cls": "offer__option w-select",
+        "id": "select-service",
+        "name": "Project-type"
+      },
+      {
+        "tag": "SELECT",
+        "cls": "offer__option w-select",
+        "id": "project-length",
+        "name": "Project-length"
+      },
+      {
+        "tag": "SELECT",
+        "cls": "offer__option w-select",
+        "id": "rights-duration",
+        "name": "Rights-duration"
+      },
+      {
+        "tag": "INPUT",
+        "cls": "offer_input w-input",
+        "id": "Deadline",
+        "name": "Deadline",
+        "type": "text",
+        "placeholder": "Deadline*",
+        "text": ""
+      },
+      {
+        "tag": "INPUT",
+        "cls": "offer_input w-input",
+        "id": "Shooting-locations-3",
+        "name": "Shooting-locations",
+        "type": "text",
+        "placeholder": "Shooting locations (Optional)",
+        "text": ""
+      },
+      {
+        "tag": "LABEL",
+        "cls": "w-checkbox offer_checkbox"
+      },
+      {
+        "tag": "INPUT",
+        "cls": "",
+        "id": "TV",
+        "name": "TV",
+        "type": "checkbox",
+        "text": ""
+      },
+      {
+        "tag": "LABEL",
+        "cls": "w-checkbox offer_checkbox"
+      },
+      {
+        "tag": "INPUT",
+        "cls": "",
+        "id": "Digital",
+        "name": "Digital",
+        "type": "checkbox",
+        "text": ""
+      },
+      {
+        "tag": "LABEL",
+        "cls": "w-checkbox offer_checkbox"
+      },
+      {
+        "tag": "INPUT",
+        "cls": "",
+        "id": "Cinema",
+        "name": "Cinema",
+        "type": "checkbox",
+        "text": ""
+      },
+      {
+        "tag": "TEXTAREA",
+        "cls": "offer_text-area w-input",
+        "id": "Any-other-place-you-ll-use-it",
+        "name": "Any-other-place-you-ll-use-it",
+        "placeholder": "Any other place you’ll use it?",
+        "text": ""
+      },
+      {
+        "tag": "LABEL",
+        "cls": "offer_checkbox is-radio w-radio"
+      },
+      {
+        "tag": "INPUT",
+        "cls": "",
+        "id": "yes",
+        "name": "script",
+        "type": "radio",
+        "text": ""
+      },
+      {
+        "tag": "LABEL",
+        "cls": "offer_checkbox is-radio w-radio"
+      },
+      {
+        "tag": "INPUT",
+        "cls": "",
+        "id": "no",
+        "name": "script",
+        "type": "radio",
+        "text": ""
+      },
+      {
+        "tag": "TEXTAREA",
+        "cls": "offer_text-area w-input",
+        "id": "Script---text-area",
+        "name": "Script---text-area",
+        "placeholder": "If you have a script, paste a link to it here.... ",
+        "text": ""
+      },
+      {
+        "tag": "SELECT",
+        "cls": "offer__option w-select",
+        "id": "director",
+        "name": "Director"
+      },
+      {
+        "tag": "TEXTAREA",
+        "cls": "offer_text-area w-input",
+        "id": "Idea",
+        "name": "Idea",
+        "placeholder": "Or any other important notes...",
+        "text": ""
+      },
+      {
+        "tag": "DIV",
+        "cls": "offer__buttons-wrapper is--last-step"
+      },
+      {
+        "tag": "INPUT",
+        "cls": "button is--humongus is--submit w-button",
+        "type": "submit",
+        "text": ""
+      },
+      {
+        "tag": "TEXTAREA",
+        "cls": "offer_text-area w-input",
+        "id": "How-did-you-learn-about-us",
+        "name": "How-did-you-learn-about-us",
+        "placeholder": "Social media, friends, other...",
+        "text": ""
+      },
+      {
+        "tag": "INPUT",
+        "cls": "offer_input w-input",
+        "id": "Name-5",
+        "name": "Name-5",
+        "type": "text",
+        "placeholder": "Your name*",
+        "text": ""
+      },
+      {
+        "tag": "INPUT",
+        "cls": "offer_input w-input",
+        "id": "Company-2",
+        "name": "Company-2",
+        "type": "text",
+        "placeholder": "Company (Optional)",
+        "text": ""
+      },
+      {
+        "tag": "INPUT",
+        "cls": "offer_input w-input",
+        "id": "email-2",
+        "name": "email-2",
+        "type": "email",
+        "placeholder": "Email address*",
+        "text": ""
+      },
+      {
+        "tag": "INPUT",
+        "cls": "offer_input w-input",
+        "id": "phone_number-3",
+        "name": "phone_number-3",
+        "type": "tel",
+        "placeholder": "Phone number*",
+        "text": ""
+      },
+      {
+        "tag": "SELECT",
+        "cls": "offer__option w-select",
+        "id": "select-service",
+        "name": "Project-type"
+      },
+      {
+        "tag": "SELECT",
+        "cls": "offer__option w-select",
+        "id": "project-length-2",
+        "name": "project-length-2"
+      },
+      {
+        "tag": "SELECT",
+        "cls": "offer__option w-select",
+        "id": "rights-duration-2",
+        "name": "rights-duration-2"
+      },
+      {
+        "tag": "INPUT",
+        "cls": "offer_input w-input",
+        "id": "Deadline-2",
+        "name": "Deadline-2",
+        "type": "text",
+        "placeholder": "Deadline*",
+        "text": ""
+      },
+      {
+        "tag": "INPUT",
+        "cls": "offer_input w-input",
+        "id": "Shooting-locations-4",
+        "name": "Shooting-locations-4",
+        "type": "text",
+        "placeholder": "Shooting locations (Optional)",
+        "text": ""
+      },
+      {
+        "tag": "LABEL",
+        "cls": "w-checkbox offer_checkbox"
+      },
+      {
+        "tag": "INPUT",
+        "cls": "",
+        "id": "TV-2",
+        "name": "TV-2",
+        "type": "checkbox",
+        "text": ""
+      },
+      {
+        "tag": "LABEL",
+        "cls": "w-checkbox offer_checkbox"
+      },
+      {
+        "tag": "INPUT",
+        "cls": "",
+        "id": "Digital-2",
+        "name": "Digital-2",
+        "type": "checkbox",
+        "text": ""
+      },
+      {
+        "tag": "LABEL",
+        "cls": "w-checkbox offer_checkbox"
+      },
+      {
+        "tag": "INPUT",
+        "cls": "",
+        "id": "Cinema-2",
+        "name": "Cinema-2",
+        "type": "checkbox",
+        "text": ""
+      },
+      {
+        "tag": "TEXTAREA",
+        "cls": "offer_text-area w-input",
+        "id": "Any-other-place-you-ll-use-it-2",
+        "name": "Any-other-place-you-ll-use-it-2",
+        "placeholder": "Any other place you’ll use it?",
+        "text": ""
+      },
+      {
+        "tag": "LABEL",
+        "cls": "offer_checkbox is-radio w-radio"
+      },
+      {
+        "tag": "INPUT",
+        "cls": "",
+        "id": "yes",
+        "name": "script",
+        "type": "radio",
+        "text": ""
+      },
+      {
+        "tag": "LABEL",
+        "cls": "offer_checkbox is-radio w-radio"
+      },
+      {
+        "tag": "INPUT",
+        "cls": "",
+        "id": "no",
+        "name": "script",
+        "type": "radio",
+        "text": ""
+      },
+      {
+        "tag": "TEXTAREA",
+        "cls": "offer_text-area w-input",
+        "id": "Link-2",
+        "name": "Link-2",
+        "placeholder": "If you have a script, paste a link to it here.... ",
+        "text": ""
+      },
+      {
+        "tag": "SELECT",
+        "cls": "offer__option w-select",
+        "id": "director-2",
+        "name": "director-2"
+      },
+      {
+        "tag": "TEXTAREA",
+        "cls": "offer_text-area w-input",
+        "id": "Idea-2",
+        "name": "Idea-2",
+        "placeholder": "Any other place you’ll use it (Videos, music, vibe - or whatever you think will give us a better idea of wht you need)",
+        "text": ""
+      },
+      {
+        "tag": "DIV",
+        "cls": "offer__buttons-wrapper is--last-step"
+      },
+      {
+        "tag": "INPUT",
+        "cls": "button is--humongus is--submit w-button",
+        "type": "submit",
+        "text": ""
+      },
+      {
+        "tag": "TEXTAREA",
+        "cls": "offer_text-area w-input",
+        "id": "How-did-you-learn-about-us-2",
+        "name": "How-did-you-learn-about-us-2",
+        "placeholder": "Social media, friends, other...",
+        "text": ""
+      },
+      {
+        "tag": "INPUT",
+        "cls": "button large w-button",
+        "type": "submit",
+        "text": ""
+      }
+    ]
+  }
+}

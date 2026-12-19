@@ -1,0 +1,130 @@
+@font-face {
+  font-family: 'Satoshi';
+  src: url('/fonts/satoshi-300.woff2') format('woff2');
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Satoshi';
+  src: url('/fonts/satoshi-400.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Satoshi';
+  src: url('/fonts/satoshi-500.woff2') format('woff2');
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Satoshi';
+  src: url('/fonts/satoshi-700.woff2') format('woff2');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Cormorant';
+  src: url('/fonts/cormorant-300-latin.woff2') format('woff2');
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+20AC, U+2122;
+}
+
+@font-face {
+  font-family: 'Cormorant';
+  src: url('/fonts/cormorant-300-latin-ext.woff2') format('woff2');
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+1E00-1E9F;
+}
+
+@font-face {
+  font-family: 'Cormorant';
+  src: url('/fonts/cormorant-400-latin.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+20AC, U+2122;
+}
+
+@font-face {
+  font-family: 'Cormorant';
+  src: url('/fonts/cormorant-400-latin-ext.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+1E00-1E9F;
+}
+
+.font-serif {
+  font-family: var(--font-serif);
+  font-weight: 300;
+}
+
+.editorial-h1 {
+  font-family: var(--font-serif);
+  font-size: 5.5em;
+  line-height: 1;
+  font-weight: 300;
+  letter-spacing: -0.015em;
+  margin: 0;
+}
+
+.hero-slide-title {
+  font-family: var(--font-serif);
+  font-size: 5em;
+  line-height: 1.1;
+  font-weight: 300;
+  margin: 0;
+}
+
+.hero-category {
+  font-family: var(--font-sans);
+  font-size: 0.88em;
+  line-height: 1.4;
+  letter-spacing: 0.5em;
+  text-transform: uppercase;
+  font-weight: 400;
+}
+
+.p-body {
+  font-family: var(--font-sans);
+  font-size: 1em;
+  line-height: 1.6;
+  font-weight: 400;
+  margin: 0;
+}
+
+.p-small {
+  font-family: var(--font-sans);
+  font-size: 0.88em;
+  line-height: 1.4;
+  font-weight: 400;
+}
+
+@media screen and (max-width: 991px) {
+  .editorial-h1 {
+    font-size: 72px;
+  }
+}
+
+@media screen and (max-width: 767px) {
+  .editorial-h1 {
+    font-size: 54px;
+  }
+
+  .hero-slide-title {
+    font-size: 56px;
+    line-height: 61.6px;
+  }
+}

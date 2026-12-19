@@ -1,0 +1,129 @@
+.pill {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 38px;
+  padding: 0 20px;
+  border-radius: 100px;
+  white-space: nowrap;
+  font-family: var(--font-sans);
+  font-size: 15px;
+  font-weight: 500;
+  line-height: 1.2;
+  transition:
+    background-color 0.3s ease,
+    border-color 0.3s ease,
+    color 0.3s ease,
+    transform 0.3s ease;
+  cursor: pointer;
+
+  &:disabled {
+    opacity: 0.45;
+    cursor: not-allowed;
+  }
+}
+
+.outlineNav {
+  min-height: 38px;
+  padding: 0 20px;
+  border: 1px solid currentColor;
+  background: transparent;
+
+  &:hover {
+    background-color: rgba(128, 128, 128, 0.14);
+  }
+}
+
+.outlineTheme {
+  border: 1px solid var(--border-subtle);
+  color: var(--ink-primary);
+  background: transparent;
+
+  &:hover {
+    border-color: var(--ink-primary);
+    background-color: rgba(36, 36, 36, 0.06);
+  }
+}
+
+:global(#content.dark-mode) .outlineTheme:hover {
+  background-color: rgba(255, 255, 255, 0.08);
+}
+
+.glassLight {
+  border: 1px solid rgba(255, 255, 255, 0.42);
+  background-color: rgba(255, 255, 255, 0.12);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  color: #ffffff;
+
+  &:hover {
+    background-color: rgba(255, 255, 255, 0.24);
+    border-color: rgba(255, 255, 255, 0.72);
+  }
+}
+
+.solidAccent {
+  background-color: var(--ink-primary);
+  color: var(--surface);
+  border: 1px solid var(--ink-primary);
+
+  &:hover {
+    opacity: 0.88;
+  }
+}
+
+.innerContent {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.textSlot {
+  position: relative;
+  display: inline-flex;
+  flex-direction: column;
+  height: 1.25em;
+  overflow: hidden;
+}
+
+.textPrimary,
+.textClone {
+  display: block;
+  height: 1.25em;
+  line-height: 1.25em;
+  transition: transform 0.38s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.textClone {
+  position: relative;
+}
+
+.pill:hover .textPrimary,
+.pill:hover .textClone,
+.pill:focus-visible .textPrimary,
+.pill:focus-visible .textClone {
+  transform: translateY(-100%);
+}
+
+.dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 100%;
+  background-color: currentColor;
+  flex-shrink: 0;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .textPrimary,
+  .textClone {
+    transition: none;
+  }
+
+  .pill:hover .textPrimary,
+  .pill:hover .textClone,
+  .pill:focus-visible .textPrimary,
+  .pill:focus-visible .textClone {
+    transform: none;
+  }
+}

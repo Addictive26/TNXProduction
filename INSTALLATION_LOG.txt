@@ -1,0 +1,24 @@
+[2026-12-17 10:46:30] Audit started on Windows 10.0.26300.0 (AMD64), PS 5.1.26100.10248, Antigravity App 1.3.5 / CLI 44.9.1 / LS hub-2.41.1
+[2026-12-17 10:50:15] Diagnosed blockers: ~/.gemini/config/mcp_config.json = 0 bytes; ffmpeg/ffprobe missing; C:\Program Files\nodejs\node.exe = v20.17.0 (fails chrome-devtools-mcp@1.16.0 and lighthouse@13.9.0)
+[2026-12-17 10:53:32] Backed up config.json and mcp_config.json to C:\Users\user\.gemini\config\backups\20261217-105332
+[2026-12-17 10:53:51] winget Gyan.FFmpeg portable install hit local WinGet copy_file Access Denied error; switched to direct SHA256-verified official Gyan.FFmpeg 9.1 archive install
+[2026-12-17 10:57:19] Installed official Node.js v26.15.0 LTS (SHA256 verified: 879421a4c4fc4c77a55c8e12ac1e1dadb3c4d4a52292d89d86a853468ba97f53) to C:\Users\user\AppData\Local\Programs\nodejs
+[2026-12-17 10:57:59] Installed official FFmpeg 9.1 (SHA256 verified: f9a83be8f97b8989a223a15e4af234accd0842bacf7c126af5a3aae759785e48) to C:\Users\user\AppData\Local\Programs\ffmpeg\bin and updated User PATH
+[2026-12-17 10:58:50] Installed chrome-devtools-mcp@1.16.0 and @playwright/mcp@0.0.87 into C:\Users\user\AppData\Local\Programs\antigravity-mcp
+[2026-12-17 10:59:20] Verified stdio JSON-RPC initialize + tools/list on chrome-devtools (37 tools) and playwright (25 tools); wrote validated ~/.gemini/config/mcp_config.json
+[2026-12-17 10:59:25] Invoked Language Server RefreshMcpServers + GetMcpServerStates -> both chrome-devtools and playwright reported MCP_SERVER_STATUS_READY
+[2026-12-17 11:01:10] Installed official skills into ~/.gemini/config/skills/: greensock/gsap-skills (8 skills, MIT), CloudAI-X/threejs-skills (13 skills, MIT), ChromeDevTools/chrome-devtools-mcp (4 skills, BSD-3-Clause)
+[2026-12-17 11:01:50] Authored 9 non-overlapping skills in ~/.gemini/config/skills/: creative-frontend-patterns, visual-regression-testing, browser-automation, motion-design, responsive-design, webgl-creative-effects, video-optimization, performance-engineering, accessibility-testing
+[2026-12-17 11:02:30] Refactored 12 oversized threejs-* SKILL.md files into references/ (all <24KB and <500 lines) and added TextPlugin to gsap-plugins; validated all 38 user skills (54 total in LS GetAllSkills, ~4015 tokens / 20000 budget)
+[2026-12-17 11:04:00] Created isolated verification project d:\TNXProduction\Antigravity-Environment-Verification and installed 25 npm packages cleanly without --force/--legacy-peer-deps
+[2026-12-17 11:06:15] Generated responsive WebP images, WebVTT captions, sample video; fixed optimize-video.ps1 PowerShell single-element array splat & -update 1 flag; transcoded H.264/VP9/AV1 + poster
+[2026-12-17 11:08:30] Initial test pass detected: (1) ScrollTrigger opacity:0.2 offscreen contrast issue, (2) WebGLStage container.innerHTML React DOM unmount crash, (3) audit-responsive.mjs .skip-link false positive, (4) /favicon.ico 404
+[2026-12-17 11:10:00] Applied fixes, code-split WebGLStage via React.lazy, rebuilt app, and verified clean pass via Playwright E2E (2/2), Lighthouse 13.9.0 (Perf 85 / A11y 100 / BP 100 / SEO 92), 9/9 viewports, motion capture, and mcp-verifier subagent (0 console errors)
+[2026-12-17 11:16:30] Fixed visual-regression.mjs pixelmatch v7 ESM default interop bug and verified fault-injection + restore passes for visual regression (masked .webgl-stage) and axe-core accessibility
+[2026-12-17 11:17:46] Verified all 7 PowerShell maintenance scripts in d:\TNXProduction\Antigravity-Maintenance-Scripts\ and backup snapshot 20261217-111655_verified
+
+[2026-12-17 11:19:05] Resumed session check: Check-AntigravityEnvironment.ps1 (11/11 PASS), Test-AntigravityMCP.ps1 (PASS, 37 chrome-devtools / 25 playwright tools READY), Validate-AntigravitySkills.ps1 (38 user skills, 54 total in LS GetAllSkills)
+[2026-12-17 11:20:30] Diagnosed & fixed missing node_modules\.bin\tsc.cmd via npm rebuild typescript; Antigravity-Environment-Verification build passed in 430ms
+[2026-12-17 11:23:10] Directly invoked Chrome DevTools MCP (12 tools, LCP 246ms, CLS 0.00, 0 console errors) and Playwright MCP (11 tools, mobile 390x844 overflowX=false, 0 console errors) from top-level call_mcp_tool
+[2026-12-17 11:24:45] Fixed measure-motion.mjs rAF start anchor & settlement scan; verified E2E (2/2), browser-verify, audit-responsive (9/9), a11y-audit (0 violations), perf-audit (Lighthouse 13.9.0 Perf 79/A11y 100/BP 100/SEO 92), and run-fault-tests (VR + a11y fault/restore PASS)
+[2026-12-17 11:25:47] Executed optimize-video.ps1 pipeline (SSIM 0.994638) and all remaining maintenance scripts (Repair -CheckOnly, Update -CheckOnly, Backup resumed_verified, Restore -List & -CheckOnly) with exit code 0

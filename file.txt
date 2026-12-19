@@ -1,0 +1,54 @@
+====================================================================
+TNX PRODUCTION — ONE-COPY STARTUP COMMANDS (WINDOWS POWERSHELL 5.1)
+====================================================================
+Project Directory : d:\TNXProduction
+Verified Node.js  : %LOCALAPPDATA%\Programs\nodejs (v26.15.0)
+App URL           : http://127.0.0.1:3000
+
+
+--------------------------------------------------------------------
+1. ONE-COPY START APPLICATION (RECOMMENDED — PRODUCTION MODE)
+   Copy this entire line, paste into PowerShell, and press Enter:
+--------------------------------------------------------------------
+Set-Location "d:\TNXProduction"; $env:Path = "$env:LOCALAPPDATA\Programs\nodejs;$env:Path"; if (-not (Test-Path "node_modules")) { npm install }; if (-not (Test-Path ".next\BUILD_ID")) { npm run build }; $null = Start-Job { for ($i = 0; $i -lt 45; $i++) { try { if ((Invoke-WebRequest "http://127.0.0.1:3000/home" -UseBasicParsing -TimeoutSec 1).StatusCode -eq 200) { Start-Process "http://127.0.0.1:3000/home"; break } } catch {}; Start-Sleep -Milliseconds 400 } }; npm run start
+
+
+--------------------------------------------------------------------
+2. ONE-COPY START APPLICATION (DEVELOPMENT / HOT-RELOAD MODE)
+   Copy this entire line, paste into PowerShell, and press Enter:
+--------------------------------------------------------------------
+Set-Location "d:\TNXProduction"; $env:Path = "$env:LOCALAPPDATA\Programs\nodejs;$env:Path"; if (-not (Test-Path "node_modules")) { npm install }; $null = Start-Job { for ($i = 0; $i -lt 90; $i++) { try { if ((Invoke-WebRequest "http://127.0.0.1:3000/home" -UseBasicParsing -TimeoutSec 1).StatusCode -eq 200) { Start-Process "http://127.0.0.1:3000/home"; break } } catch {}; Start-Sleep -Milliseconds 500 } }; npm run dev
+
+
+--------------------------------------------------------------------
+3. ONE-COPY REBUILD & START (AFTER EDITING CODE)
+--------------------------------------------------------------------
+Set-Location "d:\TNXProduction"; $env:Path = "$env:LOCALAPPDATA\Programs\nodejs;$env:Path"; npm run typecheck; if ($LASTEXITCODE -eq 0) { npm run build }; if ($LASTEXITCODE -eq 0) { $null = Start-Job { for ($i = 0; $i -lt 45; $i++) { try { if ((Invoke-WebRequest "http://127.0.0.1:3000/home" -UseBasicParsing -TimeoutSec 1).StatusCode -eq 200) { Start-Process "http://127.0.0.1:3000/home"; break } } catch {}; Start-Sleep -Milliseconds 400 } }; npm run start }
+
+
+--------------------------------------------------------------------
+4. STOP THE RUNNING SERVER
+--------------------------------------------------------------------
+Press Ctrl + C in the PowerShell window where the server is running.
+Or run this one-liner in PowerShell to stop port 3000:
+
+Get-NetTCPConnection -LocalPort 3000 -ErrorAction SilentlyContinue | Where-Object { $_.OwningProcess -gt 0 } | Select-Object -ExpandProperty OwningProcess -Unique | ForEach-Object { Stop-Process -Id $_ -Force }
+
+
+--------------------------------------------------------------------
+5. APPLICATION ROUTES
+--------------------------------------------------------------------
+Home (Hero Carousel)  : http://127.0.0.1:3000/home
+Work (Dial + Filters) : http://127.0.0.1:3000/work
+Services (Folder Tabs): http://127.0.0.1:3000/our-services
+About (TNX Team)      : http://127.0.0.1:3000/about
+Get an Offer (Wizard) : http://127.0.0.1:3000/get-an-offer
+Blog & Case Studies   : http://127.0.0.1:3000/blog-page
+Admin Studio (CMS)    : http://127.0.0.1:3000/admin
+Legacy Preset Preview : http://127.0.0.1:3000/home?preset=handplayed
+
+
+--------------------------------------------------------------------
+6. VERIFY BUILD & TESTS (OPTIONAL)
+--------------------------------------------------------------------
+Set-Location "d:\TNXProduction"; $env:Path = "$env:LOCALAPPDATA\Programs\nodejs;$env:Path"; npm run typecheck; npm run test:e2e

@@ -1,0 +1,1127 @@
+{
+  "generatedAt": "2026-12-17T11:20:30.027Z",
+  "totalChecks": 112,
+  "overflowFailures": 0,
+  "results": [
+    {
+      "viewport": "320x568",
+      "label": "SE portrait",
+      "route": "/home",
+      "scrollWidth": 320,
+      "clientWidth": 320,
+      "overflowX": false,
+      "headerHeight": 62,
+      "h1VisibleWidth": 304
+    },
+    {
+      "viewport": "320x568",
+      "label": "SE portrait",
+      "route": "/work",
+      "scrollWidth": 320,
+      "clientWidth": 320,
+      "overflowX": false,
+      "headerHeight": 62,
+      "h1VisibleWidth": 288
+    },
+    {
+      "viewport": "320x568",
+      "label": "SE portrait",
+      "route": "/our-services",
+      "scrollWidth": 320,
+      "clientWidth": 320,
+      "overflowX": false,
+      "headerHeight": 62,
+      "h1VisibleWidth": 0
+    },
+    {
+      "viewport": "320x568",
+      "label": "SE portrait",
+      "route": "/about",
+      "scrollWidth": 320,
+      "clientWidth": 320,
+      "overflowX": false,
+      "headerHeight": 62,
+      "h1VisibleWidth": 294
+    },
+    {
+      "viewport": "320x568",
+      "label": "SE portrait",
+      "route": "/blog-page",
+      "scrollWidth": 320,
+      "clientWidth": 320,
+      "overflowX": false,
+      "headerHeight": 62,
+      "h1VisibleWidth": 241
+    },
+    {
+      "viewport": "320x568",
+      "label": "SE portrait",
+      "route": "/get-an-offer",
+      "scrollWidth": 320,
+      "clientWidth": 320,
+      "overflowX": false,
+      "headerHeight": 62,
+      "h1VisibleWidth": 0
+    },
+    {
+      "viewport": "320x568",
+      "label": "SE portrait",
+      "route": "/projects/edf-les-surprises",
+      "scrollWidth": 320,
+      "clientWidth": 320,
+      "overflowX": false,
+      "headerHeight": 62,
+      "h1VisibleWidth": 258
+    },
+    {
+      "viewport": "360x800",
+      "label": "Android compact",
+      "route": "/home",
+      "scrollWidth": 360,
+      "clientWidth": 360,
+      "overflowX": false,
+      "headerHeight": 62,
+      "h1VisibleWidth": 304
+    },
+    {
+      "viewport": "360x800",
+      "label": "Android compact",
+      "route": "/work",
+      "scrollWidth": 360,
+      "clientWidth": 360,
+      "overflowX": false,
+      "headerHeight": 62,
+      "h1VisibleWidth": 328
+    },
+    {
+      "viewport": "360x800",
+      "label": "Android compact",
+      "route": "/our-services",
+      "scrollWidth": 360,
+      "clientWidth": 360,
+      "overflowX": false,
+      "headerHeight": 62,
+      "h1VisibleWidth": 0
+    },
+    {
+      "viewport": "360x800",
+      "label": "Android compact",
+      "route": "/about",
+      "scrollWidth": 360,
+      "clientWidth": 360,
+      "overflowX": false,
+      "headerHeight": 62,
+      "h1VisibleWidth": 294
+    },
+    {
+      "viewport": "360x800",
+      "label": "Android compact",
+      "route": "/blog-page",
+      "scrollWidth": 360,
+      "clientWidth": 360,
+      "overflowX": false,
+      "headerHeight": 62,
+      "h1VisibleWidth": 241
+    },
+    {
+      "viewport": "360x800",
+      "label": "Android compact",
+      "route": "/get-an-offer",
+      "scrollWidth": 360,
+      "clientWidth": 360,
+      "overflowX": false,
+      "headerHeight": 62,
+      "h1VisibleWidth": 0
+    },
+    {
+      "viewport": "360x800",
+      "label": "Android compact",
+      "route": "/projects/edf-les-surprises",
+      "scrollWidth": 360,
+      "clientWidth": 360,
+      "overflowX": false,
+      "headerHeight": 62,
+      "h1VisibleWidth": 263
+    },
+    {
+      "viewport": "375x812",
+      "label": "iPhone mini",
+      "route": "/home",
+      "scrollWidth": 375,
+      "clientWidth": 375,
+      "overflowX": false,
+      "headerHeight": 62,
+      "h1VisibleWidth": 304
+    },
+    {
+      "viewport": "375x812",
+      "label": "iPhone mini",
+      "route": "/work",
+      "scrollWidth": 375,
+      "clientWidth": 375,
+      "overflowX": false,
+      "headerHeight": 62,
+      "h1VisibleWidth": 343
+    },
+    {
+      "viewport": "375x812",
+      "label": "iPhone mini",
+      "route": "/our-services",
+      "scrollWidth": 375,
+      "clientWidth": 375,
+      "overflowX": false,
+      "headerHeight": 62,
+      "h1VisibleWidth": 0
+    },
+    {
+      "viewport": "375x812",
+      "label": "iPhone mini",
+      "route": "/about",
+      "scrollWidth": 375,
+      "clientWidth": 375,
+      "overflowX": false,
+      "headerHeight": 62,
+      "h1VisibleWidth": 295
+    },
+    {
+      "viewport": "375x812",
+      "label": "iPhone mini",
+      "route": "/blog-page",
+      "scrollWidth": 375,
+      "clientWidth": 375,
+      "overflowX": false,
+      "headerHeight": 62,
+      "h1VisibleWidth": 241
+    },
+    {
+      "viewport": "375x812",
+      "label": "iPhone mini",
+      "route": "/get-an-offer",
+      "scrollWidth": 375,
+      "clientWidth": 375,
+      "overflowX": false,
+      "headerHeight": 62,
+      "h1VisibleWidth": 0
+    },
+    {
+      "viewport": "375x812",
+      "label": "iPhone mini",
+      "route": "/projects/edf-les-surprises",
+      "scrollWidth": 375,
+      "clientWidth": 375,
+      "overflowX": false,
+      "headerHeight": 62,
+      "h1VisibleWidth": 263
+    },
+    {
+      "viewport": "390x844",
+      "label": "iPhone standard",
+      "route": "/home",
+      "scrollWidth": 390,
+      "clientWidth": 390,
+      "overflowX": false,
+      "headerHeight": 62,
+      "h1VisibleWidth": 304
+    },
+    {
+      "viewport": "390x844",
+      "label": "iPhone standard",
+      "route": "/work",
+      "scrollWidth": 390,
+      "clientWidth": 390,
+      "overflowX": false,
+      "headerHeight": 62,
+      "h1VisibleWidth": 358
+    },
+    {
+      "viewport": "390x844",
+      "label": "iPhone standard",
+      "route": "/our-services",
+      "scrollWidth": 390,
+      "clientWidth": 390,
+      "overflowX": false,
+      "headerHeight": 62,
+      "h1VisibleWidth": 0
+    },
+    {
+      "viewport": "390x844",
+      "label": "iPhone standard",
+      "route": "/about",
+      "scrollWidth": 390,
+      "clientWidth": 390,
+      "overflowX": false,
+      "headerHeight": 62,
+      "h1VisibleWidth": 310
+    },
+    {
+      "viewport": "390x844",
+      "label": "iPhone standard",
+      "route": "/blog-page",
+      "scrollWidth": 390,
+      "clientWidth": 390,
+      "overflowX": false,
+      "headerHeight": 62,
+      "h1VisibleWidth": 241
+    },
+    {
+      "viewport": "390x844",
+      "label": "iPhone standard",
+      "route": "/get-an-offer",
+      "scrollWidth": 390,
+      "clientWidth": 390,
+      "overflowX": false,
+      "headerHeight": 62,
+      "h1VisibleWidth": 0
+    },
+    {
+      "viewport": "390x844",
+      "label": "iPhone standard",
+      "route": "/projects/edf-les-surprises",
+      "scrollWidth": 390,
+      "clientWidth": 390,
+      "overflowX": false,
+      "headerHeight": 62,
+      "h1VisibleWidth": 263
+    },
+    {
+      "viewport": "414x896",
+      "label": "iPhone Plus",
+      "route": "/home",
+      "scrollWidth": 414,
+      "clientWidth": 414,
+      "overflowX": false,
+      "headerHeight": 62,
+      "h1VisibleWidth": 304
+    },
+    {
+      "viewport": "414x896",
+      "label": "iPhone Plus",
+      "route": "/work",
+      "scrollWidth": 414,
+      "clientWidth": 414,
+      "overflowX": false,
+      "headerHeight": 62,
+      "h1VisibleWidth": 362
+    },
+    {
+      "viewport": "414x896",
+      "label": "iPhone Plus",
+      "route": "/our-services",
+      "scrollWidth": 414,
+      "clientWidth": 414,
+      "overflowX": false,
+      "headerHeight": 62,
+      "h1VisibleWidth": 0
+    },
+    {
+      "viewport": "414x896",
+      "label": "iPhone Plus",
+      "route": "/about",
+      "scrollWidth": 414,
+      "clientWidth": 414,
+      "overflowX": false,
+      "headerHeight": 62,
+      "h1VisibleWidth": 334
+    },
+    {
+      "viewport": "414x896",
+      "label": "iPhone Plus",
+      "route": "/blog-page",
+      "scrollWidth": 414,
+      "clientWidth": 414,
+      "overflowX": false,
+      "headerHeight": 62,
+      "h1VisibleWidth": 241
+    },
+    {
+      "viewport": "414x896",
+      "label": "iPhone Plus",
+      "route": "/get-an-offer",
+      "scrollWidth": 414,
+      "clientWidth": 414,
+      "overflowX": false,
+      "headerHeight": 62,
+      "h1VisibleWidth": 0
+    },
+    {
+      "viewport": "414x896",
+      "label": "iPhone Plus",
+      "route": "/projects/edf-les-surprises",
+      "scrollWidth": 414,
+      "clientWidth": 414,
+      "overflowX": false,
+      "headerHeight": 62,
+      "h1VisibleWidth": 263
+    },
+    {
+      "viewport": "430x932",
+      "label": "iPhone Pro Max",
+      "route": "/home",
+      "scrollWidth": 430,
+      "clientWidth": 430,
+      "overflowX": false,
+      "headerHeight": 62,
+      "h1VisibleWidth": 304
+    },
+    {
+      "viewport": "430x932",
+      "label": "iPhone Pro Max",
+      "route": "/work",
+      "scrollWidth": 430,
+      "clientWidth": 430,
+      "overflowX": false,
+      "headerHeight": 62,
+      "h1VisibleWidth": 362
+    },
+    {
+      "viewport": "430x932",
+      "label": "iPhone Pro Max",
+      "route": "/our-services",
+      "scrollWidth": 430,
+      "clientWidth": 430,
+      "overflowX": false,
+      "headerHeight": 62,
+      "h1VisibleWidth": 0
+    },
+    {
+      "viewport": "430x932",
+      "label": "iPhone Pro Max",
+      "route": "/about",
+      "scrollWidth": 430,
+      "clientWidth": 430,
+      "overflowX": false,
+      "headerHeight": 62,
+      "h1VisibleWidth": 350
+    },
+    {
+      "viewport": "430x932",
+      "label": "iPhone Pro Max",
+      "route": "/blog-page",
+      "scrollWidth": 430,
+      "clientWidth": 430,
+      "overflowX": false,
+      "headerHeight": 62,
+      "h1VisibleWidth": 241
+    },
+    {
+      "viewport": "430x932",
+      "label": "iPhone Pro Max",
+      "route": "/get-an-offer",
+      "scrollWidth": 430,
+      "clientWidth": 430,
+      "overflowX": false,
+      "headerHeight": 62,
+      "h1VisibleWidth": 0
+    },
+    {
+      "viewport": "430x932",
+      "label": "iPhone Pro Max",
+      "route": "/projects/edf-les-surprises",
+      "scrollWidth": 430,
+      "clientWidth": 430,
+      "overflowX": false,
+      "headerHeight": 62,
+      "h1VisibleWidth": 263
+    },
+    {
+      "viewport": "768x1024",
+      "label": "Tablet portrait",
+      "route": "/home",
+      "scrollWidth": 768,
+      "clientWidth": 768,
+      "overflowX": false,
+      "headerHeight": 64,
+      "h1VisibleWidth": 405
+    },
+    {
+      "viewport": "768x1024",
+      "label": "Tablet portrait",
+      "route": "/work",
+      "scrollWidth": 768,
+      "clientWidth": 768,
+      "overflowX": false,
+      "headerHeight": 64,
+      "h1VisibleWidth": 482
+    },
+    {
+      "viewport": "768x1024",
+      "label": "Tablet portrait",
+      "route": "/our-services",
+      "scrollWidth": 768,
+      "clientWidth": 768,
+      "overflowX": false,
+      "headerHeight": 64,
+      "h1VisibleWidth": 0
+    },
+    {
+      "viewport": "768x1024",
+      "label": "Tablet portrait",
+      "route": "/about",
+      "scrollWidth": 768,
+      "clientWidth": 768,
+      "overflowX": false,
+      "headerHeight": 64,
+      "h1VisibleWidth": 688
+    },
+    {
+      "viewport": "768x1024",
+      "label": "Tablet portrait",
+      "route": "/blog-page",
+      "scrollWidth": 768,
+      "clientWidth": 768,
+      "overflowX": false,
+      "headerHeight": 64,
+      "h1VisibleWidth": 241
+    },
+    {
+      "viewport": "768x1024",
+      "label": "Tablet portrait",
+      "route": "/get-an-offer",
+      "scrollWidth": 768,
+      "clientWidth": 768,
+      "overflowX": false,
+      "headerHeight": 64,
+      "h1VisibleWidth": 219
+    },
+    {
+      "viewport": "768x1024",
+      "label": "Tablet portrait",
+      "route": "/projects/edf-les-surprises",
+      "scrollWidth": 768,
+      "clientWidth": 768,
+      "overflowX": false,
+      "headerHeight": 64,
+      "h1VisibleWidth": 351
+    },
+    {
+      "viewport": "820x1180",
+      "label": "Tablet air portrait",
+      "route": "/home",
+      "scrollWidth": 820,
+      "clientWidth": 820,
+      "overflowX": false,
+      "headerHeight": 64,
+      "h1VisibleWidth": 405
+    },
+    {
+      "viewport": "820x1180",
+      "label": "Tablet air portrait",
+      "route": "/work",
+      "scrollWidth": 820,
+      "clientWidth": 820,
+      "overflowX": false,
+      "headerHeight": 64,
+      "h1VisibleWidth": 482
+    },
+    {
+      "viewport": "820x1180",
+      "label": "Tablet air portrait",
+      "route": "/our-services",
+      "scrollWidth": 820,
+      "clientWidth": 820,
+      "overflowX": false,
+      "headerHeight": 64,
+      "h1VisibleWidth": 0
+    },
+    {
+      "viewport": "820x1180",
+      "label": "Tablet air portrait",
+      "route": "/about",
+      "scrollWidth": 820,
+      "clientWidth": 820,
+      "overflowX": false,
+      "headerHeight": 64,
+      "h1VisibleWidth": 740
+    },
+    {
+      "viewport": "820x1180",
+      "label": "Tablet air portrait",
+      "route": "/blog-page",
+      "scrollWidth": 820,
+      "clientWidth": 820,
+      "overflowX": false,
+      "headerHeight": 64,
+      "h1VisibleWidth": 241
+    },
+    {
+      "viewport": "820x1180",
+      "label": "Tablet air portrait",
+      "route": "/get-an-offer",
+      "scrollWidth": 820,
+      "clientWidth": 820,
+      "overflowX": false,
+      "headerHeight": 64,
+      "h1VisibleWidth": 219
+    },
+    {
+      "viewport": "820x1180",
+      "label": "Tablet air portrait",
+      "route": "/projects/edf-les-surprises",
+      "scrollWidth": 820,
+      "clientWidth": 820,
+      "overflowX": false,
+      "headerHeight": 64,
+      "h1VisibleWidth": 351
+    },
+    {
+      "viewport": "1024x768",
+      "label": "Tablet landscape",
+      "route": "/home",
+      "scrollWidth": 1024,
+      "clientWidth": 1024,
+      "overflowX": false,
+      "headerHeight": 64,
+      "h1VisibleWidth": 352
+    },
+    {
+      "viewport": "1024x768",
+      "label": "Tablet landscape",
+      "route": "/work",
+      "scrollWidth": 1024,
+      "clientWidth": 1024,
+      "overflowX": false,
+      "headerHeight": 64,
+      "h1VisibleWidth": 419
+    },
+    {
+      "viewport": "1024x768",
+      "label": "Tablet landscape",
+      "route": "/our-services",
+      "scrollWidth": 1024,
+      "clientWidth": 1024,
+      "overflowX": false,
+      "headerHeight": 64,
+      "h1VisibleWidth": 928
+    },
+    {
+      "viewport": "1024x768",
+      "label": "Tablet landscape",
+      "route": "/about",
+      "scrollWidth": 1024,
+      "clientWidth": 1024,
+      "overflowX": false,
+      "headerHeight": 64,
+      "h1VisibleWidth": 794
+    },
+    {
+      "viewport": "1024x768",
+      "label": "Tablet landscape",
+      "route": "/blog-page",
+      "scrollWidth": 1024,
+      "clientWidth": 1024,
+      "overflowX": false,
+      "headerHeight": 64,
+      "h1VisibleWidth": 242
+    },
+    {
+      "viewport": "1024x768",
+      "label": "Tablet landscape",
+      "route": "/get-an-offer",
+      "scrollWidth": 1024,
+      "clientWidth": 1024,
+      "overflowX": false,
+      "headerHeight": 64,
+      "h1VisibleWidth": 234
+    },
+    {
+      "viewport": "1024x768",
+      "label": "Tablet landscape",
+      "route": "/projects/edf-les-surprises",
+      "scrollWidth": 1024,
+      "clientWidth": 1024,
+      "overflowX": false,
+      "headerHeight": 64,
+      "h1VisibleWidth": 305
+    },
+    {
+      "viewport": "1280x800",
+      "label": "Laptop 13\"",
+      "route": "/home",
+      "scrollWidth": 1280,
+      "clientWidth": 1280,
+      "overflowX": false,
+      "headerHeight": 64,
+      "h1VisibleWidth": 440
+    },
+    {
+      "viewport": "1280x800",
+      "label": "Laptop 13\"",
+      "route": "/work",
+      "scrollWidth": 1280,
+      "clientWidth": 1280,
+      "overflowX": false,
+      "headerHeight": 64,
+      "h1VisibleWidth": 524
+    },
+    {
+      "viewport": "1280x800",
+      "label": "Laptop 13\"",
+      "route": "/our-services",
+      "scrollWidth": 1280,
+      "clientWidth": 1280,
+      "overflowX": false,
+      "headerHeight": 64,
+      "h1VisibleWidth": 1184
+    },
+    {
+      "viewport": "1280x800",
+      "label": "Laptop 13\"",
+      "route": "/about",
+      "scrollWidth": 1280,
+      "clientWidth": 1280,
+      "overflowX": false,
+      "headerHeight": 64,
+      "h1VisibleWidth": 992
+    },
+    {
+      "viewport": "1280x800",
+      "label": "Laptop 13\"",
+      "route": "/blog-page",
+      "scrollWidth": 1280,
+      "clientWidth": 1280,
+      "overflowX": false,
+      "headerHeight": 64,
+      "h1VisibleWidth": 302
+    },
+    {
+      "viewport": "1280x800",
+      "label": "Laptop 13\"",
+      "route": "/get-an-offer",
+      "scrollWidth": 1280,
+      "clientWidth": 1280,
+      "overflowX": false,
+      "headerHeight": 64,
+      "h1VisibleWidth": 293
+    },
+    {
+      "viewport": "1280x800",
+      "label": "Laptop 13\"",
+      "route": "/projects/edf-les-surprises",
+      "scrollWidth": 1280,
+      "clientWidth": 1280,
+      "overflowX": false,
+      "headerHeight": 64,
+      "h1VisibleWidth": 381
+    },
+    {
+      "viewport": "1366x768",
+      "label": "Laptop HD",
+      "route": "/home",
+      "scrollWidth": 1366,
+      "clientWidth": 1366,
+      "overflowX": false,
+      "headerHeight": 64,
+      "h1VisibleWidth": 470
+    },
+    {
+      "viewport": "1366x768",
+      "label": "Laptop HD",
+      "route": "/work",
+      "scrollWidth": 1366,
+      "clientWidth": 1366,
+      "overflowX": false,
+      "headerHeight": 64,
+      "h1VisibleWidth": 559
+    },
+    {
+      "viewport": "1366x768",
+      "label": "Laptop HD",
+      "route": "/our-services",
+      "scrollWidth": 1366,
+      "clientWidth": 1366,
+      "overflowX": false,
+      "headerHeight": 64,
+      "h1VisibleWidth": 1270
+    },
+    {
+      "viewport": "1366x768",
+      "label": "Laptop HD",
+      "route": "/about",
+      "scrollWidth": 1366,
+      "clientWidth": 1366,
+      "overflowX": false,
+      "headerHeight": 64,
+      "h1VisibleWidth": 1059
+    },
+    {
+      "viewport": "1366x768",
+      "label": "Laptop HD",
+      "route": "/blog-page",
+      "scrollWidth": 1366,
+      "clientWidth": 1366,
+      "overflowX": false,
+      "headerHeight": 64,
+      "h1VisibleWidth": 323
+    },
+    {
+      "viewport": "1366x768",
+      "label": "Laptop HD",
+      "route": "/get-an-offer",
+      "scrollWidth": 1366,
+      "clientWidth": 1366,
+      "overflowX": false,
+      "headerHeight": 64,
+      "h1VisibleWidth": 313
+    },
+    {
+      "viewport": "1366x768",
+      "label": "Laptop HD",
+      "route": "/projects/edf-les-surprises",
+      "scrollWidth": 1366,
+      "clientWidth": 1366,
+      "overflowX": false,
+      "headerHeight": 64,
+      "h1VisibleWidth": 407
+    },
+    {
+      "viewport": "1440x900",
+      "label": "Desktop baseline",
+      "route": "/home",
+      "scrollWidth": 1440,
+      "clientWidth": 1440,
+      "overflowX": false,
+      "headerHeight": 64,
+      "h1VisibleWidth": 495
+    },
+    {
+      "viewport": "1440x900",
+      "label": "Desktop baseline",
+      "route": "/work",
+      "scrollWidth": 1440,
+      "clientWidth": 1440,
+      "overflowX": false,
+      "headerHeight": 64,
+      "h1VisibleWidth": 589
+    },
+    {
+      "viewport": "1440x900",
+      "label": "Desktop baseline",
+      "route": "/our-services",
+      "scrollWidth": 1440,
+      "clientWidth": 1440,
+      "overflowX": false,
+      "headerHeight": 64,
+      "h1VisibleWidth": 1344
+    },
+    {
+      "viewport": "1440x900",
+      "label": "Desktop baseline",
+      "route": "/about",
+      "scrollWidth": 1440,
+      "clientWidth": 1440,
+      "overflowX": false,
+      "headerHeight": 64,
+      "h1VisibleWidth": 1116
+    },
+    {
+      "viewport": "1440x900",
+      "label": "Desktop baseline",
+      "route": "/blog-page",
+      "scrollWidth": 1440,
+      "clientWidth": 1440,
+      "overflowX": false,
+      "headerHeight": 64,
+      "h1VisibleWidth": 340
+    },
+    {
+      "viewport": "1440x900",
+      "label": "Desktop baseline",
+      "route": "/get-an-offer",
+      "scrollWidth": 1440,
+      "clientWidth": 1440,
+      "overflowX": false,
+      "headerHeight": 64,
+      "h1VisibleWidth": 330
+    },
+    {
+      "viewport": "1440x900",
+      "label": "Desktop baseline",
+      "route": "/projects/edf-les-surprises",
+      "scrollWidth": 1440,
+      "clientWidth": 1440,
+      "overflowX": false,
+      "headerHeight": 64,
+      "h1VisibleWidth": 429
+    },
+    {
+      "viewport": "1536x864",
+      "label": "Desktop scaled",
+      "route": "/home",
+      "scrollWidth": 1536,
+      "clientWidth": 1536,
+      "overflowX": false,
+      "headerHeight": 64,
+      "h1VisibleWidth": 528
+    },
+    {
+      "viewport": "1536x864",
+      "label": "Desktop scaled",
+      "route": "/work",
+      "scrollWidth": 1536,
+      "clientWidth": 1536,
+      "overflowX": false,
+      "headerHeight": 64,
+      "h1VisibleWidth": 629
+    },
+    {
+      "viewport": "1536x864",
+      "label": "Desktop scaled",
+      "route": "/our-services",
+      "scrollWidth": 1536,
+      "clientWidth": 1536,
+      "overflowX": false,
+      "headerHeight": 64,
+      "h1VisibleWidth": 1440
+    },
+    {
+      "viewport": "1536x864",
+      "label": "Desktop scaled",
+      "route": "/about",
+      "scrollWidth": 1536,
+      "clientWidth": 1536,
+      "overflowX": false,
+      "headerHeight": 64,
+      "h1VisibleWidth": 1190
+    },
+    {
+      "viewport": "1536x864",
+      "label": "Desktop scaled",
+      "route": "/blog-page",
+      "scrollWidth": 1536,
+      "clientWidth": 1536,
+      "overflowX": false,
+      "headerHeight": 64,
+      "h1VisibleWidth": 363
+    },
+    {
+      "viewport": "1536x864",
+      "label": "Desktop scaled",
+      "route": "/get-an-offer",
+      "scrollWidth": 1536,
+      "clientWidth": 1536,
+      "overflowX": false,
+      "headerHeight": 64,
+      "h1VisibleWidth": 343
+    },
+    {
+      "viewport": "1536x864",
+      "label": "Desktop scaled",
+      "route": "/projects/edf-les-surprises",
+      "scrollWidth": 1536,
+      "clientWidth": 1536,
+      "overflowX": false,
+      "headerHeight": 64,
+      "h1VisibleWidth": 457
+    },
+    {
+      "viewport": "1920x1080",
+      "label": "Desktop FHD",
+      "route": "/home",
+      "scrollWidth": 1920,
+      "clientWidth": 1920,
+      "overflowX": false,
+      "headerHeight": 64,
+      "h1VisibleWidth": 537
+    },
+    {
+      "viewport": "1920x1080",
+      "label": "Desktop FHD",
+      "route": "/work",
+      "scrollWidth": 1920,
+      "clientWidth": 1920,
+      "overflowX": false,
+      "headerHeight": 64,
+      "h1VisibleWidth": 639
+    },
+    {
+      "viewport": "1920x1080",
+      "label": "Desktop FHD",
+      "route": "/our-services",
+      "scrollWidth": 1920,
+      "clientWidth": 1920,
+      "overflowX": false,
+      "headerHeight": 64,
+      "h1VisibleWidth": 1464
+    },
+    {
+      "viewport": "1920x1080",
+      "label": "Desktop FHD",
+      "route": "/about",
+      "scrollWidth": 1920,
+      "clientWidth": 1920,
+      "overflowX": false,
+      "headerHeight": 64,
+      "h1VisibleWidth": 1209
+    },
+    {
+      "viewport": "1920x1080",
+      "label": "Desktop FHD",
+      "route": "/blog-page",
+      "scrollWidth": 1920,
+      "clientWidth": 1920,
+      "overflowX": false,
+      "headerHeight": 64,
+      "h1VisibleWidth": 378
+    },
+    {
+      "viewport": "1920x1080",
+      "label": "Desktop FHD",
+      "route": "/get-an-offer",
+      "scrollWidth": 1920,
+      "clientWidth": 1920,
+      "overflowX": false,
+      "headerHeight": 64,
+      "h1VisibleWidth": 343
+    },
+    {
+      "viewport": "1920x1080",
+      "label": "Desktop FHD",
+      "route": "/projects/edf-les-surprises",
+      "scrollWidth": 1920,
+      "clientWidth": 1920,
+      "overflowX": false,
+      "headerHeight": 64,
+      "h1VisibleWidth": 465
+    },
+    {
+      "viewport": "2560x1440",
+      "label": "Desktop QHD",
+      "route": "/home",
+      "scrollWidth": 2560,
+      "clientWidth": 2560,
+      "overflowX": false,
+      "headerHeight": 64,
+      "h1VisibleWidth": 537
+    },
+    {
+      "viewport": "2560x1440",
+      "label": "Desktop QHD",
+      "route": "/work",
+      "scrollWidth": 2560,
+      "clientWidth": 2560,
+      "overflowX": false,
+      "headerHeight": 64,
+      "h1VisibleWidth": 639
+    },
+    {
+      "viewport": "2560x1440",
+      "label": "Desktop QHD",
+      "route": "/our-services",
+      "scrollWidth": 2560,
+      "clientWidth": 2560,
+      "overflowX": false,
+      "headerHeight": 64,
+      "h1VisibleWidth": 1464
+    },
+    {
+      "viewport": "2560x1440",
+      "label": "Desktop QHD",
+      "route": "/about",
+      "scrollWidth": 2560,
+      "clientWidth": 2560,
+      "overflowX": false,
+      "headerHeight": 64,
+      "h1VisibleWidth": 1209
+    },
+    {
+      "viewport": "2560x1440",
+      "label": "Desktop QHD",
+      "route": "/blog-page",
+      "scrollWidth": 2560,
+      "clientWidth": 2560,
+      "overflowX": false,
+      "headerHeight": 64,
+      "h1VisibleWidth": 378
+    },
+    {
+      "viewport": "2560x1440",
+      "label": "Desktop QHD",
+      "route": "/get-an-offer",
+      "scrollWidth": 2560,
+      "clientWidth": 2560,
+      "overflowX": false,
+      "headerHeight": 64,
+      "h1VisibleWidth": 343
+    },
+    {
+      "viewport": "2560x1440",
+      "label": "Desktop QHD",
+      "route": "/projects/edf-les-surprises",
+      "scrollWidth": 2560,
+      "clientWidth": 2560,
+      "overflowX": false,
+      "headerHeight": 64,
+      "h1VisibleWidth": 465
+    },
+    {
+      "viewport": "844x390",
+      "label": "Mobile landscape",
+      "route": "/home",
+      "scrollWidth": 844,
+      "clientWidth": 844,
+      "overflowX": false,
+      "headerHeight": 64,
+      "h1VisibleWidth": 405
+    },
+    {
+      "viewport": "844x390",
+      "label": "Mobile landscape",
+      "route": "/work",
+      "scrollWidth": 844,
+      "clientWidth": 844,
+      "overflowX": false,
+      "headerHeight": 64,
+      "h1VisibleWidth": 482
+    },
+    {
+      "viewport": "844x390",
+      "label": "Mobile landscape",
+      "route": "/our-services",
+      "scrollWidth": 844,
+      "clientWidth": 844,
+      "overflowX": false,
+      "headerHeight": 64,
+      "h1VisibleWidth": 0
+    },
+    {
+      "viewport": "844x390",
+      "label": "Mobile landscape",
+      "route": "/about",
+      "scrollWidth": 844,
+      "clientWidth": 844,
+      "overflowX": false,
+      "headerHeight": 64,
+      "h1VisibleWidth": 764
+    },
+    {
+      "viewport": "844x390",
+      "label": "Mobile landscape",
+      "route": "/blog-page",
+      "scrollWidth": 844,
+      "clientWidth": 844,
+      "overflowX": false,
+      "headerHeight": 64,
+      "h1VisibleWidth": 241
+    },
+    {
+      "viewport": "844x390",
+      "label": "Mobile landscape",
+      "route": "/get-an-offer",
+      "scrollWidth": 844,
+      "clientWidth": 844,
+      "overflowX": false,
+      "headerHeight": 64,
+      "h1VisibleWidth": 219
+    },
+    {
+      "viewport": "844x390",
+      "label": "Mobile landscape",
+      "route": "/projects/edf-les-surprises",
+      "scrollWidth": 844,
+      "clientWidth": 844,
+      "overflowX": false,
+      "headerHeight": 64,
+      "h1VisibleWidth": 351
+    }
+  ]
+}

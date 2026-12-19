@@ -1,0 +1,64 @@
+{
+  "generatedAt": "2026-12-17T11:20:32.478Z",
+  "stressChecks": {
+    "rapidMenuToggle": {
+      "menuOpenAfterEvenToggles": false,
+      "expectedOpen": false
+    },
+    "rapidWorkHoverAndScroll": {
+      "hoveredCards": 4,
+      "ok": true
+    },
+    "reloadAndHistory": {
+      "afterReloadUrl": "http://127.0.0.1:3000/about",
+      "ok": true
+    },
+    "videoFallbackRecovery": {
+      "modalVisible": true,
+      "closedOnEscape": true
+    },
+    "reducedMotionImmediate": {
+      "transitionDisplay": "none",
+      "ok": true
+    }
+  },
+  "accessibility": [
+    {
+      "route": "/home",
+      "violationCount": 0,
+      "violations": []
+    },
+    {
+      "route": "/work",
+      "violationCount": 0,
+      "violations": []
+    },
+    {
+      "route": "/our-services",
+      "violationCount": 0,
+      "violations": []
+    },
+    {
+      "route": "/about",
+      "violationCount": 0,
+      "violations": []
+    },
+    {
+      "route": "/blog-page",
+      "violationCount": 0,
+      "violations": []
+    },
+    {
+      "route": "/get-an-offer",
+      "violationCount": 0,
+      "violations": []
+    },
+    {
+      "route": "/projects/edf-les-surprises",
+      "violationCount": 0,
+      "violations": []
+    }
+  ],
+  "consoleErrors": [],
+  "pageErrors": []
+}

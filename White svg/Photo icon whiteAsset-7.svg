@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 794 653">
+  <defs>
+    <style>
+      .cls-1{fill:#ffffff;stroke:#ffffff;stroke-miterlimit:10}
+      .cls-2{fill:#ffffff}
+      .cls-3{fill:#000000}
+      .cls-4{fill:none;stroke:#141414;stroke-width:38;stroke-miterlimit:10}
+      .cls-5{fill:#141414}
+      .cls-6{fill:none;stroke:#ffffff;stroke-width:3;stroke-miterlimit:10}
+      .cls-7{fill:none;stroke:#141414;stroke-width:16;stroke-miterlimit:10}
+      .cls-8{fill:none;stroke:#141414;stroke-width:8;stroke-miterlimit:10}
+    </style>
+    <mask id="mask-1" maskUnits="userSpaceOnUse" color-interpolation="sRGB" x="38.5" y="0.5" width="727" height="727">
+    <g>
+      <rect x="40.5" y="2.5" width="723" height="723" class="cls-2"/>
+      <circle cx="402" cy="364" r="170.5" class="cls-3"/>
+    </g>
+    </mask>
+    <mask id="mask-2" maskUnits="userSpaceOnUse" color-interpolation="sRGB" x="72.609" y="35.246" width="657.823" height="657.823">
+    <g>
+      <rect x="74.609" y="37.246" width="653.822" height="653.822" class="cls-2"/>
+      <circle cx="401.52" cy="364.157" r="148" class="cls-3"/>
+    </g>
+    </mask>
+    <mask id="mask-3" maskUnits="userSpaceOnUse" color-interpolation="sRGB" x="171.02" y="133.657" width="461" height="461">
+      <rect x="171.02" y="133.657" width="461" height="461" fill="#fff"/>
+      <path d="M551.02 364.157 C551.02 446.724 484.087 513.657 401.52 513.657 C318.953 513.657 252.02 446.724 252.02 364.157 C252.02 281.59 318.953 214.657 401.52 214.657 C484.087 214.657 551.02 281.59 551.02 364.157 Z" fill="#000"/>
+    </mask>
+  </defs>
+  <title>Asset 7</title>
+  <g id="Layer_1" data-name="Layer 1">
+    <path d="M113.621 85.5 L680.379 85.5 C742.854 85.5 793.5 136.146 793.5 198.621 L793.5 539.379 C793.5 601.854 742.854 652.5 680.379 652.5 L113.621 652.5 C51.146 652.5 0.5 601.854 0.5 539.379 L0.5 198.621 C0.5 136.146 51.146 85.5 113.621 85.5 Z" class="cls-1"/>
+    <path d="M134.019 52.5 L162.042 52.5 C168.101 52.5 173.013 57.923 173.013 63.982 L173.047 78.5 L123.081 78.5 L123.047 63.982 C123.047 57.923 127.959 52.5 134.019 52.5 Z" class="cls-1"/>
+    <path d="M301.052 0.5 L493.6 0.5 C535.234 0.5 569.5 37.364 569.5 78.998 L569.5 91.5 L227.5 91.5 L227.5 78.998 C227.5 37.364 259.417 0.5 301.052 0.5 Z" class="cls-1"/>
+    <g mask="url(#mask-1)">
+      <g>
+        <circle cx="402" cy="364" r="170.5" class="cls-4"/>
+      </g>
+    </g>
+    <circle cx="613.264" cy="207.397" r="22.5" class="cls-5"/>
+    <g mask="url(#mask-2)">
+      <g>
+        <circle cx="401.52" cy="364.157" r="148" class="cls-6"/>
+      </g>
+    </g>
+    <g>
+      <circle cx="401.52" cy="364.157" r="149.5" class="cls-2"/>
+      <circle cx="401.52" cy="364.157" r="149.5" class="cls-7" mask="url(#mask-3)"/>
+    </g>
+    <polygon points="357.712,288.342 444.29,288.299 487.541,363.213 444.215,438.17 357.637,438.213 314.386,363.299" class="cls-5"/>
+    <line x1="356.906" y1="288.299" x2="534.071" y2="288.102" class="cls-8"/>
+    <line x1="264.78" y1="437.315" x2="441.945" y2="437.118" class="cls-8"/>
+    <line x1="314.386" y1="363.874" x2="402.798" y2="210.346" class="cls-8"/>
+    <line x1="268.152" y1="283.787" x2="356.906" y2="437.118" class="cls-8"/>
+    <line x1="445.318" y1="290.873" x2="534.071" y2="444.204" class="cls-8"/>
+    <line x1="399.425" y1="515.071" x2="487.837" y2="361.542" class="cls-8"/>
+  </g>
+</svg>

@@ -1,0 +1,321 @@
+.menuOverlay {
+  position: fixed;
+  top: var(--nav-height);
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 10000;
+  background-color: #ffffff;
+  color: #242424;
+  overflow-y: auto;
+  animation: menuReveal 0.35s cubic-bezier(0.165, 0.84, 0.44, 1) forwards;
+}
+
+:global(#content.dark-mode) .triptychOverlay {
+  background-color: #262626;
+  color: #ffffff;
+}
+
+@keyframes menuReveal {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.menuContainer {
+  max-width: var(--container-max);
+  height: 100%;
+  margin: 0 auto;
+  padding: 24px 16px 28px;
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 32px;
+}
+
+.primaryCol {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+}
+
+.linkList {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.linkItem {
+  overflow: hidden;
+  line-height: 1.23;
+}
+
+.menuLink {
+  display: inline-block;
+  font-family: var(--font-serif);
+  font-weight: 300;
+  font-size: clamp(56px, 6.66vw, 96px);
+  line-height: 1.15;
+  color: #242424;
+  transition: opacity 0.25s ease;
+}
+
+.slash {
+  color: rgba(36, 36, 36, 0.22);
+}
+
+.isDimmed {
+  opacity: 0.3 !important;
+}
+
+.rightCol {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: flex-end;
+  width: 576px;
+  max-width: 44vw;
+}
+
+.featuredWrap {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 10px;
+}
+
+.featuredCard {
+  position: relative;
+  display: block;
+  width: 100%;
+  aspect-ratio: 2 / 1;
+  border-radius: 16px;
+  overflow: hidden;
+  background-color: #1c1c1c;
+}
+
+.featuredImage {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.6s cubic-bezier(0.165, 0.84, 0.44, 1);
+}
+
+.featuredCard:hover .featuredImage {
+  transform: scale(1.04);
+}
+
+.featuredScrim {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.55), transparent 55%);
+  pointer-events: none;
+}
+
+.featuredCardTitle {
+  position: absolute;
+  left: 20px;
+  bottom: 16px;
+  font-family: var(--font-sans);
+  font-size: 26px;
+  font-weight: 400;
+  color: #ffffff;
+}
+
+.featuredCaption {
+  font-size: 13px;
+  color: #555555;
+}
+
+.contactFooter {
+  display: flex;
+  align-items: flex-end;
+  justify-content: flex-end;
+  gap: 56px;
+  text-align: right;
+}
+
+.contactGroup,
+.socialGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.contactLink,
+.cityLine {
+  font-size: 15px;
+  line-height: 1.4;
+  color: #242424;
+  transition: opacity 0.2s ease;
+}
+
+.contactLink:hover {
+  opacity: 0.55;
+}
+
+.offerInlineLink {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+/* TNX Horizontal Triptych Menu (matching tnxproduction.pdf pages 03-04) */
+.triptychContainer {
+  max-width: var(--container-max);
+  min-height: 100%;
+  margin: 0 auto;
+  padding: 28px 32px 36px;
+  display: grid;
+  grid-template-rows: 1fr auto;
+}
+
+.triptychNav {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.triptychList {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: clamp(32px, 5vw, 92px);
+}
+
+.triptychItem {
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+}
+
+.triptychLink {
+  display: inline-block;
+  font-family: var(--font-serif);
+  font-weight: 400;
+  font-size: clamp(46px, 5.8vw, 92px);
+  line-height: 1.05;
+  color: inherit;
+  transition: opacity 0.25s ease;
+}
+
+.triptychDivider {
+  width: 2px;
+  height: clamp(64px, 8.5vw, 130px);
+  border-radius: 2px;
+  background-color: #c9c9c9;
+  flex-shrink: 0;
+}
+
+:global(#content.dark-mode) .triptychDivider {
+  background-color: #8d8d8d;
+}
+
+.triptychFooter {
+  display: flex;
+  align-items: flex-end;
+  justify-content: flex-end;
+  gap: 56px;
+}
+
+.triptychFooter .contactGroup {
+  text-align: right;
+}
+
+.triptychSocials {
+  text-align: left;
+}
+
+:global(#content.dark-mode) .triptychOverlay .contactLink,
+:global(#content.dark-mode) .triptychOverlay .cityLine {
+  color: #f0f0f0;
+}
+
+@media screen and (max-width: 767px) {
+  .menuOverlay {
+    top: 62px;
+  }
+
+  .triptychContainer {
+    padding: 24px 16px 28px;
+    gap: 28px;
+  }
+
+  .triptychList {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .triptychDivider {
+    width: 64px;
+    height: 1.5px;
+  }
+
+  .triptychLink {
+    font-size: 46px;
+  }
+
+  .triptychFooter {
+    justify-content: space-between;
+    gap: 20px;
+  }
+
+  .triptychFooter .contactGroup {
+    text-align: left;
+  }
+
+  .triptychFooter .socialGroup {
+    display: flex;
+    text-align: right;
+  }
+
+  .menuContainer {
+    grid-template-columns: 1fr;
+    padding: 20px 11px 28px;
+    justify-content: space-between;
+  }
+
+  .primaryCol {
+    justify-content: flex-start;
+  }
+
+  .menuLink {
+    font-size: 48px;
+    line-height: 1.15;
+  }
+
+  .rightCol {
+    width: 100%;
+    max-width: none;
+    align-items: flex-start;
+    justify-content: flex-end;
+  }
+
+  .menuContainer .featuredWrap,
+  .menuContainer .socialGroup {
+    display: none;
+  }
+
+  .contactFooter {
+    text-align: left;
+    justify-content: flex-start;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .menuOverlay {
+    animation: none;
+  }
+
+  .featuredImage {
+    transition: none;
+  }
+}

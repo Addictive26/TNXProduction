@@ -1,0 +1,48 @@
+:root {
+  --black-deep: #242424;
+  --white-underlay: #e8e8ea;
+  --body-black: #454545;
+  --white-body: #a4a4a4;
+  --white-smoke: #f0f0f0;
+  --black: #141414;
+  --black-gray: #a4a4a4;
+  --white: #ffffff;
+  --transition-bg: #262626;
+
+  --surface: #f0f0f0;
+  --surface-elevated: #e8e8ea;
+  --surface-card: #ffffff;
+  --surface-panel: rgba(36, 36, 36, 0.1);
+  --ink-primary: #242424;
+  --ink-secondary: #454545;
+  --ink-muted: #555555;
+  --border-subtle: rgba(36, 36, 36, 0.2);
+  --pill-track: rgba(255, 255, 255, 0.84);
+  --pill-thumb: #ffffff;
+
+  --font-serif: 'Cormorant', 'Georgia', serif;
+  --font-sans: 'Satoshi', system-ui, -apple-system, sans-serif;
+
+  --nav-height: 64px;
+  --container-max: 1560px;
+  --radius-card: 16px;
+  --radius-panel: 24px;
+  --radius-pill: 100px;
+
+  --ease-expo-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-quart-out: cubic-bezier(0.165, 0.84, 0.44, 1);
+  --ease-dial: cubic-bezier(0.23, 1, 0.32, 1);
+}
+
+#content.dark-mode {
+  --surface: #141414;
+  --surface-elevated: #282828;
+  --surface-card: #282828;
+  --surface-panel: rgba(255, 255, 255, 0.06);
+  --ink-primary: #f0f0f0;
+  --ink-secondary: #d3d3d3;
+  --ink-muted: #b0b0b0;
+  --border-subtle: #343434;
+  --pill-track: rgba(40, 40, 40, 0.92);
+  --pill-thumb: #141414;
+}

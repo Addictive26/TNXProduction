@@ -1,0 +1,1765 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-17T11:19:31.635Z",
+  "sitePresets": {
+    "handplayed": {
+      "presetKey": "handplayed",
+      "brandWordmark": "handplayed.",
+      "siteTitle": "handplayed. film and creative production",
+      "siteDescription": "Independent creative film production studio crafting commercials, music videos, interactive formats, and production services across Sofia and Amsterdam.",
+      "preloaderHeadline": "Hola, we do videos that play to change your heart",
+      "preloaderStyle": "statement",
+      "menuLayout": "editorial-split",
+      "workHeading": "Explore our work",
+      "workHeaderDial": false,
+      "workMediaToggle": false,
+      "workFilterPosition": "bottom",
+      "servicesHeading": "What we offer",
+      "servicesDescription": "We do original video, photography, interactive formats, and films, leveraging an agile, craft production approach, in-house post-production facilities and a close-knit network.",
+      "aboutHeroHeading": "the faces behind the hands",
+      "aboutCrewHeading": "The people behind handplayed",
+      "aboutShortStatement": [
+        "handplayed is an award-winning production collective, where hands meet & play. We make films and campaigns that we care about.",
+        "Our films are on Canal+, BBC.com, Cannes Young Lions, Locarno Film Festival, The One Show Shortlist, White Square, Ads of the World, Golden Drum, Facebook Originals, Brussels Film Festival, IAB Mixx, Effie, FARA, and a few other places."
+      ],
+      "blogHeading": "Read what excites and moves us",
+      "offerHeadingDesktop": "Let's make something, you and us",
+      "offerHeadingMobile": "Let's create something great together",
+      "footerHeadline": "Have an idea?\nDrop us a line.",
+      "footerCopyright": "©2026 All Rights reserved",
+      "footerCreditLabel": "Design and development by StanVision",
+      "footerCreditUrl": "https://www.stan.vision/",
+      "footerShowBlog": true,
+      "footerShowCopyright": true,
+      "phone": "+359 877 161 266",
+      "email": "hola@handplayed.co",
+      "addresses": [
+        "30 Hristo Belchev str. , Sofia, Bulgaria",
+        "8 Emalaan str. , Amsterdam, The Netherlands"
+      ],
+      "socials": [
+        {
+          "label": "Vimeo",
+          "href": "https://vimeo.com/handplayed"
+        },
+        {
+          "label": "Instagram",
+          "href": "https://www.instagram.com/handplayed/"
+        },
+        {
+          "label": "Facebook",
+          "href": "https://www.facebook.com/handplayed/"
+        },
+        {
+          "label": "Medium",
+          "href": "https://handplayed.medium.com/"
+        }
+      ],
+      "workCategories": [
+        "All",
+        "Commercial",
+        "Film",
+        "Social",
+        "Music"
+      ],
+      "servicesTabMode": "list-slider",
+      "useCustomTnxIcons": false,
+      "showreelVimeoId": "687922374",
+      "showreelVideoMp4": "/videos/showreel-2022.mp4",
+      "showreelVideoWebm": "/videos/showreel-2022.webm",
+      "showreelPoster": "/posters/showreel-2022.webp",
+      "featuredProjectSlug": "edf-les-surprises",
+      "selectedClients": [
+        "PayPal",
+        "T-Mobile",
+        "Shutterstock Studios",
+        "WWF",
+        "Vanish",
+        "BOSCH",
+        "Durex",
+        "LIDL",
+        "Payhawk",
+        "BBC"
+      ],
+      "partners": [
+        {
+          "name": "SUPERCLUSTER"
+        },
+        {
+          "name": "iQ Member"
+        }
+      ]
+    },
+    "tnxproduction": {
+      "presetKey": "tnxproduction",
+      "brandWordmark": "tnxproduction.",
+      "siteTitle": "tnxproduction. film, photography & creative production",
+      "siteDescription": "Mumbai-based creative film and photography studio delivering commercials, documentaries, music videos, architectural films, medical visuals, F&B stories, and full-cycle post-production.",
+      "preloaderHeadline": "tnxproduction.",
+      "preloaderStyle": "wordmark",
+      "menuLayout": "horizontal-triptych",
+      "workHeading": "Explore our work",
+      "workHeaderDial": true,
+      "workMediaToggle": true,
+      "workFilterPosition": "top",
+      "servicesHeading": "What we offer",
+      "servicesDescription": "We do original video, photography, interactive formats, and films, leveraging an agile craft production approach, in-house post-production facilities and a close-knit network.",
+      "aboutHeroHeading": "The people behind tnxproduction",
+      "aboutCrewHeading": "The people behind tnxproduction",
+      "aboutShortStatement": [
+        "tnxproduction is an agile creative production house based in Mumbai, India, uniting directors, cinematographers, producers, and post-production artists.",
+        "We produce commercials, documentaries, music videos, architectural films, doctor & healthcare stories, culinary visuals, and editorial photography."
+      ],
+      "blogHeading": "Read what excites and moves us",
+      "offerHeadingDesktop": "Have a project in mind? Let's connect.",
+      "offerHeadingMobile": "Have a project in mind? Let's connect.",
+      "footerHeadline": "Have a project in mind?\nLet's connect.",
+      "footerCopyright": "©2026 tnxproduction. All Rights reserved",
+      "footerCreditLabel": "Design and development by StanVision",
+      "footerCreditUrl": "https://www.stan.vision/",
+      "footerShowBlog": false,
+      "footerShowCopyright": false,
+      "phone": "+91 869 889 4468",
+      "email": "namaste@tnxproduction.com",
+      "addresses": [
+        "Mumbai, India"
+      ],
+      "socials": [
+        {
+          "label": "Youtube",
+          "href": "https://www.youtube.com/"
+        },
+        {
+          "label": "Instagram",
+          "href": "https://www.instagram.com/"
+        },
+        {
+          "label": "Facebook",
+          "href": "https://www.facebook.com/"
+        }
+      ],
+      "menuSocials": [
+        {
+          "label": "Instagram",
+          "href": "https://www.instagram.com/"
+        },
+        {
+          "label": "Facebook",
+          "href": "https://www.facebook.com/"
+        },
+        {
+          "label": "Youtube",
+          "href": "https://www.youtube.com/"
+        }
+      ],
+      "workCategories": [
+        "All",
+        "Documentary",
+        "Commercial",
+        "Music",
+        "Architectural",
+        "Doctor",
+        "F&B"
+      ],
+      "servicesTabMode": "folder-tabs",
+      "useCustomTnxIcons": true,
+      "showreelVimeoId": "687922374",
+      "showreelVideoMp4": "/videos/showreel-2022.mp4",
+      "showreelVideoWebm": "/videos/showreel-2022.webm",
+      "showreelPoster": "/posters/showreel-2022.webp",
+      "featuredProjectSlug": "beardo-new-promise",
+      "selectedClients": [
+        "Beardo",
+        "EDF",
+        "BOSCH",
+        "Calgon",
+        "Vanish",
+        "Durex",
+        "Pufies",
+        "Maximus Studios",
+        "Hustler & Monk",
+        "Payhawk"
+      ],
+      "partners": [
+        {
+          "name": "Maximus Studios",
+          "logoUrl": "/images/partners/maximus.png",
+          "shape": "square"
+        },
+        {
+          "name": "Hustler and Monk Productions",
+          "logoUrl": "/images/partners/hustler-monk.png",
+          "shape": "circle"
+        }
+      ]
+    }
+  },
+  "projects": [
+    {
+      "id": "calgon-new-promise",
+      "slug": "calgon-new-promise",
+      "title": "Calgon",
+      "subtitle": "New Promise",
+      "category": "Commercial",
+      "featuredOnHome": true,
+      "homeOrder": 3,
+      "client": "Calgon",
+      "agency": "BETC Paris",
+      "director": "International Guest Director",
+      "dop": "Nicola Atanasov",
+      "producer": "Virginia Venkova",
+      "servicesProvided": [
+        "Casting",
+        "Budgeting",
+        "Location Scouting",
+        "Production Design",
+        "Production Service",
+        "Sound Edit & Design"
+      ],
+      "about": "Framed through warm analog tungsten tones and retro 4:3 television aesthetics, \"New Promise\" celebrates everyday longevity across generations.",
+      "vimeoId": "1234381643",
+      "localVideoMp4": "/videos/calgon-new-promise.mp4",
+      "localVideoWebm": "/videos/calgon-new-promise.webm",
+      "posterUrl": "/posters/calgon-new-promise.webp",
+      "crewList": [
+        {
+          "role": "CLIENT",
+          "value": "Calgon"
+        },
+        {
+          "role": "AGENCY",
+          "value": "BETC Paris"
+        },
+        {
+          "role": "SERVICE COMPANY",
+          "value": "handplayed."
+        },
+        {
+          "role": "EXECUTIVE PRODUCER",
+          "value": "Virginia Venkova, Angel Ivanov"
+        },
+        {
+          "role": "PRODUCER",
+          "value": "Krasimira Krasteva"
+        }
+      ],
+      "fullCastExtra": [
+        {
+          "role": "COLOR GRADING",
+          "value": "In-house DI Suite"
+        },
+        {
+          "role": "VINTAGE LENS PACKAGE",
+          "value": "Cooke Panchro Set"
+        }
+      ],
+      "relatedSlugs": [
+        "edf-les-surprises",
+        "vanish-pit-stop"
+      ],
+      "presets": [
+        "handplayed",
+        "tnxproduction"
+      ],
+      "inWorkCatalog": true,
+      "mediaKind": "both"
+    },
+    {
+      "id": "edf-les-surprises",
+      "slug": "edf-les-surprises",
+      "title": "EDF",
+      "subtitle": "Les Surprises",
+      "category": "Commercial",
+      "featuredOnHome": true,
+      "homeOrder": 1,
+      "client": "EDF",
+      "agency": "BETC",
+      "director": "Realite — Jason Causse, Alba Sole",
+      "dop": "Edouard Le Grelle",
+      "producer": "Nicolas Avram",
+      "servicesProvided": [
+        "Casting",
+        "Budgeting",
+        "Costume Design",
+        "Equipment Rental",
+        "Location Scouting",
+        "Production Design",
+        "Production Service",
+        "Video & Sound Recording"
+      ],
+      "about": "Some surprises are better left unsaid. Others probably should have been mentioned earlier. \"Les Surprises\" is the latest chapter of EDF's campaign, serviced in Bulgaria.",
+      "vimeoId": "1229513957",
+      "localVideoMp4": "/videos/edf-les-surprises.mp4",
+      "localVideoWebm": "/videos/edf-les-surprises.webm",
+      "posterUrl": "/posters/edf-les-surprises.webp",
+      "crewList": [
+        {
+          "role": "CLIENT",
+          "value": "EDF"
+        },
+        {
+          "role": "AGENCY",
+          "value": "BETC"
+        },
+        {
+          "role": "PRODUCTION COMPANY",
+          "value": "Big Productions"
+        },
+        {
+          "role": "DIRECTORS",
+          "value": "Realite — Jason Causse, Alba Sole"
+        },
+        {
+          "role": "DOP",
+          "value": "Edouard Le Grelle"
+        },
+        {
+          "role": "EXECUTIVE PRODUCER",
+          "value": "Pierre Rambaldi"
+        },
+        {
+          "role": "PRODUCER",
+          "value": "Nicolas Avram"
+        },
+        {
+          "role": "SERVICE PRODUCTION COMPANY",
+          "value": "Solent / handplayed"
+        },
+        {
+          "role": "SERVICE EXECUTIVE PRODUCER",
+          "value": "Virginia Venkova, Angel Ivanov"
+        },
+        {
+          "role": "SERVICE PRODUCER",
+          "value": "Nikol Dragneva"
+        },
+        {
+          "role": "UPM",
+          "value": "Rosen Ignatov"
+        }
+      ],
+      "fullCastExtra": [
+        {
+          "role": "PRODUCTION COORDINATOR",
+          "value": "handplayed Production Team"
+        },
+        {
+          "role": "LOCATION MANAGER",
+          "value": "Sofia & Regional Crew"
+        },
+        {
+          "role": "1ST AD",
+          "value": "International Floor Unit"
+        },
+        {
+          "role": "1ST AC",
+          "value": "Camera Department Bulgaria"
+        },
+        {
+          "role": "GAFFER",
+          "value": "Lighting Unit Sofia"
+        },
+        {
+          "role": "PRODUCTION DESIGNER",
+          "value": "Art & Construction Department"
+        },
+        {
+          "role": "SFX SUPERVISOR",
+          "value": "On-Set Practical Effects"
+        }
+      ],
+      "relatedSlugs": [
+        "calgon-new-promise",
+        "vanish-pit-stop"
+      ],
+      "presets": [
+        "handplayed",
+        "tnxproduction"
+      ],
+      "inWorkCatalog": true,
+      "mediaKind": "both"
+    },
+    {
+      "id": "vanish-pit-stop",
+      "slug": "vanish-pit-stop",
+      "title": "Vanish",
+      "subtitle": "Pit Stop",
+      "category": "Commercial",
+      "featuredOnHome": true,
+      "homeOrder": 5,
+      "client": "Vanish",
+      "agency": "Havas London",
+      "director": "Viktor Ivanov",
+      "dop": "Nicola Atanasov",
+      "producer": "Angel Ivanov",
+      "servicesProvided": [
+        "Production Design",
+        "Costume Design",
+        "Casting",
+        "Equipment Rental",
+        "Production Service",
+        "Visual Effects"
+      ],
+      "about": "High-octane magenta laundromat pit-crew comedy staged inside a full-scale custom pit lane built for rapid whip-pan camera choreography.",
+      "vimeoId": "1176528446",
+      "localVideoMp4": "/videos/vanish-pit-stop.mp4",
+      "localVideoWebm": "/videos/vanish-pit-stop.webm",
+      "posterUrl": "/posters/vanish-pit-stop.webp",
+      "crewList": [
+        {
+          "role": "CLIENT",
+          "value": "Vanish / Reckitt"
+        },
+        {
+          "role": "DIRECTOR",
+          "value": "Viktor Ivanov"
+        },
+        {
+          "role": "DOP",
+          "value": "Nicola Atanasov"
+        },
+        {
+          "role": "EXECUTIVE PRODUCER",
+          "value": "Angel Ivanov"
+        },
+        {
+          "role": "COSTUME DESIGN",
+          "value": "Pit Crew Custom Suits"
+        }
+      ],
+      "fullCastExtra": [
+        {
+          "role": "VFX & CLEANUP",
+          "value": "Alex Mitov"
+        },
+        {
+          "role": "STUNT COORDINATOR",
+          "value": "Action Unit Bulgaria"
+        }
+      ],
+      "relatedSlugs": [
+        "calgon-new-promise",
+        "edf-les-surprises"
+      ],
+      "presets": [
+        "handplayed",
+        "tnxproduction"
+      ],
+      "inWorkCatalog": true,
+      "mediaKind": "video"
+    },
+    {
+      "id": "dont-let-me-die",
+      "slug": "dont-let-me-die",
+      "title": "Don't let me die",
+      "subtitle": "Feature, Official Trailer",
+      "category": "Film",
+      "featuredOnHome": false,
+      "client": "Locarno 78 Official Selection",
+      "director": "Dimitris Georgiev",
+      "dop": "Nicola Atanasov",
+      "producer": "Angel Ivanov",
+      "servicesProvided": [
+        "Creative Direction",
+        "Production",
+        "Post-production",
+        "Sound Edit & Design"
+      ],
+      "about": "Selected for Concorso Cineasti del Presente at the 78th Locarno Film Festival, exploring generational memory against stark Sofia brutalist facades.",
+      "vimeoId": "1110878598",
+      "localVideoMp4": "/videos/dont-let-me-die.mp4",
+      "localVideoWebm": "/videos/dont-let-me-die.webm",
+      "posterUrl": "/posters/dont-let-me-die.webp",
+      "crewList": [
+        {
+          "role": "FESTIVAL",
+          "value": "78th Locarno Film Festival"
+        },
+        {
+          "role": "PRODUCTION",
+          "value": "handplayed."
+        },
+        {
+          "role": "PRODUCER",
+          "value": "Angel Ivanov, Virginia Venkova"
+        }
+      ],
+      "fullCastExtra": [
+        {
+          "role": "SOUND MIX",
+          "value": "5.1 Theatrical Mix"
+        }
+      ],
+      "relatedSlugs": [
+        "edf-les-surprises",
+        "paypal-uk"
+      ],
+      "presets": [
+        "handplayed",
+        "tnxproduction"
+      ],
+      "inWorkCatalog": true,
+      "mediaKind": "video"
+    },
+    {
+      "id": "pufies-soft-cuddles",
+      "slug": "pufies-soft-cuddles",
+      "title": "Pufies",
+      "subtitle": "Soft Cuddles",
+      "category": "Commercial",
+      "featuredOnHome": true,
+      "homeOrder": 4,
+      "client": "Pufies Supreme",
+      "agency": "Noble Graphics",
+      "director": "Filip Stoev",
+      "dop": "Nicola Atanasov",
+      "producer": "Leda Dragieva",
+      "servicesProvided": [
+        "Creative Direction",
+        "Casting",
+        "Production Design",
+        "Directing",
+        "Editing & Color Correction",
+        "Sound Edit & Design"
+      ],
+      "about": "An intimate soft-focus study of tactile comfort, natural window light, and genuine unscripted moments between parent and child.",
+      "vimeoId": "1157546464",
+      "localVideoMp4": "/videos/pufies-soft-cuddles.mp4",
+      "localVideoWebm": "/videos/pufies-soft-cuddles.webm",
+      "posterUrl": "/posters/pufies-soft-cuddles.webp",
+      "crewList": [
+        {
+          "role": "CLIENT",
+          "value": "Pufies Supreme"
+        },
+        {
+          "role": "DIRECTOR",
+          "value": "Filip Stoev"
+        },
+        {
+          "role": "DOP",
+          "value": "Nicola Atanasov"
+        },
+        {
+          "role": "PRODUCER",
+          "value": "Leda Dragieva"
+        },
+        {
+          "role": "EXECUTIVE PRODUCER",
+          "value": "Virginia Venkova"
+        }
+      ],
+      "fullCastExtra": [
+        {
+          "role": "ART DIRECTOR",
+          "value": "Alis Sandalova"
+        },
+        {
+          "role": "CHAPERONE & CASTING",
+          "value": "Sofia Child Casting"
+        }
+      ],
+      "relatedSlugs": [
+        "durex",
+        "edf-les-surprises"
+      ],
+      "presets": [
+        "handplayed",
+        "tnxproduction"
+      ],
+      "inWorkCatalog": true,
+      "mediaKind": "video"
+    },
+    {
+      "id": "durex",
+      "slug": "durex",
+      "title": "Durex",
+      "category": "Commercial",
+      "featuredOnHome": true,
+      "homeOrder": 6,
+      "client": "Durex Naturals",
+      "agency": "Global Creative Agency",
+      "director": "Filip Stoev",
+      "dop": "Nicola Atanasov",
+      "producer": "Nikol Dragneva",
+      "servicesProvided": [
+        "Location Scouting",
+        "Casting",
+        "Production Design",
+        "Production Service",
+        "Directing"
+      ],
+      "about": "Warm sunlit architectural interiors paired with candid conversational timing for Durex Naturals TVC.",
+      "vimeoId": "1110878598",
+      "localVideoMp4": "/videos/durex.mp4",
+      "localVideoWebm": "/videos/durex.webm",
+      "posterUrl": "/posters/durex.webp",
+      "crewList": [
+        {
+          "role": "CLIENT",
+          "value": "Durex"
+        },
+        {
+          "role": "DIRECTOR",
+          "value": "Filip Stoev"
+        },
+        {
+          "role": "PRODUCER",
+          "value": "Nikol Dragneva"
+        },
+        {
+          "role": "EXECUTIVE PRODUCER",
+          "value": "Virginia Venkova, Angel Ivanov"
+        }
+      ],
+      "fullCastExtra": [
+        {
+          "role": "ART DEPARTMENT",
+          "value": "Sofia Set Dressing Team"
+        }
+      ],
+      "relatedSlugs": [
+        "pufies-soft-cuddles",
+        "finish-and-bosch"
+      ],
+      "presets": [
+        "handplayed",
+        "tnxproduction"
+      ],
+      "inWorkCatalog": true,
+      "mediaKind": "both"
+    },
+    {
+      "id": "beardo-new-promise",
+      "slug": "beardo-new-promise",
+      "title": "Beardo",
+      "subtitle": "New Promise",
+      "category": "Commercial",
+      "paginationLabel": "Commercial.",
+      "mediaKind": "both",
+      "presets": [
+        "tnxproduction"
+      ],
+      "inWorkCatalog": true,
+      "featuredOnTnxHome": true,
+      "tnxHomeOrder": 1,
+      "client": "Beardo",
+      "agency": "TNX Studio",
+      "director": "Tanmoy",
+      "dop": "Tanmoy",
+      "producer": "Prem",
+      "servicesProvided": [
+        "Creative Direction",
+        "Directing",
+        "Video & Sound Recording",
+        "Editing & Color Correction"
+      ],
+      "about": "Flagship commercial narrative uniting tactile warm-tungsten cinematography and intimate performance for Beardo — New Promise.",
+      "vimeoId": "1234381643",
+      "localVideoMp4": "/videos/calgon-new-promise.mp4",
+      "localVideoWebm": "/videos/calgon-new-promise.webm",
+      "posterUrl": "/posters/calgon-new-promise.webp",
+      "crewList": [
+        {
+          "role": "CLIENT",
+          "value": "Beardo"
+        },
+        {
+          "role": "PRODUCTION HOUSE",
+          "value": "tnxproduction."
+        },
+        {
+          "role": "DIRECTOR & DP",
+          "value": "Tanmoy"
+        },
+        {
+          "role": "PRODUCER",
+          "value": "Prem"
+        },
+        {
+          "role": "EXECUTIVE PRODUCER",
+          "value": "Bhakti"
+        },
+        {
+          "role": "POST-PRODUCTION",
+          "value": "Mohit"
+        }
+      ],
+      "fullCastExtra": [
+        {
+          "role": "CREATIVE DIRECTOR",
+          "value": "Rachel"
+        },
+        {
+          "role": "MOTION & VFX",
+          "value": "Nehal"
+        }
+      ],
+      "relatedSlugs": [
+        "edf-les-surprises",
+        "vanish-pit-stop"
+      ]
+    },
+    {
+      "id": "monsoon-echoes",
+      "slug": "monsoon-echoes",
+      "title": "Monsoon Echoes",
+      "subtitle": "Mumbai Dockyards",
+      "category": "Documentary",
+      "paginationLabel": "Documentary",
+      "mediaKind": "both",
+      "presets": [
+        "tnxproduction"
+      ],
+      "inWorkCatalog": true,
+      "featuredOnTnxHome": true,
+      "tnxHomeOrder": 2,
+      "client": "Independent Feature Doc",
+      "director": "Tanmoy",
+      "dop": "Tanmoy",
+      "producer": "Bhakti",
+      "servicesProvided": [
+        "Directing",
+        "Location Scouting",
+        "Video & Sound Recording",
+        "Sound Edit & Design"
+      ],
+      "about": "Observational documentary portrait capturing pre-dawn craftspeople along the Arabian Sea ahead of the monsoon season.",
+      "vimeoId": "1110878598",
+      "localVideoMp4": "/videos/dont-let-me-die.mp4",
+      "localVideoWebm": "/videos/dont-let-me-die.webm",
+      "posterUrl": "/posters/dont-let-me-die.webp",
+      "crewList": [
+        {
+          "role": "PRODUCTION",
+          "value": "tnxproduction."
+        },
+        {
+          "role": "DIRECTOR & DP",
+          "value": "Tanmoy"
+        },
+        {
+          "role": "EXECUTIVE PRODUCER",
+          "value": "Bhakti"
+        }
+      ],
+      "fullCastExtra": [
+        {
+          "role": "SOUND DESIGN",
+          "value": "Mohit"
+        }
+      ],
+      "relatedSlugs": [
+        "beardo-new-promise",
+        "monolith-house"
+      ]
+    },
+    {
+      "id": "tnx-music-nocturne",
+      "slug": "midnight-frequency",
+      "title": "Midnight Frequency",
+      "subtitle": "Official Music Video",
+      "category": "Music",
+      "paginationLabel": "Music video",
+      "mediaKind": "video",
+      "presets": [
+        "tnxproduction"
+      ],
+      "inWorkCatalog": true,
+      "featuredOnTnxHome": true,
+      "tnxHomeOrder": 3,
+      "client": "Independent Music",
+      "director": "Rachel",
+      "dop": "Tanmoy",
+      "producer": "Prem",
+      "servicesProvided": [
+        "Creative Direction",
+        "Directing",
+        "Motion Graphics",
+        "Editing & Color Correction"
+      ],
+      "about": "Kinetic performance film driven by anamorphic tungsten practicals, live choreography, and rhythm-cut editorial.",
+      "vimeoId": "1234381643",
+      "localVideoMp4": "/videos/showreel-2022.mp4",
+      "localVideoWebm": "/videos/showreel-2022.webm",
+      "posterUrl": "/posters/showreel-2022.webp",
+      "crewList": [
+        {
+          "role": "PRODUCTION",
+          "value": "tnxproduction."
+        },
+        {
+          "role": "DIRECTOR",
+          "value": "Rachel"
+        },
+        {
+          "role": "DP",
+          "value": "Tanmoy"
+        },
+        {
+          "role": "MOTION",
+          "value": "Nehal"
+        }
+      ],
+      "fullCastExtra": [],
+      "relatedSlugs": [
+        "beardo-new-promise",
+        "vanish-pit-stop"
+      ]
+    },
+    {
+      "id": "monolith-house",
+      "slug": "monolith-house",
+      "title": "Monolith Courtyard",
+      "subtitle": "Spatial Film",
+      "category": "Architectural",
+      "paginationLabel": "Architectural",
+      "mediaKind": "both",
+      "presets": [
+        "tnxproduction"
+      ],
+      "inWorkCatalog": true,
+      "featuredOnTnxHome": true,
+      "tnxHomeOrder": 4,
+      "client": "Studio Vastu & Concrete",
+      "director": "Tanmoy",
+      "dop": "Tanmoy",
+      "producer": "Prem",
+      "servicesProvided": [
+        "Location Scouting",
+        "Photography",
+        "Directing",
+        "Editing & Color Correction"
+      ],
+      "about": "Measured architectural study following natural daylight across raw board-formed concrete and courtyard water features.",
+      "vimeoId": "1229513957",
+      "localVideoMp4": "/videos/edf-les-surprises.mp4",
+      "localVideoWebm": "/videos/edf-les-surprises.webm",
+      "posterUrl": "/posters/edf-les-surprises.webp",
+      "crewList": [
+        {
+          "role": "PRODUCTION",
+          "value": "tnxproduction."
+        },
+        {
+          "role": "DIRECTOR & DP",
+          "value": "Tanmoy"
+        },
+        {
+          "role": "POST-PRODUCTION",
+          "value": "Mohit"
+        }
+      ],
+      "fullCastExtra": [],
+      "relatedSlugs": [
+        "beardo-new-promise",
+        "durex"
+      ]
+    },
+    {
+      "id": "pulse-cardiac-story",
+      "slug": "pulse-cardiac-story",
+      "title": "Precision Care",
+      "subtitle": "Surgical Profiles",
+      "category": "Doctor",
+      "paginationLabel": "Doctor",
+      "mediaKind": "both",
+      "presets": [
+        "tnxproduction"
+      ],
+      "inWorkCatalog": true,
+      "featuredOnTnxHome": true,
+      "tnxHomeOrder": 5,
+      "client": "Apex Healthcare Mumbai",
+      "director": "Rachel",
+      "dop": "Tanmoy",
+      "producer": "Bhakti",
+      "servicesProvided": [
+        "Storyboarding",
+        "Directing",
+        "Video & Sound Recording",
+        "Visual Effects"
+      ],
+      "about": "Human-first medical film series profiling specialists and patient recovery milestones with calm documentary authenticity.",
+      "vimeoId": "1157546464",
+      "localVideoMp4": "/videos/pufies-soft-cuddles.mp4",
+      "localVideoWebm": "/videos/pufies-soft-cuddles.webm",
+      "posterUrl": "/posters/pufies-soft-cuddles.webp",
+      "crewList": [
+        {
+          "role": "CLIENT",
+          "value": "Apex Healthcare"
+        },
+        {
+          "role": "EXECUTIVE PRODUCER",
+          "value": "Bhakti"
+        },
+        {
+          "role": "DIRECTOR",
+          "value": "Rachel"
+        }
+      ],
+      "fullCastExtra": [],
+      "relatedSlugs": [
+        "monsoon-echoes",
+        "beardo-new-promise"
+      ]
+    },
+    {
+      "id": "mumbai-photography-series",
+      "slug": "mumbai-photography-series",
+      "title": "Still Frames",
+      "subtitle": "Editorial Photography",
+      "category": "Photography",
+      "paginationLabel": "Photography",
+      "mediaKind": "photo",
+      "presets": [
+        "tnxproduction"
+      ],
+      "inWorkCatalog": true,
+      "featuredOnTnxHome": true,
+      "tnxHomeOrder": 6,
+      "client": "TNX Still Archive",
+      "director": "Tanmoy",
+      "dop": "Tanmoy",
+      "producer": "Puja",
+      "servicesProvided": [
+        "Photography",
+        "Production Design",
+        "Editing & Color Correction"
+      ],
+      "about": "Curated medium-format photography series spanning talent portraits, spatial architecture, and editorial campaign stills.",
+      "vimeoId": "1102215837",
+      "localVideoMp4": "/videos/finish-and-bosch.mp4",
+      "localVideoWebm": "/videos/finish-and-bosch.webm",
+      "posterUrl": "/posters/finish-and-bosch.webp",
+      "crewList": [
+        {
+          "role": "PRODUCTION",
+          "value": "tnxproduction."
+        },
+        {
+          "role": "PHOTOGRAPHER",
+          "value": "Tanmoy"
+        },
+        {
+          "role": "SOCIAL & CURATION",
+          "value": "Puja"
+        }
+      ],
+      "fullCastExtra": [],
+      "relatedSlugs": [
+        "monolith-house",
+        "beardo-new-promise"
+      ]
+    },
+    {
+      "id": "saffron-and-ember",
+      "slug": "saffron-and-ember",
+      "title": "Saffron & Ember",
+      "subtitle": "Tabletop Culinary Study",
+      "category": "F&B",
+      "mediaKind": "both",
+      "client": "Bombay Canteen Collective",
+      "director": "Rachel",
+      "dop": "Tanmoy",
+      "producer": "Prem",
+      "servicesProvided": [
+        "Production Design",
+        "Photography",
+        "2D & 3D Animation",
+        "Editing & Color Correction"
+      ],
+      "about": "High-speed macro cinematography and overhead gastronomy stills capturing steam, spice bloom, and tactile ceramic craft.",
+      "vimeoId": "1176528446",
+      "localVideoMp4": "/videos/vanish-pit-stop.mp4",
+      "localVideoWebm": "/videos/vanish-pit-stop.webm",
+      "posterUrl": "/posters/vanish-pit-stop.webp",
+      "crewList": [
+        {
+          "role": "CLIENT",
+          "value": "Bombay Canteen Collective"
+        },
+        {
+          "role": "DIRECTOR",
+          "value": "Rachel"
+        },
+        {
+          "role": "DP",
+          "value": "Tanmoy"
+        },
+        {
+          "role": "PRODUCER",
+          "value": "Prem"
+        }
+      ],
+      "fullCastExtra": [],
+      "relatedSlugs": [
+        "beardo-new-promise",
+        "monolith-house"
+      ],
+      "presets": [
+        "tnxproduction"
+      ],
+      "inWorkCatalog": true
+    },
+    {
+      "id": "photo-architectural-light",
+      "slug": "photo-architectural-light",
+      "title": "Concrete & Daylight",
+      "subtitle": "Architectural Stills",
+      "category": "Architectural",
+      "mediaKind": "photo",
+      "client": "Studio Vastu",
+      "director": "Tanmoy",
+      "dop": "Tanmoy",
+      "producer": "Prem",
+      "servicesProvided": [
+        "Photography",
+        "Location Scouting",
+        "Editing & Color Correction"
+      ],
+      "about": "Large-format daylight studies of modern Indian residences and minimalist studio pavilions.",
+      "vimeoId": "1229513957",
+      "localVideoMp4": "/videos/edf-les-surprises.mp4",
+      "localVideoWebm": "/videos/edf-les-surprises.webm",
+      "posterUrl": "/posters/edf-les-surprises.webp",
+      "crewList": [
+        {
+          "role": "PHOTOGRAPHER",
+          "value": "Tanmoy"
+        },
+        {
+          "role": "PRODUCER",
+          "value": "Prem"
+        }
+      ],
+      "fullCastExtra": [],
+      "relatedSlugs": [
+        "monolith-house",
+        "mumbai-photography-series"
+      ],
+      "presets": [
+        "tnxproduction"
+      ],
+      "inWorkCatalog": true
+    },
+    {
+      "id": "photo-doctor-portraits",
+      "slug": "photo-doctor-portraits",
+      "title": "Faces of Medicine",
+      "subtitle": "Clinician Portrait Series",
+      "category": "Doctor",
+      "mediaKind": "photo",
+      "client": "Apex Healthcare Mumbai",
+      "director": "Rachel",
+      "dop": "Tanmoy",
+      "producer": "Bhakti",
+      "servicesProvided": [
+        "Photography",
+        "Creative Direction",
+        "Casting"
+      ],
+      "about": "Dignified monochrome and warm environmental portraits of surgeons, pediatricians, and hospital teams.",
+      "vimeoId": "1157546464",
+      "localVideoMp4": "/videos/pufies-soft-cuddles.mp4",
+      "localVideoWebm": "/videos/pufies-soft-cuddles.webm",
+      "posterUrl": "/posters/pufies-soft-cuddles.webp",
+      "crewList": [
+        {
+          "role": "CREATIVE DIRECTOR",
+          "value": "Rachel"
+        },
+        {
+          "role": "EXECUTIVE PRODUCER",
+          "value": "Bhakti"
+        }
+      ],
+      "fullCastExtra": [],
+      "relatedSlugs": [
+        "pulse-cardiac-story",
+        "mumbai-photography-series"
+      ],
+      "presets": [
+        "tnxproduction"
+      ],
+      "inWorkCatalog": true
+    },
+    {
+      "id": "photo-doc-streets",
+      "slug": "photo-doc-streets",
+      "title": "Dadar Dawn",
+      "subtitle": "Documentary Stills",
+      "category": "Documentary",
+      "mediaKind": "photo",
+      "client": "TNX Documentary Archive",
+      "director": "Tanmoy",
+      "dop": "Tanmoy",
+      "producer": "Prem",
+      "servicesProvided": [
+        "Photography",
+        "Location Scouting"
+      ],
+      "about": "Unscripted dawn frames across Mumbai flower markets, railway platforms, and coastal artisans.",
+      "vimeoId": "1110878598",
+      "localVideoMp4": "/videos/dont-let-me-die.mp4",
+      "localVideoWebm": "/videos/dont-let-me-die.webm",
+      "posterUrl": "/posters/dont-let-me-die.webp",
+      "crewList": [
+        {
+          "role": "PHOTOGRAPHER",
+          "value": "Tanmoy"
+        }
+      ],
+      "fullCastExtra": [],
+      "relatedSlugs": [
+        "monsoon-echoes",
+        "mumbai-photography-series"
+      ],
+      "presets": [
+        "tnxproduction"
+      ],
+      "inWorkCatalog": true
+    },
+    {
+      "id": "photo-sound-stage",
+      "slug": "photo-sound-stage",
+      "title": "Rehearsal Room",
+      "subtitle": "Music Stills",
+      "category": "Music",
+      "mediaKind": "photo",
+      "client": "Independent Labels",
+      "director": "Rachel",
+      "dop": "Tanmoy",
+      "producer": "Puja",
+      "servicesProvided": [
+        "Photography",
+        "Creative Direction"
+      ],
+      "about": "Intimate behind-the-scenes 35mm contact frames captured during late-night recording and soundcheck sessions.",
+      "vimeoId": "1234381643",
+      "localVideoMp4": "/videos/showreel-2022.mp4",
+      "localVideoWebm": "/videos/showreel-2022.webm",
+      "posterUrl": "/posters/showreel-2022.webp",
+      "crewList": [
+        {
+          "role": "CREATIVE DIRECTOR",
+          "value": "Rachel"
+        }
+      ],
+      "fullCastExtra": [],
+      "relatedSlugs": [
+        "ali-freedom-official-video",
+        "mumbai-photography-series"
+      ],
+      "presets": [
+        "tnxproduction"
+      ],
+      "inWorkCatalog": true
+    },
+    {
+      "id": "finish-and-bosch",
+      "slug": "finish-and-bosch",
+      "title": "Finish Like a Bosch",
+      "category": "Commercial",
+      "featuredOnHome": true,
+      "homeOrder": 2,
+      "client": "Reckitt / Bosch",
+      "agency": "Havas",
+      "director": "handplayed Roster",
+      "dop": "Nicola Atanasov",
+      "producer": "Angel Ivanov",
+      "servicesProvided": [
+        "Creative Direction",
+        "Casting",
+        "Production Design",
+        "Equipment Rental",
+        "Production Service",
+        "Editing & Color Correction"
+      ],
+      "about": "High-precision domestic choreography inside a custom-built studio kitchen combining tabletop macro cinematography with deadpan comedy performance.",
+      "vimeoId": "1102215837",
+      "localVideoMp4": "/videos/finish-and-bosch.mp4",
+      "localVideoWebm": "/videos/finish-and-bosch.webm",
+      "posterUrl": "/posters/finish-and-bosch.webp",
+      "crewList": [
+        {
+          "role": "CLIENT",
+          "value": "Finish / Bosch"
+        },
+        {
+          "role": "DIRECTOR",
+          "value": "handplayed Roster"
+        },
+        {
+          "role": "DOP",
+          "value": "Nicola Atanasov"
+        },
+        {
+          "role": "EXECUTIVE PRODUCER",
+          "value": "Virginia Venkova, Angel Ivanov"
+        },
+        {
+          "role": "PRODUCTION DESIGN",
+          "value": "Studio Kitchen Unit Sofia"
+        },
+        {
+          "role": "POST-PRODUCTION",
+          "value": "handplayed In-House Post"
+        }
+      ],
+      "fullCastExtra": [
+        {
+          "role": "FOOD & PROP STYLIST",
+          "value": "Tabletop Specialist Unit"
+        },
+        {
+          "role": "GAFFER",
+          "value": "Studio Lighting Crew"
+        },
+        {
+          "role": "MOTION CONTROL",
+          "value": "Bolt Junior+ Rig"
+        }
+      ],
+      "relatedSlugs": [
+        "calgon-new-promise",
+        "edf-les-surprises"
+      ],
+      "presets": [
+        "handplayed"
+      ],
+      "inWorkCatalog": true
+    },
+    {
+      "id": "paypal-uk",
+      "slug": "paypal-uk",
+      "title": "PayPal UK",
+      "subtitle": "Summer Moments",
+      "category": "Commercial",
+      "featuredOnHome": false,
+      "client": "PayPal UK",
+      "director": "handplayed Collective",
+      "producer": "Virginia Venkova",
+      "servicesProvided": [
+        "Location Scouting",
+        "Production Service",
+        "Casting"
+      ],
+      "about": "Multi-location summer campaign serviced along the Black Sea coast and Sofia urban landmarks.",
+      "vimeoId": "1229513957",
+      "localVideoMp4": "/videos/edf-les-surprises.mp4",
+      "localVideoWebm": "/videos/edf-les-surprises.webm",
+      "posterUrl": "/posters/edf-les-surprises.webp",
+      "crewList": [
+        {
+          "role": "CLIENT",
+          "value": "PayPal UK"
+        },
+        {
+          "role": "SERVICE",
+          "value": "handplayed."
+        }
+      ],
+      "fullCastExtra": [
+        {
+          "role": "UNIT",
+          "value": "Coastal Service Unit"
+        }
+      ],
+      "relatedSlugs": [
+        "vanish-pit-stop",
+        "calgon-new-promise"
+      ],
+      "presets": [
+        "handplayed"
+      ],
+      "inWorkCatalog": true
+    },
+    {
+      "id": "by-sense-of-touch-social-campaign",
+      "slug": "by-sense-of-touch-social-campaign",
+      "title": "By Sense of Touch",
+      "subtitle": "Social Campaign",
+      "category": "Social",
+      "featuredOnHome": false,
+      "client": "Fine Acts",
+      "director": "handplayed Collective",
+      "producer": "Leda Dragieva",
+      "servicesProvided": [
+        "Copywriting",
+        "Creative Direction",
+        "Social Video Production",
+        "Motion Graphics"
+      ],
+      "about": "Tactile social-first micro-films designed for accessible mobile storytelling and civic awareness.",
+      "vimeoId": "1157546464",
+      "localVideoMp4": "/videos/pufies-soft-cuddles.mp4",
+      "localVideoWebm": "/videos/pufies-soft-cuddles.webm",
+      "posterUrl": "/posters/pufies-soft-cuddles.webp",
+      "crewList": [
+        {
+          "role": "CLIENT",
+          "value": "Fine Acts"
+        },
+        {
+          "role": "MOTION",
+          "value": "Alex Mitov"
+        }
+      ],
+      "fullCastExtra": [],
+      "relatedSlugs": [
+        "ali-freedom-official-video",
+        "pufies-soft-cuddles"
+      ],
+      "presets": [
+        "handplayed"
+      ],
+      "inWorkCatalog": true
+    },
+    {
+      "id": "ali-freedom-official-video",
+      "slug": "ali-freedom-official-video",
+      "title": "Ali — Freedom",
+      "subtitle": "Official Music Video",
+      "category": "Music",
+      "featuredOnHome": false,
+      "client": "ALI / Independent",
+      "director": "Viktor Ivanov",
+      "dop": "Nicola Atanasov",
+      "producer": "Angel Ivanov",
+      "servicesProvided": [
+        "Directing",
+        "Cinematography",
+        "Editing & Color Correction"
+      ],
+      "about": "Raw nocturnal rock performance captured on anamorphic lenses with choreographed tungsten practical lighting.",
+      "vimeoId": "1234381643",
+      "localVideoMp4": "/videos/showreel-2022.mp4",
+      "localVideoWebm": "/videos/showreel-2022.webm",
+      "posterUrl": "/posters/showreel-2022.webp",
+      "crewList": [
+        {
+          "role": "ARTIST",
+          "value": "ALI"
+        },
+        {
+          "role": "DIRECTOR",
+          "value": "Viktor Ivanov"
+        }
+      ],
+      "fullCastExtra": [],
+      "relatedSlugs": [
+        "dont-let-me-die",
+        "edf-les-surprises"
+      ],
+      "presets": [
+        "handplayed"
+      ],
+      "inWorkCatalog": true
+    }
+  ],
+  "servicePhases": [
+    {
+      "id": "creative",
+      "title": "Creative",
+      "items": [
+        "Copywriting",
+        "Creative Direction",
+        "Content & Brand Strategy",
+        "Storyboarding",
+        "Animatics"
+      ],
+      "imageUrl": "/images/services/creative.webp",
+      "description": "Concept origination, treatments, visual research, and narrative architecture."
+    },
+    {
+      "id": "pre-production",
+      "title": "Pre-production",
+      "items": [
+        "Budgeting",
+        "Casting",
+        "Location Scouting",
+        "Production Design",
+        "Costume Design"
+      ],
+      "imageUrl": "/images/services/pre-production.webp",
+      "description": "Transparent scheduling, casting sessions, location permits, and technical recce."
+    },
+    {
+      "id": "production",
+      "title": "Production",
+      "items": [
+        "Directing",
+        "Video & Sound Recording",
+        "Photography",
+        "Equipment Rental",
+        "Production Service"
+      ],
+      "tnxItems": [
+        "Directing",
+        "Video & Sound Recording",
+        "Photography",
+        "Production Service"
+      ],
+      "imageUrl": "/images/services/production.webp",
+      "tnxImageUrl": "/images/services/tnx-production.png",
+      "description": "Full crew mobilization across Mumbai & international locations with camera packages and studio stages."
+    },
+    {
+      "id": "post-production",
+      "title": "Post-production",
+      "items": [
+        "Editing & Color Correction",
+        "Motion Graphics",
+        "Visual Effects",
+        "2D & 3D Animation",
+        "Sound Edit & Design"
+      ],
+      "imageUrl": "/images/services/post-production.webp",
+      "tnxImageUrl": "/images/services/tnx-post-production.png",
+      "description": "Offline/online editorial, DI color pipeline, sound mix, and multi-aspect mastering."
+    }
+  ],
+  "crewMembers": {
+    "handplayed": [
+      {
+        "id": "angel",
+        "name": "Angel Ivanov",
+        "role": "Managing Partner",
+        "bio": "Angel founded handplayed in the summer of 2015 and has since produced TV and internet commercials for major international brands, music videos, and awarded short films. He believes in the persuasive power of film and is willing to take bold creative risks.",
+        "email": "angel@handplayed.co",
+        "portraitUrl": "/images/crew/angel.webp"
+      },
+      {
+        "id": "virginia",
+        "name": "Virginia Venkova",
+        "role": "Executive Producer & Partner",
+        "bio": "Virginia started her career at handplayed back in 2015 as an assistant producer and now executive produces international service and commercial shoots with calm precision and an endless curiosity for new challenges.",
+        "email": "virginia@handplayed.co",
+        "portraitUrl": "/images/crew/virginia.webp"
+      },
+      {
+        "id": "krasimira",
+        "name": "Krasimira Krasteva",
+        "role": "Producer",
+        "bio": "Joining in 2017, Krasi brings versatile hands-on energy spanning coordinating, budgeting, and line producing across commercials and narrative sets.",
+        "email": "krasi@handplayed.co",
+        "portraitUrl": "/images/crew/krasimira.webp"
+      },
+      {
+        "id": "leda",
+        "name": "Leda Dragieva",
+        "role": "Producer",
+        "bio": "Rooted in cinema and theatre, Leda bridges directorial craft and production logistics to shape culturally resonant films.",
+        "email": "leda@handplayed.co",
+        "portraitUrl": "/images/crew/leda.webp"
+      },
+      {
+        "id": "nicola",
+        "name": "Nicola Atanasov",
+        "role": "Director & DP",
+        "bio": "Self-taught filmmaker and cinematographer focused on documentary storytelling, natural light grading, and tactile camera movement.",
+        "email": "nicola@handplayed.co",
+        "portraitUrl": "/images/crew/nicola.webp"
+      },
+      {
+        "id": "alex",
+        "name": "Alex Mitov",
+        "role": "Motion & Animation Lead",
+        "bio": "Visual designer and motion artist crafting kinetic typography, brand systems, VFX compositing, and bespoke 2D/3D sequences.",
+        "email": "alex@handplayed.co",
+        "portraitUrl": "/images/crew/alex.webp"
+      },
+      {
+        "id": "nikol",
+        "name": "Nikol Dragneva",
+        "role": "Producer",
+        "bio": "Combining large-scale festival operations with agile commercial production to deliver complex multi-unit campaigns.",
+        "email": "nikol@handplayed.co",
+        "portraitUrl": "/images/crew/nikol.webp"
+      },
+      {
+        "id": "alis",
+        "name": "Alis Sandalova",
+        "role": "Art Director",
+        "bio": "Fuses real architectural spaces with playful art direction and imaginative set builds across commercial and interactive formats.",
+        "email": "alis@handplayed.co",
+        "portraitUrl": "/images/crew/alis.webp"
+      }
+    ],
+    "tnxproduction": [
+      {
+        "id": "tanmoy",
+        "name": "Tanmoy",
+        "role": "Director & DP",
+        "bio": "Director and cinematographer leading TNX visual language across commercial films, documentaries, and architectural storytelling.",
+        "email": "tanmoy@tnxproduction.com",
+        "portraitUrl": "/images/crew/nicola.webp"
+      },
+      {
+        "id": "prem",
+        "name": "Prem",
+        "role": "Producer",
+        "bio": "Head of production overseeing budgeting, talent casting, multi-city shoot logistics, and client delivery across India.",
+        "email": "prem@tnxproduction.com",
+        "portraitUrl": "/images/crew/angel.webp"
+      },
+      {
+        "id": "bhakti",
+        "name": "Bhakti",
+        "role": "Executive Producer",
+        "bio": "Executive Producer guiding agency partnerships, international production services, and on-set creative execution.",
+        "email": "bhakti@tnxproduction.com",
+        "portraitUrl": "/images/crew/virginia.webp"
+      },
+      {
+        "id": "mohit",
+        "name": "Mohit",
+        "role": "Post-Production Lead",
+        "bio": "Leads offline/online editorial, DI color grading, sound finishing, and multi-format broadcast & digital mastering.",
+        "email": "mohit@tnxproduction.com",
+        "portraitUrl": "/images/crew/krasimira.webp"
+      },
+      {
+        "id": "nehal",
+        "name": "Nehal",
+        "role": "Motion & Animation Lead",
+        "bio": "Motion designer and 2D/3D animator crafting kinetic typography, VFX finishing, and bespoke visual systems.",
+        "email": "nehal@tnxproduction.com",
+        "portraitUrl": "/images/crew/alex.webp"
+      },
+      {
+        "id": "puja",
+        "name": "Puja",
+        "role": "Social media Manager",
+        "bio": "Drives digital campaign rollouts, short-form adaptations, and audience strategy across brand channels.",
+        "email": "puja@tnxproduction.com",
+        "portraitUrl": "/images/crew/leda.webp"
+      },
+      {
+        "id": "rachel",
+        "name": "Rachel",
+        "role": "Creative director",
+        "bio": "Shapes campaign concepts, director treatments, art direction, and tactile brand narratives from script to screen.",
+        "email": "rachel@tnxproduction.com",
+        "portraitUrl": "/images/crew/alis.webp"
+      },
+      {
+        "id": "you",
+        "name": "You",
+        "role": "Website developer",
+        "bio": "Interactive web engineer translating TNX cinema, photography, and motion systems into fast responsive experiences.",
+        "email": "hello@tnxproduction.com",
+        "portraitUrl": "/images/crew/nikol.webp"
+      }
+    ]
+  },
+  "testimonials": {
+    "handplayed": [
+      {
+        "id": "t1",
+        "author": "Alicja Lubenow, Marketing Manager, Benefit Systems",
+        "quote": "Their professionalism, calmness during shooting day, and organized process are impressive."
+      },
+      {
+        "id": "t2",
+        "author": "Manager, TED Bed",
+        "quote": "The company's creative and dedicated culture made it easy to work with, and we rely on their professionalism 100%."
+      },
+      {
+        "id": "t3",
+        "author": "Ryan Huffman, Executive Producer, Huffman Creative",
+        "quote": "They were able to take critiques and edits and turned them into deliverables and outcomes quickly and efficiently."
+      },
+      {
+        "id": "t4",
+        "author": "Alexander Vladimirov, Brand Manager, Payhawk",
+        "quote": "Handplayed was highly agile and quick without sacrificing quality."
+      }
+    ],
+    "tnxproduction": [
+      {
+        "id": "tnx-t1",
+        "author": "Campaign Director, Beardo",
+        "quote": "TNX Production brought razor-sharp visual craft and calm on-set execution across our hero campaign."
+      },
+      {
+        "id": "tnx-t2",
+        "author": "Executive Producer, Maximus Studios",
+        "quote": "Their integrated Mumbai pipeline from pre-visualization to post-production kept every frame cohesive and on schedule."
+      },
+      {
+        "id": "tnx-t3",
+        "author": "Partner, Hustler and Monk Productions",
+        "quote": "Fast, collaborative, and deeply detail-obsessed across both motion films and editorial stills."
+      },
+      {
+        "id": "tnx-t4",
+        "author": "Brand Lead, Commercial Division",
+        "quote": "From architectural films to high-speed tabletop F&B shoots, TNX delivers cinema-grade finish under tight timelines."
+      }
+    ]
+  },
+  "awards": [
+    {
+      "id": "effie-2025",
+      "title": "Effie Bulgaria 2025",
+      "description": "Bronze in Real-time response for \"Choose to vote\"",
+      "year": "2025",
+      "badgeText": "effie",
+      "logoShape": "effie"
+    },
+    {
+      "id": "iab-2026",
+      "title": "IAB Mixx Award 2026",
+      "description": "Bronze in Digital PR for The Court of Resilience for Payhawk",
+      "year": "2026",
+      "badgeText": "iab.",
+      "logoShape": "iab"
+    },
+    {
+      "id": "white-square-2022",
+      "title": "White Square 2022",
+      "description": "Our \"Short Fries\" campaign won a Bronze in Social Campaign, Silver in Real-Time Response and Gold in Breakthrough on Budget.",
+      "year": "2022",
+      "badgeText": "white\nsquare",
+      "logoShape": "whitesquare"
+    },
+    {
+      "id": "one-show-2022",
+      "title": "The One Show Shortlist 2022",
+      "description": "Our interactive experience for \"hug or handshake\" has been recognized by The One Club for Creativity and shortlisted in the Branded Entertainment / Music Video Category.",
+      "year": "2022",
+      "badgeText": "the ONE",
+      "logoShape": "oneshow"
+    },
+    {
+      "id": "communicator-2022",
+      "title": "The Communicator Awards 2022",
+      "description": "Best interactive video for our 6 branched music episodes for hug or handshake's debut album Once Upon a Pink Sedan.",
+      "year": "2022",
+      "badgeText": "COMMUNICATOR",
+      "logoShape": "communicator"
+    },
+    {
+      "id": "cannes-lions-2014",
+      "title": "Cannes Young Lions 2014",
+      "description": "Our Creative Partner Vlady Gerasimov received Gold at Cannes Young Lions International Film Competition.",
+      "year": "2014",
+      "badgeText": "CANNES LIONS",
+      "logoShape": "cannes"
+    },
+    {
+      "id": "fara-2024",
+      "title": "Fara 2024",
+      "description": "Bronze in Real-time Marketing for \"Short Fries\".",
+      "year": "2024",
+      "badgeText": "FARA",
+      "logoShape": "fara"
+    }
+  ],
+  "articles": [
+    {
+      "slug": "heartbreak-into-art-behind-our-award-winning-campaign-for-payhawk",
+      "title": "Heartbreak Into Art: Behind Our Award-Winning Campaign for Payhawk",
+      "category": "Case studies",
+      "date": "October 9, 2026",
+      "readTime": "4 min read",
+      "imageUrl": "/images/blog/payhawk-court.webp",
+      "excerpt": "Turning an unforgettable sporting moment at Wimbledon into a real-time cultural tribute campaign for Payhawk.",
+      "paragraphs": [
+        "Some campaigns begin with a brief. Real-time campaigns begin with a moment. For \"The Court of Resilience\", that moment happened on one of the world's biggest sports stages, Wimbledon.",
+        "Within 48 hours of the match, our creative and production units assembled an outdoor tennis court mural installation, multi-camera drone choreography, and rapid DI grading to publish while public sentiment was at its peak.",
+        "The project went on to win recognition at IAB Mixx Awards 2026 in Digital PR, proving how tightly integrated production teams can move at newsroom speed without sacrificing cinema craft."
+      ]
+    },
+    {
+      "slug": "production-service-in-bulgaria",
+      "title": "Production Service in Sofia / Bulgaria",
+      "category": "Blog",
+      "date": "August 5, 2026",
+      "readTime": "3 min read",
+      "imageUrl": "/images/blog/sofia-production.webp",
+      "excerpt": "Why international directors and agencies choose Sofia for soundstages, diverse European architecture, and experienced crews.",
+      "paragraphs": [
+        "Sofia combines four-season architectural variety with modern soundstages, Arri/Cooke rental fleets, and competitive studio economics less than three hours by air from major Western European hubs.",
+        "From full airport apron access on EDF \"Les Surprises\" to bespoke residential stage builds for Finish Like a Bosch and Vanish Pit Stop, handplayed manages end-to-end casting, customs carnets, and on-set execution."
+      ]
+    },
+    {
+      "slug": "handplayed-joins-supercluster",
+      "title": "handplayed joins Supercluster",
+      "category": "Blog",
+      "date": "May 14, 2026",
+      "readTime": "2 min read",
+      "imageUrl": "/images/blog/supercluster.webp",
+      "excerpt": "Partnering across independent global production houses to scale borderless commercial craft.",
+      "paragraphs": [
+        "Joining the Supercluster alliance connects our Sofia and Amsterdam producers with fellow independent boutiques across Europe, North America, and Asia.",
+        "Shared location scouting intelligence and crew standards ensure seamless multi-country campaigns under a unified creative point of contact."
+      ]
+    },
+    {
+      "slug": "once-upon-an-interactive-music-video-album",
+      "title": "Once Upon an Interactive Music Video Album",
+      "category": "Case studies",
+      "date": "December 22, 2024",
+      "readTime": "5 min read",
+      "imageUrl": "/images/blog/pink-sedan.webp",
+      "excerpt": "Building six seamless branching film episodes shortlisted at The One Show and Communicator Awards.",
+      "paragraphs": [
+        "Interactive cinema demands frame-accurate continuity across narrative branches. Every transition point was choreographed in-camera so viewer choices never break musical tempo."
+      ]
+    },
+    {
+      "slug": "pale-blue-dot-passion-project-turned-into-a-star-e",
+      "title": "Pale Blue Dot - Passion Project Turned Into a Star",
+      "category": "Blog",
+      "date": "January 9, 2023",
+      "readTime": "3 min read",
+      "imageUrl": "/images/blog/blue-dot.webp",
+      "excerpt": "How a self-initiated short documentary grew into an international festival selection.",
+      "paragraphs": [
+        "Created outside client calendars with a lean two-person camera unit, Pale Blue Dot reflects our ongoing commitment to author-driven documentary storytelling."
+      ]
+    },
+    {
+      "slug": "the-manifest-ranks-handplayed-among-top-reviewed-video-production-companies-globally",
+      "title": "The Manifest Ranks handplayed Among Top Reviewed Video Production Companies Globally",
+      "category": "Blog",
+      "date": "December 12, 2022",
+      "readTime": "2 min read",
+      "imageUrl": "/images/blog/manifest.webp",
+      "excerpt": "Client reviews recognize consistent on-set calm, budget discipline, and visual craft.",
+      "paragraphs": [
+        "Verified partner interviews highlight transparent pre-production communication and rapid post-production turnarounds across TVC and digital campaigns."
+      ]
+    },
+    {
+      "slug": "fine-acts-speak-louder-than-words-6",
+      "title": "Fine Acts Speak Louder Than Words",
+      "category": "Case studies",
+      "date": "November 9, 2022",
+      "readTime": "4 min read",
+      "imageUrl": "/images/blog/fine-acts.webp",
+      "excerpt": "Collaborating with global artists on social-impact motion and civic storytelling.",
+      "paragraphs": [
+        "Combining tactile practical textures with punchy editorial rhythm to amplify human rights initiatives across social channels."
+      ]
+    },
+    {
+      "slug": "gdpr-compliance",
+      "title": "GDPR Compliance & Privacy Notice",
+      "category": "Case studies",
+      "date": "March 27, 2024",
+      "readTime": "2 min read",
+      "imageUrl": "/images/blog/gdpr-legal.webp",
+      "excerpt": "Transparent data protection standards for client inquiries and production casting records.",
+      "paragraphs": [
+        "We respect strict European data minimization and consent principles. Essential preferences such as theme selection and cookie dismissal are stored strictly client-side with zero cross-site tracking in this studio build."
+      ]
+    }
+  ],
+  "inquiries": []
+}

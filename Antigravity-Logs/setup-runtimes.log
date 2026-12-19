@@ -1,0 +1,30 @@
+[2026-12-17 10:53:07] Step 1: Install Gyan.FFmpeg via winget (user scope)
+[2026-12-17 10:53:51] Found FFmpeg [Gyan.FFmpeg] Version 9.1
+[2026-12-17 10:53:51] This application is licensed to you by its owner.
+[2026-12-17 10:53:51] Microsoft is not responsible for, nor does it grant any licenses to, third-party packages.
+[2026-12-17 10:53:51] Downloading https://github.com/GyanD/codexffmpeg/releases/download/9.1/ffmpeg-9.1-full_build.zip
+[2026-12-17 10:53:51] Successfully verified installer hash
+[2026-12-17 10:53:51] Extracting archive...
+[2026-12-17 10:53:51] Successfully extracted archive
+[2026-12-17 10:53:51] Starting package install...
+[2026-12-17 10:53:51] An unexpected error occurred while executing the command: 
+[2026-12-17 10:53:51] copy_file: Access is denied.: "C:\Users\user\AppData\Local\Temp\WinGet\Gyan.FFmpeg.9.1\extracted\ffmpeg-9.1-full_build", "C:\Users\user\AppData\Local\Microsoft\WinGet\Packages\Gyan.FFmpeg_Microsoft.Winget.Source_8wekyb3d8bbwe\ffmpeg-9.1-full_build"
+[2026-12-17 10:53:51] Portable install failed; Cleaning up...
+[2026-12-17 10:53:51] Step 2: Install Node.js v26.15.0 LTS portable to LocalAppData\Programs\nodejs
+[2026-12-17 10:53:51] Fetching official SHASUMS256.txt...
+[2026-12-17 10:53:51] Expected SHA256: 879421a4c4fc4c77a55c8e12ac1e1dadb3c4d4a52292d89d86a853468ba97f53
+[2026-12-17 10:53:51] Downloading https://nodejs.org/dist/v26.15.0/node-v26.15.0-win-x64.zip ...
+[2026-12-17 10:55:35] Actual SHA256: 879421a4c4fc4c77a55c8e12ac1e1dadb3c4d4a52292d89d86a853468ba97f53
+[2026-12-17 10:55:35] Extracting node-v26.15.0-win-x64.zip ...
+[2026-12-17 10:57:02] Extracting Node.js with ZipFile...
+[2026-12-17 10:57:19] Node.js v26.15.0 installed to C:\Users\user\AppData\Local\Programs\nodejs
+[2026-12-17 10:57:20] Downloading FFmpeg 9.1 via curl.exe...
+[2026-12-17 10:57:47] FFmpeg SHA256: f9a83be8f97b8989a223a15e4af234accd0842bacf7c126af5a3aae759785e48
+[2026-12-17 10:57:59] FFmpeg 9.1 installed to C:\Users\user\AppData\Local\Programs\ffmpeg
+[2026-12-17 10:57:59] Added to User PATH: C:\Users\user\AppData\Local\Programs\nodejs
+[2026-12-17 10:57:59] Added to User PATH: C:\Users\user\AppData\Local\Programs\ffmpeg\bin
+[2026-12-17 10:58:00] node.exe: v26.15.0
+[2026-12-17 10:58:02] npm.cmd: 11.21.3
+[2026-12-17 10:58:03] npx.cmd: 11.21.3
+[2026-12-17 10:58:03] ffmpeg: ffmpeg version 9.1-full_build-www.gyan.dev Copyright (c) 2000-2026 the FFmpeg developers
+[2026-12-17 10:58:04] ffprobe: ffprobe version 9.1-full_build-www.gyan.dev Copyright (c) 2007-2026 the FFmpeg developers
