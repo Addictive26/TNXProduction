@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-19T06:33:15.014Z",
+  "updatedAt": "2026-12-19T06:33:32.754Z",
   "sitePresets": {
     "handplayed": {
       "presetKey": "handplayed",
@@ -1761,23 +1761,5 @@
       ]
     }
   ],
-  "inquiries": [
-    {
-      "fullName": "Test Producer",
-      "company": "",
-      "email": "producer@test.invalid",
-      "phone": "+918698894468",
-      "selectedTypes": [
-        "Commercial"
-      ],
-      "deliverableScope": "Campaign Package (Film + Stills + Cutdowns)",
-      "location": "Mumbai, India",
-      "budget": "₹12L – ₹25L",
-      "timeline": "Within 6–8 weeks",
-      "notes": "",
-      "id": "inq-1797661995004-aobnb",
-      "createdAt": "2026-12-19T06:33:15.004Z",
-      "status": "new"
-    }
-  ]
+  "inquiries": []
 }

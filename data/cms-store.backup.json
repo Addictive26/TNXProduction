@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-17T11:19:31.635Z",
+  "updatedAt": "2026-12-19T06:33:32.496Z",
   "sitePresets": {
     "handplayed": {
       "presetKey": "handplayed",
@@ -195,6 +195,41 @@
     }
   },
   "projects": [
+    {
+      "id": "proj-1797662005935",
+      "slug": "e2e-studio-cut",
+      "title": "E2E Studio Cut",
+      "subtitle": "Reel Release",
+      "category": "Commercial",
+      "paginationLabel": "Commercial",
+      "mediaKind": "video",
+      "presets": [
+        "tnxproduction"
+      ],
+      "inWorkCatalog": true,
+      "featuredOnTnxHome": false,
+      "tnxHomeOrder": 1,
+      "client": "TNX Studio",
+      "director": "Tanmoy",
+      "producer": "Prem",
+      "servicesProvided": [
+        "Directing",
+        "Post-production"
+      ],
+      "about": "Newly uploaded media showcase created in TNX Studio Admin.",
+      "vimeoId": "",
+      "localVideoMp4": "/api/media/reels/showreel-2022-921d0a07.mp4",
+      "localVideoWebm": "",
+      "posterUrl": "/posters/showreel-2022.webp",
+      "crewList": [
+        {
+          "role": "PRODUCTION",
+          "value": "tnxproduction."
+        }
+      ],
+      "fullCastExtra": [],
+      "relatedSlugs": []
+    },
     {
       "id": "calgon-new-promise",
       "slug": "calgon-new-promise",

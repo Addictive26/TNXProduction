@@ -52,3 +52,20 @@ Legacy Preset Preview : http://127.0.0.1:3000/home?preset=handplayed
 6. VERIFY BUILD & TESTS (OPTIONAL)
 --------------------------------------------------------------------
 Set-Location "d:\TNXProduction"; $env:Path = "$env:LOCALAPPDATA\Programs\nodejs;$env:Path"; npm run typecheck; npm run test:e2e
+
+
+--------------------------------------------------------------------
+7. ONE-COPY GITHUB COMMIT & PUBLISH (PUSH TO origin/main)
+   Repository : https://github.com/Addictive26/TNXProduction.git
+--------------------------------------------------------------------
+# A) Quick One-Copy Commit (Auto Timestamp Message) & Publish to GitHub:
+Set-Location "d:\TNXProduction"; git add -A; git status -s; if (git status --porcelain) { $msg = "Update TNX studio $(Get-Date -Format 'yyyy-MM-dd HH:mm')"; git commit -m $msg; if ($LASTEXITCODE -eq 0) { git push -u origin main } } else { Write-Host "Nothing to commit." }
+
+# B) Interactive One-Copy Commit (Prompts for Message) & Publish to GitHub:
+Set-Location "d:\TNXProduction"; git add -A; git status -s; if (git status --porcelain) { $msg = Read-Host "Commit message (Enter for auto)"; if ([string]::IsNullOrWhiteSpace($msg)) { $msg = "Update TNX studio $(Get-Date -Format 'yyyy-MM-dd HH:mm')" }; git commit -m $msg; if ($LASTEXITCODE -eq 0) { git push -u origin main } } else { Write-Host "Nothing to commit." }
+
+# C) Full Verify (Typecheck + Build) Then Commit & Publish to GitHub:
+Set-Location "d:\TNXProduction"; $env:Path = "$env:LOCALAPPDATA\Programs\nodejs;$env:Path"; npm run typecheck; if ($LASTEXITCODE -eq 0) { npm run build }; if ($LASTEXITCODE -eq 0) { git add -A; if (git status --porcelain) { $msg = Read-Host "Commit message (Enter for auto)"; if ([string]::IsNullOrWhiteSpace($msg)) { $msg = "Verified update $(Get-Date -Format 'yyyy-MM-dd HH:mm')" }; git commit -m $msg }; if ($LASTEXITCODE -eq 0) { git push -u origin main } }
+
+# D) Check Git Status / Sync Latest From GitHub Before Push (If Needed):
+Set-Location "d:\TNXProduction"; git status; git pull --rebase origin main
