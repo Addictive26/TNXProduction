@@ -3,6 +3,7 @@
 import React, { useEffect, useMemo, useRef, useState } from 'react';
 import { SiteFooter } from '@/components/footer/SiteFooter';
 import { useSite } from '@/components/providers/SiteProvider';
+import { routeHref } from '@/lib/assetPath';
 import styles from './blog.module.scss';
 
 const BLOG_FILTERS = ['All', 'Case studies', 'Blog'] as const;
@@ -82,7 +83,7 @@ export function BlogListingClient() {
             {filteredArticles.map((article, idx) => (
               <a
                 key={article.slug}
-                href={`/blog/${article.slug}`}
+                href={routeHref(`/blog/${article.slug}`)}
                 className={`${styles.card} ${idx % 2 === 1 ? styles.cardStagger : ''}`}
                 data-cursor="explore"
                 data-testid={`blog-card-${article.slug}`}

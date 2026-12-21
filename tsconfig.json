@@ -41,6 +41,7 @@
     "Antigravity-Maintenance-Scripts",
     "Antigravity-Logs",
     "research",
-    "tests"
+    "tests",
+    ".gh-pages-stage"
   ]
 }

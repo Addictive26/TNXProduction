@@ -3,6 +3,7 @@
 import React from 'react';
 import { ThemeDialIcon } from '@/components/icons/BrandIcons';
 import { useSite } from '@/components/providers/SiteProvider';
+import { routeHref } from '@/lib/assetPath';
 import styles from './header.module.scss';
 
 /**
@@ -39,7 +40,7 @@ export function Header() {
     <header className={headerClasses} data-testid="site-header">
       <div className={styles.inner}>
         <a
-          href="/home"
+          href={routeHref('/home')}
           className={styles.logoLink}
           aria-label={`${config.brandWordmark} Home`}
           onClick={(e) => {

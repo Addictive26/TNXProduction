@@ -7,6 +7,7 @@ import { buildDefaultProjectsCatalog } from '@/data/projects';
 import { SERVICE_PHASES } from '@/data/services';
 import { SITE_PRESETS } from '@/data/siteConfig';
 import { CmsDatabase, CmsMediaItem, CmsPublicData, InquirySubmission, MediaFolderKey } from '@/types/site';
+import { prefixCmsPublicData } from '@/lib/assetPath';
 
 export const DATA_ROOT = path.resolve(process.cwd(), 'data');
 export const CMS_STORE_PATH = path.join(DATA_DIR(), 'cms-store.json');
@@ -152,7 +153,7 @@ export async function readCmsDbPublic(): Promise<CmsPublicData> {
   const full = await readCmsDb();
   const { inquiries: _omit, ...pub } = full;
   void _omit;
-  return pub;
+  return prefixCmsPublicData(pub);
 }
 
 export async function writeCmsDb(partial: Partial<CmsDatabase>): Promise<CmsDatabase> {
@@ -246,6 +247,7 @@ async function walkFilesRecursive(
 
   const entries = await fs.readdir(baseDir, { withFileTypes: true });
   for (const entry of entries) {
+    if (entry.name.startsWith('.')) continue;
     const fullPath = path.join(baseDir, entry.name);
     const relPath = relPrefix ? `${relPrefix}/${entry.name}` : entry.name;
     if (entry.isDirectory()) {

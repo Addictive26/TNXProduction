@@ -69,3 +69,6 @@ Set-Location "d:\TNXProduction"; $env:Path = "$env:LOCALAPPDATA\Programs\nodejs;
 
 # D) Check Git Status / Sync Latest From GitHub Before Push (If Needed):
 Set-Location "d:\TNXProduction"; git status; git pull --rebase origin main
+
+# E) One-Time GitHub Sign-In as Addictive26 (Fixes Private Repo "not found") & Push:
+Set-Location "d:\TNXProduction"; git remote set-url origin https://Addictive26@github.com/Addictive26/TNXProduction.git; git config --local credential.https://github.com.username Addictive26; git credential-manager github login --username Addictive26 --web; if ($LASTEXITCODE -eq 0) { git push -u origin main }

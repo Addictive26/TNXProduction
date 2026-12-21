@@ -1,6 +1,7 @@
 'use client';
 
 import React, { useRef, useState } from 'react';
+import { uploadMediaFiles } from '@/lib/adminUploadClient';
 import { CmsMediaItem, MediaFolderKey } from '@/types/site';
 import styles from './admin.module.scss';
 
@@ -43,6 +44,7 @@ export function AdminMediaVaultTab({
   const [search, setSearch] = useState('');
   const [dragging, setDragging] = useState(false);
   const [uploading, setUploading] = useState(false);
+  const [uploadPct, setUploadPct] = useState(0);
   const [statusMsg, setStatusMsg] = useState<string | null>(null);
   const [copiedId, setCopiedId] = useState<string | null>(null);
 
@@ -50,24 +52,24 @@ export function AdminMediaVaultTab({
     const arr = Array.from(files);
     if (arr.length === 0) return;
     setUploading(true);
+    setUploadPct(0);
     setStatusMsg(null);
     try {
-      const fd = new FormData();
-      fd.append('folder', targetFolder);
-      for (const f of arr) {
-        fd.append('file', f);
-      }
-      const res = await fetch('/api/admin/upload', { method: 'POST', body: fd });
-      const data = (await res.json()) as { uploaded?: CmsMediaItem[]; error?: string };
-      if (!res.ok || !data.uploaded) {
-        throw new Error(data.error || 'Upload failed');
-      }
-      onUploadedMedia(data.uploaded);
-      setStatusMsg(`Uploaded ${data.uploaded.length} file(s) to ${targetFolder}/`);
+      const uploaded = await uploadMediaFiles({
+        folder: targetFolder,
+        files: arr,
+        onProgress: (pct, name) => {
+          setUploadPct(pct);
+          setStatusMsg(`Uploading ${name} (${pct}%)...`);
+        },
+      });
+      onUploadedMedia(uploaded);
+      setStatusMsg(`Uploaded ${uploaded.length} file(s) to ${targetFolder}/`);
     } catch (err) {
       setStatusMsg(err instanceof Error ? err.message : 'Upload failed');
     } finally {
       setUploading(false);
+      setUploadPct(0);
     }
   };
 
@@ -150,7 +152,7 @@ export function AdminMediaVaultTab({
             }
           }}
         />
-        <strong>{uploading ? 'Uploading files...' : 'Drag & Drop Reels, Videos, or Photos Here'}</strong>
+        <strong>{uploading ? `Uploading files (${uploadPct}%)...` : 'Drag & Drop Reels, Videos, or Photos Here'}</strong>
         <p className={styles.mutedText}>
           Supports MP4, WebM, MOV, JPG, PNG, WebP, AVIF, SVG (up to 250 MB per file). Served immediately with byte-range streaming.
         </p>

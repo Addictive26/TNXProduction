@@ -1,6 +1,7 @@
 'use client';
 
 import React from 'react';
+import { assetUrl } from '@/lib/assetPath';
 
 interface IconProps {
   className?: string;
@@ -126,11 +127,11 @@ export function ThemeDialIcon({
     return (
       <img
         className={className}
-        src={
+        src={assetUrl(
           darkMode
             ? '/icons/tnx/white/nd-filter-icon-whiteasset-5.svg'
             : '/icons/tnx/black/nd-filter-icon-blackasset-9.svg'
-        }
+        )}
         alt=""
         width={30}
         height={24}
@@ -172,11 +173,11 @@ export function WorkHeaderDialIcon({
   return (
     <img
       className={className}
-      src={
+      src={assetUrl(
         darkMode
           ? '/icons/tnx/white/o-dial-clean.svg'
           : '/icons/tnx/black/o-dial-clean.svg'
-      }
+      )}
       alt=""
       aria-hidden="true"
     />
@@ -193,11 +194,11 @@ export function WorkVideoModeIcon({
   return (
     <img
       className={className}
-      src={
+      src={assetUrl(
         darkMode
           ? '/icons/tnx/white/video-icon-whiteasset-3.svg'
           : '/icons/tnx/black/video-icon-blackasset-6.svg'
-      }
+      )}
       alt=""
       width={24}
       height={17}
@@ -216,11 +217,11 @@ export function WorkPhotoModeIcon({
   return (
     <img
       className={className}
-      src={
+      src={assetUrl(
         darkMode
           ? '/icons/tnx/white/photo-icon-whiteasset-7.svg'
           : '/icons/tnx/black/photo-icon-blackasset-8.svg'
-      }
+      )}
       alt=""
       width={20}
       height={17}

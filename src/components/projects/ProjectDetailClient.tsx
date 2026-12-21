@@ -5,6 +5,7 @@ import { RollingPillButton } from '@/components/buttons/RollingPillButton';
 import { SiteFooter } from '@/components/footer/SiteFooter';
 import { useSite } from '@/components/providers/SiteProvider';
 import { getProjectBySlug } from '@/data/projects';
+import { routeHref } from '@/lib/assetPath';
 import { ProjectItem } from '@/types/site';
 import styles from './project-detail.module.scss';
 
@@ -152,7 +153,7 @@ export function ProjectDetailClient({ project }: { project: ProjectItem }) {
               {relatedProjects.map((rel) => (
                 <a
                   key={rel.id}
-                  href={`/projects/${rel.slug}`}
+                  href={routeHref(`/projects/${rel.slug}`)}
                   className={styles.relatedCard}
                   data-cursor="explore"
                   onClick={(e) => {

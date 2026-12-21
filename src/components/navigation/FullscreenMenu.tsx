@@ -5,6 +5,7 @@ import gsap from 'gsap';
 import { MOTION_TIMINGS } from '@/animations/timings';
 import { useSite } from '@/components/providers/SiteProvider';
 import { getProjectBySlug } from '@/data/projects';
+import { routeHref } from '@/lib/assetPath';
 import styles from './menu.module.scss';
 
 const HANDPLAYED_NAV_LINKS = [
@@ -110,7 +111,7 @@ export function FullscreenMenu() {
                         ref={(el) => {
                           linksRef.current[idx] = el;
                         }}
-                        href={item.href}
+                        href={routeHref(item.href)}
                         className={`${styles.triptychLink} ${isDimmed ? styles.isDimmed : ''}`}
                         onMouseEnter={() => setHoveredIdx(idx)}
                         onMouseLeave={() => setHoveredIdx(null)}
@@ -177,7 +178,7 @@ export function FullscreenMenu() {
                     ref={(el) => {
                       linksRef.current[idx] = el;
                     }}
-                    href={item.href}
+                    href={routeHref(item.href)}
                     className={`${styles.menuLink} ${isDimmed ? styles.isDimmed : ''}`}
                     onMouseEnter={() => setHoveredIdx(idx)}
                     onMouseLeave={() => setHoveredIdx(null)}
@@ -199,7 +200,7 @@ export function FullscreenMenu() {
           {featuredProject ? (
             <div className={styles.featuredWrap}>
               <a
-                href={`/projects/${featuredProject.slug}`}
+                href={routeHref(`/projects/${featuredProject.slug}`)}
                 className={styles.featuredCard}
                 data-cursor="explore"
                 onClick={(e) => {
@@ -232,7 +233,7 @@ export function FullscreenMenu() {
               </a>
               <span className={styles.cityLine}>{config.addresses[0]?.split(',').slice(-2).join(',').trim() || 'Sofia, Bulgaria'}</span>
               <a
-                href="/get-an-offer"
+                href={routeHref('/get-an-offer')}
                 className={`${styles.contactLink} ${styles.offerInlineLink}`}
                 onClick={(e) => {
                   if (!e.metaKey && !e.ctrlKey) {

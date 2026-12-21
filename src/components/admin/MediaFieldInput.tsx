@@ -1,6 +1,7 @@
 'use client';
 
 import React, { useRef, useState } from 'react';
+import { uploadMediaFiles } from '@/lib/adminUploadClient';
 import { CmsMediaItem, MediaFolderKey } from '@/types/site';
 import styles from './admin.module.scss';
 
@@ -35,6 +36,7 @@ export function MediaFieldInput({
 }: MediaFieldInputProps) {
   const fileRef = useRef<HTMLInputElement | null>(null);
   const [uploading, setUploading] = useState(false);
+  const [uploadPct, setUploadPct] = useState(0);
   const [uploadError, setUploadError] = useState<string | null>(null);
   const [pickerOpen, setPickerOpen] = useState(false);
   const [pickerSearch, setPickerSearch] = useState('');
@@ -50,22 +52,21 @@ export function MediaFieldInput({
     const file = e.target.files?.[0];
     if (!file) return;
     setUploading(true);
+    setUploadPct(0);
     setUploadError(null);
     try {
-      const fd = new FormData();
-      fd.append('folder', folder);
-      fd.append('file', file);
-      const res = await fetch('/api/admin/upload', { method: 'POST', body: fd });
-      const data = (await res.json()) as { uploaded?: CmsMediaItem[]; error?: string };
-      if (!res.ok || !data.uploaded?.length) {
-        throw new Error(data.error || 'Upload failed');
-      }
-      onUploaded(data.uploaded);
-      onChange(data.uploaded[0].url);
+      const uploaded = await uploadMediaFiles({
+        folder,
+        files: [file],
+        onProgress: (pct) => setUploadPct(pct),
+      });
+      onUploaded(uploaded);
+      onChange(uploaded[0].url);
     } catch (err) {
       setUploadError(err instanceof Error ? err.message : 'Upload failed');
     } finally {
       setUploading(false);
+      setUploadPct(0);
       e.target.value = '';
     }
   };
@@ -115,6 +116,7 @@ export function MediaFieldInput({
         <input
           ref={fileRef}
           type="file"
+          data-testid="media-field-file-input"
           accept={acceptAttr}
           onChange={handleFileChange}
           style={{ display: 'none' }}
@@ -125,7 +127,9 @@ export function MediaFieldInput({
           disabled={uploading}
           onClick={() => fileRef.current?.click()}
         >
-          {uploading ? 'Uploading...' : `Upload ${acceptKind === 'video' ? 'Video / Reel' : acceptKind === 'image' ? 'Image' : 'File'}`}
+          {uploading
+            ? `Uploading ${uploadPct}%...`
+            : `Upload ${acceptKind === 'video' ? 'Video / Reel' : acceptKind === 'image' ? 'Image' : 'File'}`}
         </button>
         <button type="button" className={styles.btnOutline} onClick={() => setPickerOpen(true)}>
           Choose from Vault ({filteredItems.length})

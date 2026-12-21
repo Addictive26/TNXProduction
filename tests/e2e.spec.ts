@@ -202,11 +202,19 @@ test.describe('Core Navigation, Interactive States & Zero-Error Verification', (
     ]);
     await expect(page.getByTestId('admin-toast')).toContainText('Uploaded 2 file(s)');
 
+    // Also verify automatic multi-chunk binary upload for large reels (> 900 KB)
+    await fileInput.setInputFiles({
+      name: 'large-reel-chunked-test.mp4',
+      mimeType: 'video/mp4',
+      buffer: Buffer.alloc(1_250_000, 0x41),
+    });
+    await expect(page.getByTestId('admin-toast')).toContainText('Uploaded 1 file(s)');
+
     // Query uploaded media items from API to confirm disk persistence & test HTTP 206 byte-range video streaming
     const mediaRes = await request.get('/api/admin/media');
     expect(mediaRes.ok()).toBe(true);
     const mediaPayload = (await mediaRes.json()) as {
-      items: Array<{ id: string; url: string; kind: string; source: string; fileName: string }>;
+      items: Array<{ id: string; url: string; kind: string; source: string; fileName: string; sizeBytes: number }>;
     };
     const uploadedVideo = mediaPayload.items.find(
       (m) => m.source === 'uploaded' && m.kind === 'video' && m.fileName.includes('showreel-2022')
@@ -214,8 +222,18 @@ test.describe('Core Navigation, Interactive States & Zero-Error Verification', (
     const uploadedImage = mediaPayload.items.find(
       (m) => m.source === 'uploaded' && m.kind === 'image' && m.fileName.includes('showreel-2022')
     );
+    const uploadedChunkedVideo = mediaPayload.items.find(
+      (m) => m.source === 'uploaded' && m.kind === 'video' && m.fileName.includes('large-reel-chunked-test')
+    );
     expect(uploadedVideo, 'Uploaded MP4 should be listed in Media Vault').toBeTruthy();
     expect(uploadedImage, 'Uploaded WebP should be listed in Media Vault').toBeTruthy();
+    expect(uploadedChunkedVideo, 'Chunk-assembled >900KB MP4 should be listed in Media Vault').toBeTruthy();
+    expect(uploadedChunkedVideo!.sizeBytes).toBe(1_250_000);
+
+    const chunkRangeRes = await request.get(uploadedChunkedVideo!.url, {
+      headers: { Range: 'bytes=900000-901023' },
+    });
+    expect(chunkRangeRes.status()).toBe(206);
 
     const rangeRes = await request.get(uploadedVideo!.url, {
       headers: { Range: 'bytes=0-1023' },
@@ -231,7 +249,28 @@ test.describe('Core Navigation, Interactive States & Zero-Error Verification', (
     await page.getByRole('button', { name: 'Uploaded by Admin' }).click();
     await page.getByRole('button', { name: '+ Make Project' }).first().click();
 
+    // Also test direct 5.5 MB video upload via MediaFieldInput inside Project Editor (8 chunks @ 700 KB)
     await expect(page.getByTestId('admin-project-editor')).toBeVisible();
+    await page
+      .getByTestId('admin-project-editor')
+      .getByTestId('media-field-file-input')
+      .first()
+      .setInputFiles({
+        name: 'calgon-5mb-reel-test.mp4',
+        mimeType: 'video/mp4',
+        buffer: Buffer.alloc(5_500_000, 0x42),
+      });
+    await expect(page.getByTestId('admin-toast')).toContainText('Uploaded 1 file(s)');
+
+    const afterFieldUpload = (await (await request.get('/api/admin/media')).json()) as {
+      items: Array<{ id: string; fileName: string; sizeBytes: number }>;
+    };
+    const uploadedFiveMb = afterFieldUpload.items.find((m) =>
+      m.fileName.includes('calgon-5mb-reel-test')
+    );
+    expect(uploadedFiveMb, '5.5 MB chunked video from MediaFieldInput should exist').toBeTruthy();
+    expect(uploadedFiveMb!.sizeBytes).toBe(5_500_000);
+
     await page.fill('#proj-title', 'E2E Studio Cut');
     await page.fill('#proj-slug', 'e2e-studio-cut');
     await expect(page.getByTestId('admin-dirty-badge')).toBeVisible();
@@ -271,6 +310,12 @@ test.describe('Core Navigation, Interactive States & Zero-Error Verification', (
     }
     if (uploadedImage) {
       await request.delete('/api/admin/media', { data: { id: uploadedImage.id } });
+    }
+    if (uploadedChunkedVideo) {
+      await request.delete('/api/admin/media', { data: { id: uploadedChunkedVideo.id } });
+    }
+    if (uploadedFiveMb) {
+      await request.delete('/api/admin/media', { data: { id: uploadedFiveMb.id } });
     }
     const resetRes = await request.post('/api/cms', {
       data: { action: 'reset-defaults' },

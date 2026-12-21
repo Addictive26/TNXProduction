@@ -9,6 +9,7 @@ import {
 } from '@/components/icons/BrandIcons';
 import { useSite } from '@/components/providers/SiteProvider';
 import { getWorkProjectsFromList } from '@/data/projects';
+import { routeHref } from '@/lib/assetPath';
 import { ProjectItem } from '@/types/site';
 import styles from './work.module.scss';
 
@@ -45,7 +46,7 @@ function WorkCard({
 
   return (
     <a
-      href={`/projects/${project.slug}`}
+      href={routeHref(`/projects/${project.slug}`)}
       className={styles.card}
       data-cursor="explore"
       data-testid={`work-card-${project.slug}`}

@@ -19,6 +19,7 @@ import { ARTICLES } from '@/data/blog';
 import { buildDefaultProjectsCatalog } from '@/data/projects';
 import { SERVICE_PHASES } from '@/data/services';
 import { SITE_PRESETS } from '@/data/siteConfig';
+import { IS_STATIC_EXPORT, prefixCmsPublicData } from '@/lib/assetPath';
 import {
   ArticleItem,
   AwardItem,
@@ -79,7 +80,7 @@ interface SiteContextValue {
 }
 
 function createClientFallbackCms(): CmsPublicData {
-  return {
+  return prefixCmsPublicData({
     version: 1,
     updatedAt: '',
     sitePresets: SITE_PRESETS,
@@ -89,7 +90,7 @@ function createClientFallbackCms(): CmsPublicData {
     testimonials: { handplayed: TESTIMONIALS, tnxproduction: TNX_TESTIMONIALS },
     awards: AWARDS,
     articles: ARTICLES,
-  };
+  });
 }
 
 const SiteContext = createContext<SiteContextValue | null>(null);
@@ -150,6 +151,7 @@ export function SiteProvider({
   const prevPathnameRef = useRef<string>(pathname);
 
   const refreshCms = useCallback(async () => {
+    if (IS_STATIC_EXPORT) return;
     try {
       const res = await fetch('/api/cms', { cache: 'no-store' });
       if (res.ok) {

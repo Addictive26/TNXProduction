@@ -2,6 +2,7 @@
 
 import React from 'react';
 import { useSite } from '@/components/providers/SiteProvider';
+import { routeHref } from '@/lib/assetPath';
 import styles from './footer.module.scss';
 
 /**
@@ -25,7 +26,7 @@ export function SiteFooter() {
       <div className={styles.topGrid}>
         <div className={styles.leftCol}>
           <a
-            href="/get-an-offer"
+            href={routeHref('/get-an-offer')}
             className={`${styles.headlineLink} ${
               config.presetKey === 'tnxproduction' ? styles.headlineLinkBorderless : ''
             }`}
@@ -54,29 +55,29 @@ export function SiteFooter() {
           <span className={styles.colHeading}>Pages</span>
           <ul className={styles.linkList}>
             <li>
-              <a href="/work" onClick={(e) => handleLinkClick(e, '/work')}>
+              <a href={routeHref('/work')} onClick={(e) => handleLinkClick(e, '/work')}>
                 Work
               </a>
             </li>
             <li>
-              <a href="/our-services" onClick={(e) => handleLinkClick(e, '/our-services')}>
+              <a href={routeHref('/our-services')} onClick={(e) => handleLinkClick(e, '/our-services')}>
                 Services
               </a>
             </li>
             <li>
-              <a href="/about" onClick={(e) => handleLinkClick(e, '/about')}>
+              <a href={routeHref('/about')} onClick={(e) => handleLinkClick(e, '/about')}>
                 About
               </a>
             </li>
             {config.footerShowBlog ? (
               <>
                 <li>
-                  <a href="/blog-page" onClick={(e) => handleLinkClick(e, '/blog-page')}>
+                  <a href={routeHref('/blog-page')} onClick={(e) => handleLinkClick(e, '/blog-page')}>
                     Blog
                   </a>
                 </li>
                 <li>
-                  <a href="/get-an-offer" onClick={(e) => handleLinkClick(e, '/get-an-offer')}>
+                  <a href={routeHref('/get-an-offer')} onClick={(e) => handleLinkClick(e, '/get-an-offer')}>
                     Get an offer
                   </a>
                 </li>

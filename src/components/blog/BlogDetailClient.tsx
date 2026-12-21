@@ -4,6 +4,7 @@ import React from 'react';
 import { RollingPillButton } from '@/components/buttons/RollingPillButton';
 import { SiteFooter } from '@/components/footer/SiteFooter';
 import { useSite } from '@/components/providers/SiteProvider';
+import { routeHref } from '@/lib/assetPath';
 import { ArticleItem } from '@/types/site';
 import styles from './blog.module.scss';
 
@@ -54,7 +55,7 @@ export function BlogDetailClient({ article }: { article: ArticleItem }) {
               {related.map((item) => (
                 <a
                   key={item.slug}
-                  href={`/blog/${item.slug}`}
+                  href={routeHref(`/blog/${item.slug}`)}
                   className={styles.card}
                   data-cursor="explore"
                   onClick={(e) => {

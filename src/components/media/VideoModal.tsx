@@ -4,6 +4,7 @@ import React, { useEffect, useRef, useState } from 'react';
 import { RollingPillButton } from '@/components/buttons/RollingPillButton';
 import { CloseCrossIcon } from '@/components/icons/BrandIcons';
 import { useSite } from '@/components/providers/SiteProvider';
+import { assetUrl } from '@/lib/assetPath';
 import styles from './video-modal.module.scss';
 
 /**
@@ -102,7 +103,7 @@ export function VideoModal() {
         {hasError || (!activeVideoModal.videoMp4 && !activeVideoModal.videoWebm) ? (
           <div className={styles.fallbackCard}>
             <img
-              src={activeVideoModal.posterUrl}
+              src={assetUrl(activeVideoModal.posterUrl)}
               alt={activeVideoModal.title}
               className={styles.posterFallback}
             />
@@ -113,7 +114,7 @@ export function VideoModal() {
             key={`${activeVideoModal.videoMp4}|${activeVideoModal.videoWebm}|${activeVideoModal.posterUrl}`}
             ref={videoRef}
             className={styles.videoElement}
-            poster={activeVideoModal.posterUrl}
+            poster={assetUrl(activeVideoModal.posterUrl)}
             controls
             autoPlay
             playsInline
@@ -121,14 +122,14 @@ export function VideoModal() {
             onError={() => setHasError(true)}
           >
             {activeVideoModal.videoWebm ? (
-              <source src={activeVideoModal.videoWebm} type="video/webm" />
+              <source src={assetUrl(activeVideoModal.videoWebm)} type="video/webm" />
             ) : null}
             {activeVideoModal.videoMp4 ? (
-              <source src={activeVideoModal.videoMp4} type="video/mp4" />
+              <source src={assetUrl(activeVideoModal.videoMp4)} type="video/mp4" />
             ) : null}
             <track
               kind="captions"
-              src="/videos/ambient-captions.vtt"
+              src={assetUrl('/videos/ambient-captions.vtt')}
               srcLang="en"
               label="English"
               default

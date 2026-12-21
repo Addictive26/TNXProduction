@@ -2,6 +2,7 @@
 
 import React, { useRef, useState } from 'react';
 import { useSite } from '@/components/providers/SiteProvider';
+import { parseSafeJsonResponse, uploadMediaFiles } from '@/lib/adminUploadClient';
 import {
   BrandPresetKey,
   CmsDatabase,
@@ -67,6 +68,7 @@ export function AdminConsole({ initialDb, initialMedia, initialAuth }: AdminCons
   const quickUploadRef = useRef<HTMLInputElement | null>(null);
   const [quickFolder, setQuickFolder] = useState<MediaFolderKey>('reels');
   const [quickUploading, setQuickUploading] = useState(false);
+  const [quickUploadPct, setQuickUploadPct] = useState(0);
 
   const showToast = (msg: string) => {
     setToast(msg);
@@ -87,12 +89,20 @@ export function AdminConsole({ initialDb, initialMedia, initialAuth }: AdminCons
       fetch('/api/admin/media', { cache: 'no-store' }),
     ]);
     if (cmsRes.ok) {
-      const nextDb = (await cmsRes.json()) as CmsDatabase;
-      setDb(nextDb);
+      try {
+        const nextDb = await parseSafeJsonResponse<CmsDatabase>(cmsRes);
+        setDb(nextDb);
+      } catch {
+        // Ignore transient parse failures
+      }
     }
     if (mediaRes.ok) {
-      const mData = (await mediaRes.json()) as { items?: CmsMediaItem[] };
-      if (mData.items) setMediaItems(mData.items);
+      try {
+        const mData = await parseSafeJsonResponse<{ items?: CmsMediaItem[] }>(mediaRes);
+        if (mData.items) setMediaItems(mData.items);
+      } catch {
+        // Ignore transient parse failures
+      }
     }
   };
 
@@ -121,10 +131,7 @@ export function AdminConsole({ initialDb, initialMedia, initialAuth }: AdminCons
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify(db),
       });
-      const data = (await res.json()) as CmsDatabase & { error?: string };
-      if (!res.ok) {
-        throw new Error(data.error || 'Failed to save changes');
-      }
+      const data = await parseSafeJsonResponse<CmsDatabase>(res);
       setDb(data);
       setDirty(false);
       await refreshCms();
@@ -199,20 +206,16 @@ export function AdminConsole({ initialDb, initialMedia, initialAuth }: AdminCons
 
   const handleQuickUpload = async (files: FileList) => {
     setQuickUploading(true);
+    setQuickUploadPct(0);
     try {
-      const fd = new FormData();
-      fd.append('folder', quickFolder);
-      for (const f of Array.from(files)) {
-        fd.append('file', f);
-      }
-      const res = await fetch('/api/admin/upload', { method: 'POST', body: fd });
-      const data = (await res.json()) as { uploaded?: CmsMediaItem[]; error?: string };
-      if (!res.ok || !data.uploaded?.length) {
-        throw new Error(data.error || 'Upload failed');
-      }
-      handleUploadedMedia(data.uploaded);
-      if (data.uploaded.length === 1) {
-        handleCreateProjectFromMedia(data.uploaded[0]);
+      const uploaded = await uploadMediaFiles({
+        folder: quickFolder,
+        files,
+        onProgress: (pct) => setQuickUploadPct(pct),
+      });
+      handleUploadedMedia(uploaded);
+      if (uploaded.length === 1) {
+        handleCreateProjectFromMedia(uploaded[0]);
       } else {
         setSection('media');
       }
@@ -220,6 +223,7 @@ export function AdminConsole({ initialDb, initialMedia, initialAuth }: AdminCons
       showToast(err instanceof Error ? err.message : 'Quick upload failed');
     } finally {
       setQuickUploading(false);
+      setQuickUploadPct(0);
     }
   };
 
@@ -431,7 +435,7 @@ export function AdminConsole({ initialDb, initialMedia, initialAuth }: AdminCons
                   />
                   <strong>
                     {quickUploading
-                      ? 'Uploading & creating showcase...'
+                      ? `Uploading & creating showcase (${quickUploadPct}%)...`
                       : 'Upload New Reel, Video or Photo to Live Server'}
                   </strong>
                   <p className={styles.mutedText}>
@@ -578,39 +582,43 @@ export function AdminConsole({ initialDb, initialMedia, initialAuth }: AdminCons
             <AdminInquiriesAndAccessTab
               inquiries={db.inquiries}
               onUpdateInquiryStatus={async (id, status) => {
-                const res = await fetch('/api/inquiries', {
-                  method: 'PATCH',
-                  headers: { 'Content-Type': 'application/json' },
-                  body: JSON.stringify({ id, status }),
-                });
-                if (res.ok) {
-                  const data = (await res.json()) as { inquiries: InquirySubmission[] };
+                try {
+                  const res = await fetch('/api/inquiries', {
+                    method: 'PATCH',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({ id, status }),
+                  });
+                  const data = await parseSafeJsonResponse<{ inquiries: InquirySubmission[] }>(res);
                   setDb((prev) => ({ ...prev, inquiries: data.inquiries }));
                   showToast('Inquiry status updated');
+                } catch (err) {
+                  showToast(err instanceof Error ? err.message : 'Could not update inquiry');
                 }
               }}
               onDeleteInquiry={async (id) => {
-                const res = await fetch('/api/inquiries', {
-                  method: 'DELETE',
-                  headers: { 'Content-Type': 'application/json' },
-                  body: JSON.stringify({ id }),
-                });
-                if (res.ok) {
-                  const data = (await res.json()) as { inquiries: InquirySubmission[] };
+                try {
+                  const res = await fetch('/api/inquiries', {
+                    method: 'DELETE',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({ id }),
+                  });
+                  const data = await parseSafeJsonResponse<{ inquiries: InquirySubmission[] }>(res);
                   setDb((prev) => ({ ...prev, inquiries: data.inquiries }));
                   showToast('Inquiry deleted');
+                } catch (err) {
+                  showToast(err instanceof Error ? err.message : 'Could not delete inquiry');
                 }
               }}
               lockEnabled={auth.lockEnabled}
               envManaged={auth.envManaged}
               onConfigurePasscode={async (passcode) => {
-                const res = await fetch('/api/admin/auth', {
-                  method: 'POST',
-                  headers: { 'Content-Type': 'application/json' },
-                  body: JSON.stringify({ action: 'configure', passcode }),
-                });
-                const data = (await res.json()) as { lockEnabled?: boolean; error?: string };
-                if (res.ok) {
+                try {
+                  const res = await fetch('/api/admin/auth', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({ action: 'configure', passcode }),
+                  });
+                  const data = await parseSafeJsonResponse<{ lockEnabled?: boolean }>(res);
                   setAuth((prev) => ({
                     ...prev,
                     lockEnabled: Boolean(data.lockEnabled),
@@ -621,23 +629,25 @@ export function AdminConsole({ initialDb, initialMedia, initialAuth }: AdminCons
                       ? 'Studio passcode enabled'
                       : 'Studio passcode lock removed'
                   );
-                } else {
-                  showToast(data.error || 'Could not update passcode');
+                } catch (err) {
+                  showToast(err instanceof Error ? err.message : 'Could not update passcode');
                 }
               }}
               onResetDefaults={async () => {
-                const res = await fetch('/api/cms', {
-                  method: 'POST',
-                  headers: { 'Content-Type': 'application/json' },
-                  body: JSON.stringify({ action: 'reset-defaults' }),
-                });
-                if (res.ok) {
-                  const nextDb = (await res.json()) as CmsDatabase;
+                try {
+                  const res = await fetch('/api/cms', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({ action: 'reset-defaults' }),
+                  });
+                  const nextDb = await parseSafeJsonResponse<CmsDatabase>(res);
                   setDb(nextDb);
                   setDirty(false);
                   await refreshCms();
                   broadcastSync();
                   showToast('Restored default site content cleanly');
+                } catch (err) {
+                  showToast(err instanceof Error ? err.message : 'Reset failed');
                 }
               }}
             />

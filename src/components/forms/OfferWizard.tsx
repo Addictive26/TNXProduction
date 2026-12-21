@@ -5,6 +5,7 @@ import { RollingPillButton } from '@/components/buttons/RollingPillButton';
 import { SiteFooter } from '@/components/footer/SiteFooter';
 import { ArrowRightIcon } from '@/components/icons/BrandIcons';
 import { useSite } from '@/components/providers/SiteProvider';
+import { IS_STATIC_EXPORT, routeHref } from '@/lib/assetPath';
 import styles from './offer.module.scss';
 
 const PROJECT_TYPES = [
@@ -110,24 +111,26 @@ export function OfferWizard() {
     }
     setValidationError(null);
     setSubmitted(true);
-    void fetch('/api/inquiries', {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({
-        fullName: form.fullName,
-        company: form.company,
-        email: form.email,
-        phone: form.phone,
-        selectedTypes: form.selectedTypes,
-        deliverableScope: form.deliverableScope,
-        location: form.location,
-        budget: form.budget,
-        timeline: form.timeline,
-        notes: form.notes,
-      }),
-    }).catch(() => {
-      // Confirmation UI remains graceful if storage network request fails
-    });
+    if (!IS_STATIC_EXPORT) {
+      void fetch('/api/inquiries', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          fullName: form.fullName,
+          company: form.company,
+          email: form.email,
+          phone: form.phone,
+          selectedTypes: form.selectedTypes,
+          deliverableScope: form.deliverableScope,
+          location: form.location,
+          budget: form.budget,
+          timeline: form.timeline,
+          notes: form.notes,
+        }),
+      }).catch(() => {
+        // Confirmation UI remains graceful if storage network request fails
+      });
+    }
   };
 
   const stepInfo = STEP_META[step];
@@ -417,7 +420,7 @@ export function OfferWizard() {
                     <span>
                       I acknowledge the{' '}
                       <a
-                        href="/blog/gdpr-compliance"
+                        href={routeHref('/blog/gdpr-compliance')}
                         className={styles.privacyInlineLink}
                         onClick={(e) => {
                           e.preventDefault();

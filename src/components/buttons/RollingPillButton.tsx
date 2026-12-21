@@ -2,6 +2,7 @@
 
 import React from 'react';
 import { useSite } from '@/components/providers/SiteProvider';
+import { routeHref } from '@/lib/assetPath';
 import styles from './rolling-pill.module.scss';
 
 interface RollingPillButtonProps {
@@ -56,7 +57,7 @@ export function RollingPillButton({
     const isExternal = href.startsWith('http') || href.startsWith('mailto:') || href.startsWith('tel:');
     return (
       <a
-        href={href}
+        href={isExternal ? href : routeHref(href)}
         target={isExternal && href.startsWith('http') ? '_blank' : undefined}
         rel={isExternal && href.startsWith('http') ? 'noopener noreferrer' : undefined}
         aria-label={ariaLabel || label}

@@ -8,6 +8,7 @@ import { Header } from '@/components/navigation/Header';
 import { SiteProvider } from '@/components/providers/SiteProvider';
 import { PageTransitionOverlay } from '@/components/transitions/PageTransitionOverlay';
 import { readCmsDbPublic } from '@/lib/cmsStore';
+import { assetUrl } from '@/lib/assetPath';
 import '@/styles/globals.scss';
 
 export const dynamic = 'force-dynamic';
@@ -34,14 +35,14 @@ export default async function RootLayout({ children }: { children: React.ReactNo
       <head>
         <link
           rel="preload"
-          href="/fonts/satoshi-400.woff2"
+          href={assetUrl('/fonts/satoshi-400.woff2')}
           as="font"
           type="font/woff2"
           crossOrigin="anonymous"
         />
         <link
           rel="preload"
-          href="/fonts/cormorant-300-latin.woff2"
+          href={assetUrl('/fonts/cormorant-300-latin.woff2')}
           as="font"
           type="font/woff2"
           crossOrigin="anonymous"
