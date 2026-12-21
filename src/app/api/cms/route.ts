@@ -1,6 +1,13 @@
 import { NextRequest, NextResponse } from 'next/server';
 import { isAdminAuthorized } from '@/lib/adminAuth';
-import { readCmsDb, readCmsDbPublic, resetCmsDbToDefaults, writeCmsDb } from '@/lib/cmsStore';
+import {
+  isStorageWritable,
+  readCmsDb,
+  readCmsDbPublic,
+  READ_ONLY_SERVERLESS_MESSAGE,
+  resetCmsDbToDefaults,
+  writeCmsDb,
+} from '@/lib/cmsStore';
 import { CmsDatabase } from '@/types/site';
 
 export const dynamic = 'force-dynamic';
@@ -26,6 +33,9 @@ export async function PUT(req: NextRequest) {
   if (!(await isAdminAuthorized())) {
     return NextResponse.json({ error: 'Unauthorized' }, { status: 401 });
   }
+  if (!isStorageWritable()) {
+    return NextResponse.json({ error: READ_ONLY_SERVERLESS_MESSAGE }, { status: 501 });
+  }
 
   try {
     const payload = (await req.json()) as Partial<CmsDatabase>;
@@ -44,6 +54,9 @@ export async function PUT(req: NextRequest) {
 export async function POST(req: NextRequest) {
   if (!(await isAdminAuthorized())) {
     return NextResponse.json({ error: 'Unauthorized' }, { status: 401 });
+  }
+  if (!isStorageWritable()) {
+    return NextResponse.json({ error: READ_ONLY_SERVERLESS_MESSAGE }, { status: 501 });
   }
 
   try {

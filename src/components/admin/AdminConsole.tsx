@@ -38,6 +38,7 @@ interface AdminConsoleProps {
     lockEnabled: boolean;
     authorized: boolean;
     envManaged: boolean;
+    storageWritable?: boolean;
   };
 }
 
@@ -360,6 +361,24 @@ export function AdminConsole({ initialDb, initialMedia, initialAuth }: AdminCons
         </aside>
 
         <main className={styles.mainPanel}>
+          {auth.storageWritable === false ? (
+            <div
+              role="status"
+              style={{
+                padding: '12px 16px',
+                borderRadius: '12px',
+                border: '1px solid #d97706',
+                backgroundColor: 'rgba(217, 119, 6, 0.12)',
+                fontSize: '13px',
+                lineHeight: 1.5,
+              }}
+            >
+              <strong>Read-Only Serverless Hosting Detected (Vercel):</strong> Direct video/photo
+              uploads and CMS file saves require a persistent writable disk. Edit and upload reels
+              locally (<code>npm run dev</code> → <code>/admin</code>) and push to GitHub, or host
+              on Railway / Render / VPS with writable storage (or attach cloud Blob + database).
+            </div>
+          ) : null}
           {section === 'overview' ? (
             <>
               <div className={styles.card}>

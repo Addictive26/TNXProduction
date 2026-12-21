@@ -6,7 +6,9 @@ import { isAdminAuthorized } from '@/lib/adminAuth';
 import {
   ALLOWED_MEDIA_FOLDERS,
   getMimeTypeForExt,
+  isStorageWritable,
   isSupportedMediaUpload,
+  READ_ONLY_SERVERLESS_MESSAGE,
   UPLOADS_ROOT,
 } from '@/lib/cmsStore';
 import { CmsMediaItem, MediaFolderKey } from '@/types/site';
@@ -168,6 +170,9 @@ async function handleChunkUpload(req: NextRequest): Promise<NextResponse> {
 export async function POST(req: NextRequest) {
   if (!(await isAdminAuthorized())) {
     return NextResponse.json({ error: 'Unauthorized' }, { status: 401 });
+  }
+  if (!isStorageWritable()) {
+    return NextResponse.json({ error: READ_ONLY_SERVERLESS_MESSAGE }, { status: 501 });
   }
 
   try {

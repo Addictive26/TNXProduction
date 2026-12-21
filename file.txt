@@ -10,20 +10,20 @@ App URL           : http://127.0.0.1:3000
 1. ONE-COPY START APPLICATION (RECOMMENDED — PRODUCTION MODE)
    Copy this entire line, paste into PowerShell, and press Enter:
 --------------------------------------------------------------------
-Set-Location "d:\TNXProduction"; $env:Path = "$env:LOCALAPPDATA\Programs\nodejs;$env:Path"; if (-not (Test-Path "node_modules")) { npm install }; if (-not (Test-Path ".next\BUILD_ID")) { npm run build }; $null = Start-Job { for ($i = 0; $i -lt 45; $i++) { try { if ((Invoke-WebRequest "http://127.0.0.1:3000/home" -UseBasicParsing -TimeoutSec 1).StatusCode -eq 200) { Start-Process "http://127.0.0.1:3000/home"; break } } catch {}; Start-Sleep -Milliseconds 400 } }; npm run start
+Get-NetTCPConnection -LocalPort 3000 -ErrorAction SilentlyContinue | Where-Object { $_.OwningProcess -gt 0 } | Select-Object -ExpandProperty OwningProcess -Unique | ForEach-Object { Stop-Process -Id $_ -Force -ErrorAction SilentlyContinue }; Set-Location "d:\TNXProduction"; $env:Path = "$env:LOCALAPPDATA\Programs\nodejs;$env:Path"; if (-not (Test-Path "node_modules")) { npm install }; if (-not (Test-Path ".next\BUILD_ID")) { npm run build }; $null = Start-Job { for ($i = 0; $i -lt 45; $i++) { try { if ((Invoke-WebRequest "http://127.0.0.1:3000/home" -UseBasicParsing -TimeoutSec 1).StatusCode -eq 200) { Start-Process "http://127.0.0.1:3000/home"; break } } catch {}; Start-Sleep -Milliseconds 400 } }; npm run start
 
 
 --------------------------------------------------------------------
 2. ONE-COPY START APPLICATION (DEVELOPMENT / HOT-RELOAD MODE)
    Copy this entire line, paste into PowerShell, and press Enter:
 --------------------------------------------------------------------
-Set-Location "d:\TNXProduction"; $env:Path = "$env:LOCALAPPDATA\Programs\nodejs;$env:Path"; if (-not (Test-Path "node_modules")) { npm install }; $null = Start-Job { for ($i = 0; $i -lt 90; $i++) { try { if ((Invoke-WebRequest "http://127.0.0.1:3000/home" -UseBasicParsing -TimeoutSec 1).StatusCode -eq 200) { Start-Process "http://127.0.0.1:3000/home"; break } } catch {}; Start-Sleep -Milliseconds 500 } }; npm run dev
+Get-NetTCPConnection -LocalPort 3000 -ErrorAction SilentlyContinue | Where-Object { $_.OwningProcess -gt 0 } | Select-Object -ExpandProperty OwningProcess -Unique | ForEach-Object { Stop-Process -Id $_ -Force -ErrorAction SilentlyContinue }; Set-Location "d:\TNXProduction"; $env:Path = "$env:LOCALAPPDATA\Programs\nodejs;$env:Path"; if (-not (Test-Path "node_modules")) { npm install }; $null = Start-Job { for ($i = 0; $i -lt 90; $i++) { try { if ((Invoke-WebRequest "http://127.0.0.1:3000/home" -UseBasicParsing -TimeoutSec 1).StatusCode -eq 200) { Start-Process "http://127.0.0.1:3000/home"; break } } catch {}; Start-Sleep -Milliseconds 500 } }; npm run dev
 
 
 --------------------------------------------------------------------
 3. ONE-COPY REBUILD & START (AFTER EDITING CODE)
 --------------------------------------------------------------------
-Set-Location "d:\TNXProduction"; $env:Path = "$env:LOCALAPPDATA\Programs\nodejs;$env:Path"; npm run typecheck; if ($LASTEXITCODE -eq 0) { npm run build }; if ($LASTEXITCODE -eq 0) { $null = Start-Job { for ($i = 0; $i -lt 45; $i++) { try { if ((Invoke-WebRequest "http://127.0.0.1:3000/home" -UseBasicParsing -TimeoutSec 1).StatusCode -eq 200) { Start-Process "http://127.0.0.1:3000/home"; break } } catch {}; Start-Sleep -Milliseconds 400 } }; npm run start }
+Get-NetTCPConnection -LocalPort 3000 -ErrorAction SilentlyContinue | Where-Object { $_.OwningProcess -gt 0 } | Select-Object -ExpandProperty OwningProcess -Unique | ForEach-Object { Stop-Process -Id $_ -Force -ErrorAction SilentlyContinue }; Set-Location "d:\TNXProduction"; $env:Path = "$env:LOCALAPPDATA\Programs\nodejs;$env:Path"; npm run typecheck; if ($LASTEXITCODE -eq 0) { npm run build }; if ($LASTEXITCODE -eq 0) { $null = Start-Job { for ($i = 0; $i -lt 45; $i++) { try { if ((Invoke-WebRequest "http://127.0.0.1:3000/home" -UseBasicParsing -TimeoutSec 1).StatusCode -eq 200) { Start-Process "http://127.0.0.1:3000/home"; break } } catch {}; Start-Sleep -Milliseconds 400 } }; npm run start }
 
 
 --------------------------------------------------------------------

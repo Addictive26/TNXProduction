@@ -10,13 +10,25 @@ import { CmsDatabase, CmsMediaItem, CmsPublicData, InquirySubmission, MediaFolde
 import { prefixCmsPublicData } from '@/lib/assetPath';
 
 export const DATA_ROOT = path.resolve(process.cwd(), 'data');
-export const CMS_STORE_PATH = path.join(DATA_DIR(), 'cms-store.json');
-export const CMS_BACKUP_PATH = path.join(DATA_DIR(), 'cms-store.backup.json');
-export const UPLOADS_ROOT = path.join(DATA_DIR(), 'uploads');
+export const CMS_STORE_PATH = path.join(DATA_ROOT, 'cms-store.json');
+export const CMS_BACKUP_PATH = path.join(DATA_ROOT, 'cms-store.backup.json');
+export const UPLOADS_ROOT = path.join(DATA_ROOT, 'uploads');
 const PUBLIC_ROOT = path.resolve(process.cwd(), 'public');
 
-function DATA_DIR(): string {
-  return DATA_ROOT;
+export const READ_ONLY_SERVERLESS_MESSAGE =
+  'This serverless deployment (Vercel) uses a read-only filesystem. Edit and upload media locally (npm run dev -> /admin) then push to GitHub, or host on a persistent server (Railway, Render, Fly.io, VPS) with writable data/ storage.';
+
+export function isStorageWritable(): boolean {
+  if (process.env.VERCEL === '1') {
+    return false;
+  }
+  try {
+    const testDir = fsSync.existsSync(DATA_ROOT) ? DATA_ROOT : process.cwd();
+    fsSync.accessSync(testDir, fsSync.constants.W_OK);
+    return true;
+  } catch {
+    return false;
+  }
 }
 
 export const ALLOWED_MEDIA_FOLDERS: MediaFolderKey[] = [

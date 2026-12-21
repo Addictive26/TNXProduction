@@ -1,7 +1,12 @@
 import type { Metadata } from 'next';
 import { AdminConsole } from '@/components/admin/AdminConsole';
 import { isAdminAuthorized, isPasscodeLockEnabled } from '@/lib/adminAuth';
-import { buildSeedCmsDatabase, listAllMediaItems, readCmsDb } from '@/lib/cmsStore';
+import {
+  buildSeedCmsDatabase,
+  isStorageWritable,
+  listAllMediaItems,
+  readCmsDb,
+} from '@/lib/cmsStore';
 
 export const dynamic = 'force-dynamic';
 
@@ -14,6 +19,7 @@ export default async function AdminPage() {
   const lockEnabled = isPasscodeLockEnabled();
   const authorized = await isAdminAuthorized();
   const envManaged = Boolean(process.env.ADMIN_ACCESS_KEY?.trim());
+  const storageWritable = isStorageWritable();
 
   const initialDb = authorized ? await readCmsDb() : buildSeedCmsDatabase();
   const initialMedia = authorized ? await listAllMediaItems() : [];
@@ -22,7 +28,7 @@ export default async function AdminPage() {
     <AdminConsole
       initialDb={initialDb}
       initialMedia={initialMedia}
-      initialAuth={{ lockEnabled, authorized, envManaged }}
+      initialAuth={{ lockEnabled, authorized, envManaged, storageWritable }}
     />
   );
 }
