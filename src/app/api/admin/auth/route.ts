@@ -7,6 +7,7 @@ import {
   setAdminPasscodeConfig,
   verifyAdminPasscode,
 } from '@/lib/adminAuth';
+import { isStorageWritable, READ_ONLY_SERVERLESS_MESSAGE } from '@/lib/cmsStore';
 
 export const dynamic = 'force-dynamic';
 
@@ -41,6 +42,9 @@ export async function POST(req: NextRequest) {
         { error: 'Passcode is controlled via ADMIN_ACCESS_KEY environment variable.' },
         { status: 400 }
       );
+    }
+    if (!isStorageWritable()) {
+      return NextResponse.json({ error: READ_ONLY_SERVERLESS_MESSAGE }, { status: 501 });
     }
     const nextState = setAdminPasscodeConfig(body.passcode ?? null);
     const res = NextResponse.json({ ok: true, lockEnabled: nextState.enabled });

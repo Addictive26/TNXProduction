@@ -713,15 +713,19 @@ export function getHomeProjectsFromList(
   list: ProjectItem[],
   preset: 'handplayed' | 'tnxproduction'
 ): ProjectItem[] {
+  const orderVal = (n?: number | null) => {
+    const num = Number(n);
+    return Number.isFinite(num) && num > 0 ? num : 99;
+  };
   if (preset === 'tnxproduction') {
     const featured = list
       .filter((p) => p.featuredOnTnxHome)
-      .sort((a, b) => (a.tnxHomeOrder ?? 99) - (b.tnxHomeOrder ?? 99));
+      .sort((a, b) => orderVal(a.tnxHomeOrder) - orderVal(b.tnxHomeOrder));
     return featured.length > 0 ? featured : TNX_HOME_PROJECTS;
   }
   const featured = list
     .filter((p) => p.featuredOnHome)
-    .sort((a, b) => (a.homeOrder ?? 99) - (b.homeOrder ?? 99));
+    .sort((a, b) => orderVal(a.homeOrder) - orderVal(b.homeOrder));
   return featured.length > 0 ? featured : HOME_PROJECTS;
 }
 

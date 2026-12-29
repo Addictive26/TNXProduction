@@ -5,6 +5,7 @@ import { RollingPillButton } from '@/components/buttons/RollingPillButton';
 import { CloseCrossIcon } from '@/components/icons/BrandIcons';
 import { useSite } from '@/components/providers/SiteProvider';
 import { assetUrl } from '@/lib/assetPath';
+import { resolveProjectPosterUrl, resolveVideoPlayback } from '@/lib/videoSource';
 import styles from './video-modal.module.scss';
 
 /**
@@ -39,7 +40,7 @@ export function VideoModal() {
 
       if (e.key === 'Tab' && dialogRef.current) {
         const focusables = dialogRef.current.querySelectorAll<HTMLElement>(
-          'a[href], button:not([disabled]), video, [tabindex]:not([tabindex="-1"])'
+          'a[href], button:not([disabled]), video, iframe, [tabindex]:not([tabindex="-1"])'
         );
         if (focusables.length === 0) return;
         const first = focusables[0];
@@ -62,6 +63,17 @@ export function VideoModal() {
   }, [activeVideoModal, closeVideoModal]);
 
   if (!activeVideoModal) return null;
+
+  const playback = resolveVideoPlayback(
+    activeVideoModal.videoMp4,
+    activeVideoModal.videoWebm,
+    activeVideoModal.vimeoId
+  );
+  const resolvedPoster = resolveProjectPosterUrl(
+    activeVideoModal.posterUrl,
+    activeVideoModal.videoMp4,
+    activeVideoModal.videoWebm
+  );
 
   return (
     <div
@@ -100,10 +112,34 @@ export function VideoModal() {
       </div>
 
       <div className={styles.playerWrap}>
-        {hasError || (!activeVideoModal.videoMp4 && !activeVideoModal.videoWebm) ? (
+        {playback.kind === 'youtube' || playback.kind === 'vimeo' || playback.kind === 'iframe' ? (
+          <iframe
+            key={
+              playback.kind === 'iframe'
+                ? playback.url
+                : `${playback.kind}-${playback.id}`
+            }
+            src={
+              playback.kind === 'iframe'
+                ? playback.url
+                : playback.getEmbedUrl({
+                    autoplay: true,
+                    muted: false,
+                    loop: false,
+                    controls: true,
+                  })
+            }
+            title={activeVideoModal.title}
+            className={styles.videoElement}
+            style={{ border: 0 }}
+            allow="autoplay; fullscreen; picture-in-picture; encrypted-media"
+            allowFullScreen
+            data-testid="video-modal-embed"
+          />
+        ) : hasError || playback.kind === 'none' ? (
           <div className={styles.fallbackCard}>
             <img
-              src={assetUrl(activeVideoModal.posterUrl)}
+              src={resolvedPoster}
               alt={activeVideoModal.title}
               className={styles.posterFallback}
             />
@@ -111,21 +147,21 @@ export function VideoModal() {
           </div>
         ) : (
           <video
-            key={`${activeVideoModal.videoMp4}|${activeVideoModal.videoWebm}|${activeVideoModal.posterUrl}`}
+            key={`${playback.mp4}|${playback.webm}|${resolvedPoster}`}
             ref={videoRef}
             className={styles.videoElement}
-            poster={assetUrl(activeVideoModal.posterUrl)}
+            poster={resolvedPoster || undefined}
             controls
             autoPlay
             playsInline
             preload="metadata"
             onError={() => setHasError(true)}
           >
-            {activeVideoModal.videoWebm ? (
-              <source src={assetUrl(activeVideoModal.videoWebm)} type="video/webm" />
+            {playback.webm ? (
+              <source src={playback.webm} type="video/webm" />
             ) : null}
-            {activeVideoModal.videoMp4 ? (
-              <source src={assetUrl(activeVideoModal.videoMp4)} type="video/mp4" />
+            {playback.mp4 ? (
+              <source src={playback.mp4} type="video/mp4" />
             ) : null}
             <track
               kind="captions"

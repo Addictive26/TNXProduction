@@ -12,6 +12,22 @@ const ROUTES_TO_CHECK = [
 ];
 
 test.describe('Core Navigation, Interactive States & Zero-Error Verification', () => {
+  let savedCmsSnapshot: unknown = null;
+
+  test.beforeAll(async ({ request }) => {
+    const res = await request.get('/api/cms?scope=admin');
+    if (res.ok()) {
+      savedCmsSnapshot = await res.json();
+    }
+    await request.post('/api/cms', { data: { action: 'reset-defaults' } });
+  });
+
+  test.afterAll(async ({ request }) => {
+    if (savedCmsSnapshot) {
+      await request.put('/api/cms', { data: savedCmsSnapshot });
+    }
+  });
+
   test('All primary routes render cleanly with zero console/page errors and zero overflow', async ({
     page,
   }) => {
@@ -278,9 +294,28 @@ test.describe('Core Navigation, Interactive States & Zero-Error Verification', (
     await page.getByTestId('admin-save-all').click();
     await expect(page.getByTestId('admin-dirty-badge')).toHaveCount(0);
 
-    // Open the newly created project SSR route directly to verify live CMS persistence
+    // Verify YouTube URL pasting in Main Video / Reel shows real YouTube thumbnail & iframe playback
+    await page.getByLabel('Main Video / Reel (.mp4 / .mov / YouTube / Vimeo)').fill(
+      'https://www.youtube.com/watch?v=0yZcDeVsj_Y'
+    );
+    await expect(
+      page.locator('img[src="https://i.ytimg.com/vi/0yZcDeVsj_Y/hqdefault.jpg"]')
+    ).toBeVisible();
+    await page.getByTestId('admin-save-all').click();
+    await expect(page.getByTestId('admin-dirty-badge')).toHaveCount(0);
+
+    // Open the newly created project SSR route directly to verify live YouTube embed & modal playback
     await page.goto('/projects/e2e-studio-cut', { waitUntil: 'networkidle' });
     await expect(page.locator('h1').first()).toContainText('E2E Studio Cut');
+    await expect(
+      page.locator('iframe[src*="youtube-nocookie.com/embed/0yZcDeVsj_Y"]')
+    ).toBeVisible();
+    await page.getByRole('button', { name: /Play E2E Studio Cut/i }).click();
+    await expect(page.getByTestId('video-modal-embed')).toHaveAttribute(
+      'src',
+      /youtube-nocookie\.com\/embed\/0yZcDeVsj_Y/
+    );
+    await page.keyboard.press('Escape');
 
     await page.goto('/work', { waitUntil: 'networkidle' });
     await expect(page.getByTestId('work-grid')).toContainText('E2E Studio Cut');

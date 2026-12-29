@@ -3,6 +3,7 @@
 import React, { useState } from 'react';
 import { RollingPillButton } from '@/components/buttons/RollingPillButton';
 import { SiteFooter } from '@/components/footer/SiteFooter';
+import { SmartVideoBackdrop } from '@/components/media/SmartVideoBackdrop';
 import { useSite } from '@/components/providers/SiteProvider';
 import { getProjectBySlug } from '@/data/projects';
 import { routeHref } from '@/lib/assetPath';
@@ -17,14 +18,12 @@ import styles from './project-detail.module.scss';
  * - 2-column Keep exploring showcase
  */
 export function ProjectDetailClient({ project }: { project: ProjectItem }) {
-  const { projects, openVideoModal, navigateWithTransition } = useSite();
+  const { projects, openVideoModal, navigateWithTransition, prefersReducedMotion } = useSite();
   const [castExpanded, setCastExpanded] = useState(false);
 
   const relatedProjects = project.relatedSlugs
     .map((slug) => getProjectBySlug(slug, projects))
     .filter((item): item is ProjectItem => Boolean(item));
-
-  const hasVideo = Boolean(project.localVideoMp4 || project.localVideoWebm) && project.mediaKind !== 'photo';
 
   const visibleCredits = castExpanded
     ? [...project.crewList, ...project.fullCastExtra]
@@ -46,25 +45,18 @@ export function ProjectDetailClient({ project }: { project: ProjectItem }) {
     <article className={styles.pageWrap}>
       <section className={styles.heroBanner}>
         <div className={styles.heroMediaBox} data-cursor="play">
-          {hasVideo ? (
-            <video
-              key={`${project.id}-${project.localVideoMp4}-${project.localVideoWebm}`}
+          {project.mediaKind !== 'photo' ? (
+            <SmartVideoBackdrop
+              title={project.title}
+              videoMp4={project.localVideoMp4}
+              videoWebm={project.localVideoWebm}
+              vimeoId={project.vimeoId}
+              posterUrl={project.posterUrl}
               className={styles.heroVideo}
-              poster={project.posterUrl}
               autoPlay
-              muted
-              loop
-              playsInline
-              preload="metadata"
-              aria-hidden="true"
-            >
-              {project.localVideoWebm ? (
-                <source src={project.localVideoWebm} type="video/webm" />
-              ) : null}
-              {project.localVideoMp4 ? (
-                <source src={project.localVideoMp4} type="video/mp4" />
-              ) : null}
-            </video>
+              mountIframe
+              reducedMotion={prefersReducedMotion}
+            />
           ) : (
             <img
               src={project.posterUrl}

@@ -4,6 +4,7 @@ import React, { useEffect, useRef, useState } from 'react';
 import { RollingPillButton } from '@/components/buttons/RollingPillButton';
 import { SiteFooter } from '@/components/footer/SiteFooter';
 import { CloseCrossIcon } from '@/components/icons/BrandIcons';
+import { SmartVideoBackdrop } from '@/components/media/SmartVideoBackdrop';
 import { useSite } from '@/components/providers/SiteProvider';
 import { AwardItem } from '@/types/site';
 import styles from './about.module.scss';
@@ -17,7 +18,7 @@ import styles from './about.module.scss';
  * - In short statement + Awards strip (on handplayed preset or when configured)
  */
 export function AboutShowcase() {
-  const { config, crewMembers, testimonials, awards, openVideoModal } = useSite();
+  const { config, crewMembers, testimonials, awards, openVideoModal, prefersReducedMotion } = useSite();
   const [testimonialIdx, setTestimonialIdx] = useState(0);
   const [openBioId, setOpenBioId] = useState<string | null>(null);
   const [activeAward, setActiveAward] = useState<AwardItem | null>(null);
@@ -55,19 +56,17 @@ export function AboutShowcase() {
       <section className="container-large">
         {/* Centered H1 + View Showreel overlay inside calc(100vh - 88px) showreel frame */}
         <div className={styles.showreelBox} data-cursor="play">
-          <video
+          <SmartVideoBackdrop
+            title={`${config.brandWordmark} Showreel`}
+            videoMp4={config.showreelVideoMp4}
+            videoWebm={config.showreelVideoWebm}
+            vimeoId={config.showreelVimeoId}
+            posterUrl={config.showreelPoster}
             className={styles.showreelVideo}
-            poster={config.showreelPoster}
             autoPlay
-            muted
-            loop
-            playsInline
-            preload="metadata"
-            aria-hidden="true"
-          >
-            <source src={config.showreelVideoWebm} type="video/webm" />
-            <source src={config.showreelVideoMp4} type="video/mp4" />
-          </video>
+            mountIframe
+            reducedMotion={prefersReducedMotion}
+          />
           <div className={styles.showreelScrim} aria-hidden="true" />
           <button
             type="button"

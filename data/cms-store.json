@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-21T10:55:52.850Z",
+  "updatedAt": "2026-12-29T07:09:47.900Z",
   "sitePresets": {
     "handplayed": {
       "presetKey": "handplayed",
@@ -218,8 +218,8 @@
       ],
       "about": "Framed through warm analog tungsten tones and retro 4:3 television aesthetics, \"New Promise\" celebrates everyday longevity across generations.",
       "vimeoId": "1234381643",
-      "localVideoMp4": "/videos/calgon-new-promise.mp4",
-      "localVideoWebm": "/videos/calgon-new-promise.webm",
+      "localVideoMp4": "https://www.youtube.com/watch?v=0yZcDeVsj_Y",
+      "localVideoWebm": "https://www.youtube.com/watch?v=0yZcDeVsj_Y",
       "posterUrl": "/posters/calgon-new-promise.webp",
       "crewList": [
         {
@@ -262,7 +262,8 @@
         "tnxproduction"
       ],
       "inWorkCatalog": true,
-      "mediaKind": "both"
+      "mediaKind": "both",
+      "featuredOnTnxHome": true
     },
     {
       "id": "edf-les-surprises",
@@ -377,7 +378,9 @@
         "tnxproduction"
       ],
       "inWorkCatalog": true,
-      "mediaKind": "both"
+      "mediaKind": "both",
+      "featuredOnTnxHome": true,
+      "tnxHomeOrder": 2
     },
     {
       "id": "vanish-pit-stop",

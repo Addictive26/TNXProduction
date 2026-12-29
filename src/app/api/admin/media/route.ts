@@ -2,7 +2,12 @@ import fs from 'node:fs/promises';
 import path from 'node:path';
 import { NextRequest, NextResponse } from 'next/server';
 import { isAdminAuthorized } from '@/lib/adminAuth';
-import { listAllMediaItems, UPLOADS_ROOT } from '@/lib/cmsStore';
+import {
+  isStorageWritable,
+  listAllMediaItems,
+  READ_ONLY_SERVERLESS_MESSAGE,
+  UPLOADS_ROOT,
+} from '@/lib/cmsStore';
 
 export const dynamic = 'force-dynamic';
 
@@ -18,6 +23,9 @@ export async function GET() {
 export async function DELETE(req: NextRequest) {
   if (!(await isAdminAuthorized())) {
     return NextResponse.json({ error: 'Unauthorized' }, { status: 401 });
+  }
+  if (!isStorageWritable()) {
+    return NextResponse.json({ error: READ_ONLY_SERVERLESS_MESSAGE }, { status: 501 });
   }
 
   try {

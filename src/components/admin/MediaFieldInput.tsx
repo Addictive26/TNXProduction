@@ -1,7 +1,8 @@
 'use client';
 
-import React, { useRef, useState } from 'react';
+import React, { useEffect, useRef, useState } from 'react';
 import { uploadMediaFiles } from '@/lib/adminUploadClient';
+import { resolveVideoPlayback } from '@/lib/videoSource';
 import { CmsMediaItem, MediaFolderKey } from '@/types/site';
 import styles from './admin.module.scss';
 
@@ -18,6 +19,95 @@ interface MediaFieldInputProps {
 
 function isVideoUrl(url: string): boolean {
   return /\.(mp4|webm|mov|m4v)(\?.*)?$/i.test(url);
+}
+
+function PreviewThumb({
+  value,
+  label,
+}: {
+  value: string;
+  label: string;
+}) {
+  const [imgFailed, setImgFailed] = useState(false);
+
+  useEffect(() => {
+    setImgFailed(false);
+  }, [value]);
+
+  if (!value) {
+    return (
+      <div
+        className={styles.mediaPreviewThumb}
+        style={{
+          display: 'flex',
+          alignItems: 'center',
+          justifyContent: 'center',
+          color: '#888',
+          fontSize: '11px',
+        }}
+      >
+        Empty
+      </div>
+    );
+  }
+
+  const videoInfo = resolveVideoPlayback(value, '', '');
+  if (videoInfo.kind === 'youtube') {
+    return (
+      <img
+        src={videoInfo.thumbnailUrl}
+        alt={`${label} YouTube thumbnail`}
+        className={styles.mediaPreviewThumb}
+      />
+    );
+  }
+  if (videoInfo.kind === 'vimeo' || videoInfo.kind === 'iframe') {
+    return (
+      <div
+        className={styles.mediaPreviewThumb}
+        style={{
+          display: 'flex',
+          alignItems: 'center',
+          justifyContent: 'center',
+          color: '#fff',
+          background: '#1c1c20',
+          fontSize: '11px',
+          fontWeight: 600,
+        }}
+      >
+        {videoInfo.kind === 'vimeo' ? 'Vimeo' : 'Embed'}
+      </div>
+    );
+  }
+  if (isVideoUrl(value)) {
+    return <video src={value} muted playsInline className={styles.mediaPreviewThumb} />;
+  }
+  if (imgFailed) {
+    return (
+      <div
+        className={styles.mediaPreviewThumb}
+        style={{
+          display: 'flex',
+          alignItems: 'center',
+          justifyContent: 'center',
+          color: '#aaa',
+          background: '#1c1c20',
+          fontSize: '11px',
+        }}
+      >
+        Link
+      </div>
+    );
+  }
+
+  return (
+    <img
+      src={value}
+      alt={label}
+      className={styles.mediaPreviewThumb}
+      onError={() => setImgFailed(true)}
+    />
+  );
 }
 
 /**
@@ -88,20 +178,7 @@ export function MediaFieldInput({
     <div className={styles.mediaFieldBox}>
       <span className={styles.label}>{label}</span>
       <div className={styles.mediaFieldTop}>
-        {value ? (
-          isVideoUrl(value) ? (
-            <video src={value} muted playsInline className={styles.mediaPreviewThumb} />
-          ) : (
-            <img src={value} alt={label} className={styles.mediaPreviewThumb} />
-          )
-        ) : (
-          <div
-            className={styles.mediaPreviewThumb}
-            style={{ display: 'flex', alignItems: 'center', justifyContent: 'center', color: '#888', fontSize: '11px' }}
-          >
-            Empty
-          </div>
-        )}
+        <PreviewThumb value={value} label={label} />
         <input
           type="text"
           className={styles.input}

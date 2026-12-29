@@ -10,6 +10,7 @@ import {
 import { useSite } from '@/components/providers/SiteProvider';
 import { getWorkProjectsFromList } from '@/data/projects';
 import { routeHref } from '@/lib/assetPath';
+import { resolveProjectPosterUrl, resolveVideoPlayback } from '@/lib/videoSource';
 import { ProjectItem } from '@/types/site';
 import styles from './work.module.scss';
 
@@ -24,10 +25,21 @@ function WorkCard({
   const videoRef = useRef<HTMLVideoElement | null>(null);
   const [hovered, setHovered] = useState(false);
 
+  const resolvedPoster = resolveProjectPosterUrl(
+    project.posterUrl,
+    project.localVideoMp4,
+    project.localVideoWebm
+  );
+  const videoPlayback = resolveVideoPlayback(
+    project.localVideoMp4,
+    project.localVideoWebm,
+    project.vimeoId
+  );
+
   const allowVideoPreview =
     mediaMode === 'video' &&
     project.mediaKind !== 'photo' &&
-    Boolean(project.localVideoMp4 || project.localVideoWebm);
+    videoPlayback.kind === 'native';
 
   const handleEnter = () => {
     setHovered(true);
@@ -60,31 +72,31 @@ function WorkCard({
       }}
     >
       <div className={styles.mediaBox}>
-        {project.posterUrl ? (
+        {resolvedPoster ? (
           <img
-            src={project.posterUrl}
+            src={resolvedPoster}
             alt={`${project.title}${project.subtitle ? ` — ${project.subtitle}` : ''}`}
             className={styles.posterImg}
             loading="lazy"
           />
         ) : null}
-        {allowVideoPreview ? (
+        {allowVideoPreview && videoPlayback.kind === 'native' ? (
           <video
-            key={`${project.id}-${project.localVideoMp4}-${project.localVideoWebm}`}
+            key={`${project.id}-${videoPlayback.mp4}-${videoPlayback.webm}`}
             ref={videoRef}
-            className={`${styles.hoverVideo} ${hovered || !project.posterUrl ? styles.videoVisible : ''}`}
-            poster={project.posterUrl || undefined}
+            className={`${styles.hoverVideo} ${hovered || !resolvedPoster ? styles.videoVisible : ''}`}
+            poster={resolvedPoster || undefined}
             muted
             loop
             playsInline
-            preload={project.posterUrl ? 'none' : 'metadata'}
+            preload={resolvedPoster ? 'none' : 'metadata'}
             aria-hidden="true"
           >
-            {project.localVideoWebm ? (
-              <source src={project.localVideoWebm} type="video/webm" />
+            {videoPlayback.webm ? (
+              <source src={videoPlayback.webm} type="video/webm" />
             ) : null}
-            {project.localVideoMp4 ? (
-              <source src={project.localVideoMp4} type="video/mp4" />
+            {videoPlayback.mp4 ? (
+              <source src={videoPlayback.mp4} type="video/mp4" />
             ) : null}
           </video>
         ) : null}

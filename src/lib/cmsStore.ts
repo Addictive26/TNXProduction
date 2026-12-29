@@ -135,13 +135,18 @@ function mergeWithSeedDefaults(raw: Partial<CmsDatabase> | null | undefined): Cm
 }
 
 export async function readCmsDb(): Promise<CmsDatabase> {
-  await ensureDirectories();
-
   if (!fsSync.existsSync(CMS_STORE_PATH)) {
     const seed = buildSeedCmsDatabase();
-    await fs.writeFile(CMS_STORE_PATH, JSON.stringify(seed, null, 2), 'utf-8');
-    const stat = await fs.stat(CMS_STORE_PATH);
-    cachedDb = { mtimeMs: stat.mtimeMs, data: seed };
+    if (isStorageWritable()) {
+      try {
+        await ensureDirectories();
+        await fs.writeFile(CMS_STORE_PATH, JSON.stringify(seed, null, 2), 'utf-8');
+        const stat = await fs.stat(CMS_STORE_PATH);
+        cachedDb = { mtimeMs: stat.mtimeMs, data: seed };
+      } catch {
+        // Fall back to in-memory seed cleanly on read-only hosts
+      }
+    }
     return structuredClone(seed);
   }
 
@@ -255,26 +260,28 @@ async function walkFilesRecursive(
   relPrefix = ''
 ): Promise<{ fullPath: string; relPath: string; sizeBytes: number; mtime: Date }[]> {
   const results: { fullPath: string; relPath: string; sizeBytes: number; mtime: Date }[] = [];
-  if (!fsSync.existsSync(baseDir)) return results;
-
-  const entries = await fs.readdir(baseDir, { withFileTypes: true });
-  for (const entry of entries) {
-    if (entry.name.startsWith('.')) continue;
-    const fullPath = path.join(baseDir, entry.name);
-    const relPath = relPrefix ? `${relPrefix}/${entry.name}` : entry.name;
-    if (entry.isDirectory()) {
-      const sub = await walkFilesRecursive(fullPath, relPath);
-      results.push(...sub);
-    } else if (entry.isFile()) {
-      const st = await fs.stat(fullPath);
-      results.push({ fullPath, relPath, sizeBytes: st.size, mtime: st.mtime });
+  try {
+    if (!fsSync.existsSync(baseDir)) return results;
+    const entries = await fs.readdir(baseDir, { withFileTypes: true });
+    for (const entry of entries) {
+      if (entry.name.startsWith('.')) continue;
+      const fullPath = path.join(baseDir, entry.name);
+      const relPath = relPrefix ? `${relPrefix}/${entry.name}` : entry.name;
+      if (entry.isDirectory()) {
+        const sub = await walkFilesRecursive(fullPath, relPath);
+        results.push(...sub);
+      } else if (entry.isFile()) {
+        const st = await fs.stat(fullPath);
+        results.push({ fullPath, relPath, sizeBytes: st.size, mtime: st.mtime });
+      }
     }
+  } catch {
+    // Gracefully skip unreadable directories on serverless hosts
   }
   return results;
 }
 
 export async function listAllMediaItems(): Promise<CmsMediaItem[]> {
-  await ensureDirectories();
   const items: CmsMediaItem[] = [];
 
   const uploaded = await walkFilesRecursive(UPLOADS_ROOT);

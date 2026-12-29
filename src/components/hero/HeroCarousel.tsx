@@ -1,16 +1,25 @@
 'use client';
 
-import React, { useCallback, useEffect, useRef, useState } from 'react';
+import React, { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import gsap from 'gsap';
 import { MOTION_TIMINGS } from '@/animations/timings';
+import { SmartVideoBackdrop } from '@/components/media/SmartVideoBackdrop';
 import { useSite } from '@/components/providers/SiteProvider';
 import { getHomeProjectsFromList } from '@/data/projects';
+import {
+  detectNetworkPreloadProfile,
+  getSlidePreloadMode,
+  useNetworkPreloadProfile,
+} from '@/lib/networkProfile';
+import { collectVideoPreconnectOrigins, resolveProjectPosterUrl } from '@/lib/videoSource';
 import styles from './hero.module.scss';
 
 /**
  * Full-viewport featured project carousel matching reference & tnxproduction.pdf page 01:
  * - Top-left serif project title above uppercase tracked category label
- * - Full-bleed edge-to-edge background video/image with adjacent preloading
+ * - Adaptive network-speed video & embed preloading so slides play instantly on arrival
+ *   (fast: +2 & -1 preloaded, medium/3g: +1 buffered, slow/2g/saveData: active slide + posters only)
+ * - Hover/focus intent preloading on pagination bullets for near-instant jumps
  * - Clickable Play cursor canvas launching VideoModal (which holds Learn more navigation)
  * - Bottom 6-project pagination with label ABOVE active 2px linear underline progress bar
  */
@@ -18,14 +27,24 @@ export function HeroCarousel() {
   const { config, projects, menuOpen, activeVideoModal, openVideoModal, prefersReducedMotion } =
     useSite();
 
-  const homeProjects = getHomeProjectsFromList(projects, config.presetKey);
+  const homeProjects = useMemo(
+    () => getHomeProjectsFromList(projects, config.presetKey),
+    [projects, config.presetKey]
+  );
+
+  const networkProfile = useNetworkPreloadProfile();
   const [activeIndex, setActiveIndex] = useState(0);
   const safeIndex = homeProjects.length > 0 ? Math.min(activeIndex, homeProjects.length - 1) : 0;
+  const [readySlideIndex, setReadySlideIndex] = useState<number | null>(null);
+  const [hintedIndices, setHintedIndices] = useState<number[]>([]);
+  const [isTabHidden, setIsTabHidden] = useState(false);
+
   const trackRef = useRef<HTMLDivElement | null>(null);
   const progressRefs = useRef<(HTMLSpanElement | null)[]>([]);
   const progressTweenRef = useRef<gsap.core.Tween | null>(null);
   const touchStartXRef = useRef<number | null>(null);
   const activeProject = homeProjects[safeIndex] ?? homeProjects[0];
+  const activeReady = readySlideIndex === safeIndex;
 
   const goToSlide = useCallback(
     (nextIndex: number) => {
@@ -36,6 +55,66 @@ export function HeroCarousel() {
     [homeProjects.length]
   );
 
+  const hintSlide = useCallback((idx: number) => {
+    setHintedIndices((prev) => (prev.includes(idx) ? prev : [...prev, idx]));
+  }, []);
+
+  const handleActiveReady = useCallback(() => {
+    setReadySlideIndex(safeIndex);
+  }, [safeIndex]);
+
+  // Safety fallback so slow third-party embeds never block preloading the next slide indefinitely
+  useEffect(() => {
+    if (activeReady || networkProfile.staggerMs <= 0 || prefersReducedMotion) return;
+    const timer = window.setTimeout(() => {
+      setReadySlideIndex(safeIndex);
+    }, networkProfile.staggerMs);
+    return () => window.clearTimeout(timer);
+  }, [safeIndex, activeReady, networkProfile.staggerMs, prefersReducedMotion]);
+
+  // Pause background preloading while the browser tab is hidden
+  useEffect(() => {
+    if (typeof document === 'undefined') return;
+    const onVisibility = () => setIsTabHidden(document.hidden);
+    onVisibility();
+    document.addEventListener('visibilitychange', onVisibility);
+    return () => document.removeEventListener('visibilitychange', onVisibility);
+  }, []);
+
+  // Preconnect external video origins (YouTube, Vimeo, Drive, CDNs) upfront
+  useEffect(() => {
+    if (typeof document === 'undefined' || detectNetworkPreloadProfile().saveData) return;
+    const origins = collectVideoPreconnectOrigins(homeProjects);
+    for (const origin of origins) {
+      const selector = `link[rel="preconnect"][href="${origin}"]`;
+      if (document.head.querySelector(selector)) continue;
+      const link = document.createElement('link');
+      link.rel = 'preconnect';
+      link.href = origin;
+      link.crossOrigin = 'anonymous';
+      link.setAttribute('data-tnx-preconnect', 'true');
+      document.head.appendChild(link);
+    }
+  }, [homeProjects, networkProfile.saveData]);
+
+  // Warm lightweight poster stills for every hero slide once active slide is ready
+  useEffect(() => {
+    if (!activeReady || networkProfile.saveData || isTabHidden) return;
+    for (const project of homeProjects) {
+      const poster = resolveProjectPosterUrl(
+        project.posterUrl,
+        project.localVideoMp4,
+        project.localVideoWebm
+      );
+      if (poster) {
+        const img = new window.Image();
+        img.decoding = 'async';
+        img.src = poster;
+      }
+    }
+  }, [activeReady, homeProjects, networkProfile.saveData, isTabHidden]);
+
+  // Horizontal carousel slide animation
   useEffect(() => {
     const track = trackRef.current;
     if (!track) return;
@@ -52,6 +131,7 @@ export function HeroCarousel() {
     });
   }, [safeIndex, prefersReducedMotion]);
 
+  // Bottom linear progress underline synchronized with active slide auto-advance
   useEffect(() => {
     progressTweenRef.current?.kill();
     progressTweenRef.current = null;
@@ -128,6 +208,7 @@ export function HeroCarousel() {
       className={styles.heroSection}
       aria-label="Featured productions showcase"
       data-testid="hero-carousel"
+      data-network-tier={networkProfile.tier}
       onPointerDown={(e) => {
         touchStartXRef.current = e.clientX;
       }}
@@ -149,10 +230,25 @@ export function HeroCarousel() {
       <div ref={trackRef} className={styles.slideTrack}>
         {homeProjects.map((project, idx) => {
           const isCurrent = idx === safeIndex;
-          const isAdjacent =
-            Math.abs(idx - safeIndex) <= 1 ||
-            (safeIndex === 0 && idx === homeProjects.length - 1) ||
-            (safeIndex === homeProjects.length - 1 && idx === 0);
+          const isHinted = hintedIndices.includes(idx);
+          const preloadMode = getSlidePreloadMode({
+            index: idx,
+            activeIndex: safeIndex,
+            total: homeProjects.length,
+            profile: networkProfile,
+            activeReady,
+            isHinted,
+            isTabHidden,
+            reducedMotion: prefersReducedMotion,
+          });
+          const effectivePoster = resolveProjectPosterUrl(
+            project.posterUrl,
+            project.localVideoMp4,
+            project.localVideoWebm
+          );
+          const shouldMountBackdrop = project.mediaKind !== 'photo' && preloadMode !== 'none';
+          const allowIframe =
+            isCurrent || isHinted || (networkProfile.preloadIframes && preloadMode !== 'metadata');
 
           return (
             <article
@@ -160,6 +256,7 @@ export function HeroCarousel() {
               className={`${styles.slide} ${isCurrent ? styles.slideActive : ''}`}
               aria-hidden={!isCurrent}
               data-testid={`hero-slide-${idx}`}
+              data-preload-mode={preloadMode}
             >
               <div
                 className={styles.mediaTrigger}
@@ -177,40 +274,28 @@ export function HeroCarousel() {
                   }
                 }}
               >
-                {project.mediaKind === 'photo' || (!project.localVideoMp4 && !project.localVideoWebm) ? (
+                {shouldMountBackdrop ? (
+                  <SmartVideoBackdrop
+                    title={project.title}
+                    videoMp4={project.localVideoMp4}
+                    videoWebm={project.localVideoWebm}
+                    vimeoId={project.vimeoId}
+                    posterUrl={project.posterUrl}
+                    className={styles.bgMedia}
+                    autoPlay={isCurrent}
+                    mountIframe={allowIframe}
+                    preloadMode={preloadMode}
+                    reducedMotion={prefersReducedMotion}
+                    onReady={isCurrent ? handleActiveReady : undefined}
+                  />
+                ) : effectivePoster ? (
                   <img
-                    src={project.posterUrl}
+                    src={effectivePoster}
                     alt={`${project.title} showcase frame`}
                     className={styles.bgMedia}
-                    loading="eager"
+                    loading={isCurrent ? 'eager' : 'lazy'}
                   />
-                ) : isAdjacent ? (
-                  <video
-                    key={`${project.id}-${project.localVideoMp4}-${project.localVideoWebm}`}
-                    className={styles.bgMedia}
-                    poster={project.posterUrl}
-                    autoPlay={isCurrent && !prefersReducedMotion}
-                    muted
-                    loop
-                    playsInline
-                    preload={isCurrent ? 'auto' : 'metadata'}
-                    aria-hidden="true"
-                  >
-                    {project.localVideoWebm ? (
-                      <source src={project.localVideoWebm} type="video/webm" />
-                    ) : null}
-                    {project.localVideoMp4 ? (
-                      <source src={project.localVideoMp4} type="video/mp4" />
-                    ) : null}
-                  </video>
-                ) : (
-                  <img
-                    src={project.posterUrl}
-                    alt={`${project.title} showcase backdrop`}
-                    className={styles.bgMedia}
-                    loading="lazy"
-                  />
-                )}
+                ) : null}
                 <div className={styles.vignette} aria-hidden="true" />
               </div>
 
@@ -258,6 +343,8 @@ export function HeroCarousel() {
                 aria-label={ariaLabel}
                 aria-current={isCurrent ? 'true' : undefined}
                 data-testid={`hero-bullet-${idx}`}
+                onMouseEnter={() => hintSlide(idx)}
+                onFocus={() => hintSlide(idx)}
                 onClick={() => goToSlide(idx)}
               >
                 <span className={styles.bulletLabel}>{visibleLabel}</span>

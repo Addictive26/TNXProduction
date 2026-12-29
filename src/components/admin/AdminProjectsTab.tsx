@@ -420,7 +420,12 @@ export function AdminProjectsTab({
                       type="checkbox"
                       checked={Boolean(activeProject.featuredOnTnxHome)}
                       onChange={(e) =>
-                        updateProject(activeProject.id, { featuredOnTnxHome: e.target.checked })
+                        updateProject(activeProject.id, {
+                          featuredOnTnxHome: e.target.checked,
+                          ...(e.target.checked && !activeProject.tnxHomeOrder
+                            ? { tnxHomeOrder: 1 }
+                            : {}),
+                        })
                       }
                     />
                     Feature on /home Hero Reel Carousel
@@ -464,13 +469,14 @@ export function AdminProjectsTab({
 
               <div className={styles.formFieldFull}>
                 <MediaFieldInput
-                  label="Main Video / Reel (.mp4 / .mov)"
+                  label="Main Video / Reel (.mp4 / .mov / YouTube / Vimeo)"
                   value={activeProject.localVideoMp4}
                   onChange={(url) => updateProject(activeProject.id, { localVideoMp4: url })}
                   folder="reels"
                   acceptKind="video"
                   mediaItems={mediaItems}
                   onUploaded={onUploadedMedia}
+                  placeholder="Paste YouTube/Vimeo/MP4 URL or upload reel..."
                 />
               </div>
 
