@@ -3,7 +3,9 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { cookies } from 'next/headers';
 
-const DATA_DIR = path.resolve(process.cwd(), 'data');
+const DATA_DIR = process.env.TNX_DATA_DIR?.trim()
+  ? path.resolve(process.env.TNX_DATA_DIR.trim())
+  : path.resolve(process.cwd(), 'data');
 const AUTH_FILE = path.join(DATA_DIR, 'admin-auth.json');
 export const ADMIN_COOKIE_NAME = 'tnx_admin_session';
 

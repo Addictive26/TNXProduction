@@ -199,7 +199,14 @@ export function AdminMediaVaultTab({
           <div key={item.id} className={styles.mediaCard}>
             <div className={styles.mediaThumbWrap}>
               {item.kind === 'video' ? (
-                <video src={item.url} controls muted playsInline className={styles.mediaThumb} />
+                <video
+                  src={item.url}
+                  controls
+                  muted
+                  playsInline
+                  preload="none"
+                  className={styles.mediaThumb}
+                />
               ) : (
                 <img src={item.url} alt={item.fileName} className={styles.mediaThumb} loading="lazy" />
               )}

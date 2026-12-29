@@ -1,5 +1,3 @@
-import type { NextConfig } from 'next';
-
 const isGhPages = process.env.GITHUB_PAGES === 'true';
 
 const SHARED_TRACE_EXCLUDES = [
@@ -17,7 +15,8 @@ const SHARED_TRACE_EXCLUDES = [
   './tnxproduction.pdf',
 ];
 
-const nextConfig: NextConfig = {
+/** @type {import('next').NextConfig} */
+const nextConfig = {
   ...(isGhPages
     ? {
         output: 'export',

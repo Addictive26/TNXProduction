@@ -23,7 +23,7 @@ function main() {
   fs.mkdirSync(STAGE, { recursive: true });
 
   try {
-    for (const file of ['package.json', 'tsconfig.json', 'next.config.ts']) {
+    for (const file of ['package.json', 'tsconfig.json', 'next.config.mjs']) {
       if (fs.existsSync(path.join(ROOT, file))) {
         fs.copyFileSync(path.join(ROOT, file), path.join(STAGE, file));
       }
@@ -154,7 +154,7 @@ export default function AdminStaticPage() {
     );
 
     const nextBin = path.join(STAGE, 'node_modules', 'next', 'dist', 'bin', 'next');
-    const res = spawnSync(process.execPath, [nextBin, 'build'], {
+    const res = spawnSync(process.execPath, [nextBin, 'build', '--webpack'], {
       cwd: STAGE,
       env: { ...process.env, GITHUB_PAGES: 'true' },
       stdio: 'inherit',

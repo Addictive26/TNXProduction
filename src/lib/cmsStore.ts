@@ -9,21 +9,31 @@ import { SITE_PRESETS } from '@/data/siteConfig';
 import { CmsDatabase, CmsMediaItem, CmsPublicData, InquirySubmission, MediaFolderKey } from '@/types/site';
 import { prefixCmsPublicData } from '@/lib/assetPath';
 
-export const DATA_ROOT = path.resolve(process.cwd(), 'data');
+const BUNDLED_DATA_ROOT = path.resolve(process.cwd(), 'data');
+const BUNDLED_CMS_STORE_PATH = path.join(BUNDLED_DATA_ROOT, 'cms-store.json');
+
+export const DATA_ROOT = process.env.TNX_DATA_DIR?.trim()
+  ? path.resolve(process.env.TNX_DATA_DIR.trim())
+  : BUNDLED_DATA_ROOT;
 export const CMS_STORE_PATH = path.join(DATA_ROOT, 'cms-store.json');
 export const CMS_BACKUP_PATH = path.join(DATA_ROOT, 'cms-store.backup.json');
 export const UPLOADS_ROOT = path.join(DATA_ROOT, 'uploads');
 const PUBLIC_ROOT = path.resolve(process.cwd(), 'public');
 
 export const READ_ONLY_SERVERLESS_MESSAGE =
-  'This serverless deployment (Vercel) uses a read-only filesystem. Edit and upload media locally (npm run dev -> /admin) then push to GitHub, or host on a persistent server (Railway, Render, Fly.io, VPS) with writable data/ storage.';
+  'This serverless deployment (Vercel) uses a read-only filesystem. Edit and upload media locally (npm run dev -> /admin) then push to GitHub, or host on a persistent server (Hostinger, Railway, Render, Fly.io, VPS) with writable TNX_DATA_DIR storage.';
 
 export function isStorageWritable(): boolean {
   if (process.env.VERCEL === '1') {
     return false;
   }
   try {
-    const testDir = fsSync.existsSync(DATA_ROOT) ? DATA_ROOT : process.cwd();
+    let testDir = DATA_ROOT;
+    while (!fsSync.existsSync(testDir)) {
+      const parent = path.dirname(testDir);
+      if (parent === testDir) break;
+      testDir = parent;
+    }
     fsSync.accessSync(testDir, fsSync.constants.W_OK);
     return true;
   } catch {
@@ -136,18 +146,28 @@ function mergeWithSeedDefaults(raw: Partial<CmsDatabase> | null | undefined): Cm
 
 export async function readCmsDb(): Promise<CmsDatabase> {
   if (!fsSync.existsSync(CMS_STORE_PATH)) {
-    const seed = buildSeedCmsDatabase();
+    // When TNX_DATA_DIR points to a fresh persistent folder outside hbuilds/,
+    // seed from the bundled repository data/cms-store.json first so saved edits carry over.
+    let initialData: CmsDatabase = buildSeedCmsDatabase();
+    if (DATA_ROOT !== BUNDLED_DATA_ROOT && fsSync.existsSync(BUNDLED_CMS_STORE_PATH)) {
+      try {
+        const bundledRaw = await fs.readFile(BUNDLED_CMS_STORE_PATH, 'utf-8');
+        initialData = mergeWithSeedDefaults(JSON.parse(bundledRaw) as Partial<CmsDatabase>);
+      } catch {
+        initialData = buildSeedCmsDatabase();
+      }
+    }
     if (isStorageWritable()) {
       try {
         await ensureDirectories();
-        await fs.writeFile(CMS_STORE_PATH, JSON.stringify(seed, null, 2), 'utf-8');
+        await fs.writeFile(CMS_STORE_PATH, JSON.stringify(initialData, null, 2), 'utf-8');
         const stat = await fs.stat(CMS_STORE_PATH);
-        cachedDb = { mtimeMs: stat.mtimeMs, data: seed };
+        cachedDb = { mtimeMs: stat.mtimeMs, data: initialData };
       } catch {
         // Fall back to in-memory seed cleanly on read-only hosts
       }
     }
-    return structuredClone(seed);
+    return structuredClone(initialData);
   }
 
   try {

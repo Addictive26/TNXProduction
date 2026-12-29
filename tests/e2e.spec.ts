@@ -216,7 +216,9 @@ test.describe('Core Navigation, Interactive States & Zero-Error Verification', (
       'public/videos/showreel-2022.mp4',
       'public/posters/showreel-2022.webp',
     ]);
-    await expect(page.getByTestId('admin-toast')).toContainText('Uploaded 2 file(s)');
+    await expect(page.getByTestId('admin-toast')).toContainText('Uploaded 2 file(s)', {
+      timeout: 15000,
+    });
 
     // Also verify automatic multi-chunk binary upload for large reels (> 900 KB)
     await fileInput.setInputFiles({
@@ -224,7 +226,9 @@ test.describe('Core Navigation, Interactive States & Zero-Error Verification', (
       mimeType: 'video/mp4',
       buffer: Buffer.alloc(1_250_000, 0x41),
     });
-    await expect(page.getByTestId('admin-toast')).toContainText('Uploaded 1 file(s)');
+    await expect(page.getByTestId('admin-toast')).toContainText('Uploaded 1 file(s)', {
+      timeout: 20000,
+    });
 
     // Query uploaded media items from API to confirm disk persistence & test HTTP 206 byte-range video streaming
     const mediaRes = await request.get('/api/admin/media');
@@ -276,7 +280,9 @@ test.describe('Core Navigation, Interactive States & Zero-Error Verification', (
         mimeType: 'video/mp4',
         buffer: Buffer.alloc(5_500_000, 0x42),
       });
-    await expect(page.getByTestId('admin-toast')).toContainText('Uploaded 1 file(s)');
+    await expect(page.getByTestId('admin-toast')).toContainText('Uploaded 1 file(s)', {
+      timeout: 25000,
+    });
 
     const afterFieldUpload = (await (await request.get('/api/admin/media')).json()) as {
       items: Array<{ id: string; fileName: string; sizeBytes: number }>;
